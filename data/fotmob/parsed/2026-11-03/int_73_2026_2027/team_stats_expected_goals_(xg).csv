@@ -1,0 +1,270 @@
+match_id,match_date,match_round,league_name,home_team,home_team_id,away_team,away_team_id,stat,home,away
+6112244,2026-09-16T19:00:00.000Z,1,Europa League,Bayer Leverkusen,8178,NK Celje,4622,Expected goals (xG),2.40,0.89
+6112244,2026-09-16T19:00:00.000Z,1,Europa League,Bayer Leverkusen,8178,NK Celje,4622,xG open play,2.12,0.89
+6112244,2026-09-16T19:00:00.000Z,1,Europa League,Bayer Leverkusen,8178,NK Celje,4622,xG set play,0.28,0.00
+6112244,2026-09-16T19:00:00.000Z,1,Europa League,Bayer Leverkusen,8178,NK Celje,4622,xG non-penalty,2.40,0.89
+6112244,2026-09-16T19:00:00.000Z,1,Europa League,Bayer Leverkusen,8178,NK Celje,4622,xG on target (xGOT),2.33,1.46
+6112247,2026-10-15T19:00:00.000Z,2,Europa League,Benfica,9772,Celtic,9925,Expected goals (xG),3.18,1.36
+6112247,2026-10-15T19:00:00.000Z,2,Europa League,Benfica,9772,Celtic,9925,xG open play,1.96,1.35
+6112247,2026-10-15T19:00:00.000Z,2,Europa League,Benfica,9772,Celtic,9925,xG set play,0.43,0.01
+6112247,2026-10-15T19:00:00.000Z,2,Europa League,Benfica,9772,Celtic,9925,xG non-penalty,2.39,1.36
+6112247,2026-10-15T19:00:00.000Z,2,Europa League,Benfica,9772,Celtic,9925,xG on target (xGOT),2.67,0.82
+6112251,2026-10-22T16:45:00.000Z,3,Europa League,Juventus,9885,Rennes,9851,Expected goals (xG),2.23,1.66
+6112251,2026-10-22T16:45:00.000Z,3,Europa League,Juventus,9885,Rennes,9851,xG open play,1.10,0.54
+6112251,2026-10-22T16:45:00.000Z,3,Europa League,Juventus,9885,Rennes,9851,xG set play,0.34,0.33
+6112251,2026-10-22T16:45:00.000Z,3,Europa League,Juventus,9885,Rennes,9851,xG non-penalty,1.44,0.87
+6112251,2026-10-22T16:45:00.000Z,3,Europa League,Juventus,9885,Rennes,9851,xG on target (xGOT),1.74,2.11
+6112253,2026-09-17T19:00:00.000Z,1,Europa League,Juventus,9885,NEC Nijmegen,8464,Expected goals (xG),4.20,0.82
+6112253,2026-09-17T19:00:00.000Z,1,Europa League,Juventus,9885,NEC Nijmegen,8464,xG open play,3.42,0.82
+6112253,2026-09-17T19:00:00.000Z,1,Europa League,Juventus,9885,NEC Nijmegen,8464,xG non-penalty,3.42,0.82
+6112253,2026-09-17T19:00:00.000Z,1,Europa League,Juventus,9885,NEC Nijmegen,8464,xG on target (xGOT),5.24,0.41
+6112254,2026-09-16T19:00:00.000Z,1,Europa League,Milan,8564,Benfica,9772,Expected goals (xG),1.03,0.63
+6112254,2026-09-16T19:00:00.000Z,1,Europa League,Milan,8564,Benfica,9772,xG open play,0.64,0.58
+6112254,2026-09-16T19:00:00.000Z,1,Europa League,Milan,8564,Benfica,9772,xG set play,0.39,0.05
+6112254,2026-09-16T19:00:00.000Z,1,Europa League,Milan,8564,Benfica,9772,xG non-penalty,1.03,0.63
+6112254,2026-09-16T19:00:00.000Z,1,Europa League,Milan,8564,Benfica,9772,xG on target (xGOT),0.76,1.03
+6112260,2026-10-15T16:45:00.000Z,2,Europa League,Lyon,9748,Crystal Palace,9826,Expected goals (xG),2.05,1.55
+6112260,2026-10-15T16:45:00.000Z,2,Europa League,Lyon,9748,Crystal Palace,9826,xG open play,1.87,1.19
+6112260,2026-10-15T16:45:00.000Z,2,Europa League,Lyon,9748,Crystal Palace,9826,xG set play,0.17,0.36
+6112260,2026-10-15T16:45:00.000Z,2,Europa League,Lyon,9748,Crystal Palace,9826,xG non-penalty,2.05,1.55
+6112260,2026-10-15T16:45:00.000Z,2,Europa League,Lyon,9748,Crystal Palace,9826,xG on target (xGOT),1.77,1.24
+6112265,2026-10-15T16:45:00.000Z,2,Europa League,AZ Alkmaar,10229,Hapoel Beer Sheva,9754,Expected goals (xG),2.71,1.07
+6112265,2026-10-15T16:45:00.000Z,2,Europa League,AZ Alkmaar,10229,Hapoel Beer Sheva,9754,xG open play,1.58,1.01
+6112265,2026-10-15T16:45:00.000Z,2,Europa League,AZ Alkmaar,10229,Hapoel Beer Sheva,9754,xG set play,0.34,0.05
+6112265,2026-10-15T16:45:00.000Z,2,Europa League,AZ Alkmaar,10229,Hapoel Beer Sheva,9754,xG non-penalty,1.92,1.07
+6112265,2026-10-15T16:45:00.000Z,2,Europa League,AZ Alkmaar,10229,Hapoel Beer Sheva,9754,xG on target (xGOT),2.48,1.81
+6112267,2026-10-22T19:00:00.000Z,3,Europa League,Olympiacos,8638,Sparta Prague,10247,Expected goals (xG),2.10,0.67
+6112267,2026-10-22T19:00:00.000Z,3,Europa League,Olympiacos,8638,Sparta Prague,10247,xG open play,1.17,0.56
+6112267,2026-10-22T19:00:00.000Z,3,Europa League,Olympiacos,8638,Sparta Prague,10247,xG set play,0.92,0.10
+6112267,2026-10-22T19:00:00.000Z,3,Europa League,Olympiacos,8638,Sparta Prague,10247,xG non-penalty,2.10,0.67
+6112267,2026-10-22T19:00:00.000Z,3,Europa League,Olympiacos,8638,Sparta Prague,10247,xG on target (xGOT),1.08,0.01
+6112268,2026-09-16T19:00:00.000Z,1,Europa League,Olympiacos,8638,Jagiellonia Białystok,1957,Expected goals (xG),2.89,0.48
+6112268,2026-09-16T19:00:00.000Z,1,Europa League,Olympiacos,8638,Jagiellonia Białystok,1957,xG open play,1.17,0.44
+6112268,2026-09-16T19:00:00.000Z,1,Europa League,Olympiacos,8638,Jagiellonia Białystok,1957,xG set play,1.71,0.05
+6112268,2026-09-16T19:00:00.000Z,1,Europa League,Olympiacos,8638,Jagiellonia Białystok,1957,xG non-penalty,2.89,0.48
+6112268,2026-09-16T19:00:00.000Z,1,Europa League,Olympiacos,8638,Jagiellonia Białystok,1957,xG on target (xGOT),2.17,0.67
+6112272,2026-09-17T19:00:00.000Z,1,Europa League,Real Sociedad,8560,AFC Bournemouth,8678,Expected goals (xG),1.39,0.74
+6112272,2026-09-17T19:00:00.000Z,1,Europa League,Real Sociedad,8560,AFC Bournemouth,8678,xG open play,0.49,0.58
+6112272,2026-09-17T19:00:00.000Z,1,Europa League,Real Sociedad,8560,AFC Bournemouth,8678,xG set play,0.89,0.16
+6112272,2026-09-17T19:00:00.000Z,1,Europa League,Real Sociedad,8560,AFC Bournemouth,8678,xG non-penalty,1.39,0.74
+6112272,2026-09-17T19:00:00.000Z,1,Europa League,Real Sociedad,8560,AFC Bournemouth,8678,xG on target (xGOT),1.45,0.77
+6112274,2026-10-15T19:00:00.000Z,2,Europa League,Marseille,8592,Olympiacos,8638,Expected goals (xG),0.89,0.55
+6112274,2026-10-15T19:00:00.000Z,2,Europa League,Marseille,8592,Olympiacos,8638,xG open play,0.82,0.45
+6112274,2026-10-15T19:00:00.000Z,2,Europa League,Marseille,8592,Olympiacos,8638,xG set play,0.07,0.10
+6112274,2026-10-15T19:00:00.000Z,2,Europa League,Marseille,8592,Olympiacos,8638,xG non-penalty,0.89,0.55
+6112274,2026-10-15T19:00:00.000Z,2,Europa League,Marseille,8592,Olympiacos,8638,xG on target (xGOT),0.84,1.04
+6112279,2026-10-15T19:00:00.000Z,2,Europa League,Ferencváros,8222,Viktoria Plzeň,6033,Expected goals (xG),2.30,1.93
+6112279,2026-10-15T19:00:00.000Z,2,Europa League,Ferencváros,8222,Viktoria Plzeň,6033,xG open play,1.04,0.59
+6112279,2026-10-15T19:00:00.000Z,2,Europa League,Ferencváros,8222,Viktoria Plzeň,6033,xG set play,0.47,1.34
+6112279,2026-10-15T19:00:00.000Z,2,Europa League,Ferencváros,8222,Viktoria Plzeň,6033,xG non-penalty,1.51,1.93
+6112279,2026-10-15T19:00:00.000Z,2,Europa League,Ferencváros,8222,Viktoria Plzeň,6033,xG on target (xGOT),2.59,1.96
+6112281,2026-10-22T16:45:00.000Z,3,Europa League,Ferencváros,8222,Torreense,212820,Expected goals (xG),2.08,0.66
+6112281,2026-10-22T16:45:00.000Z,3,Europa League,Ferencváros,8222,Torreense,212820,xG open play,1.60,0.49
+6112281,2026-10-22T16:45:00.000Z,3,Europa League,Ferencváros,8222,Torreense,212820,xG set play,0.48,0.17
+6112281,2026-10-22T16:45:00.000Z,3,Europa League,Ferencváros,8222,Torreense,212820,xG non-penalty,2.08,0.66
+6112281,2026-10-22T16:45:00.000Z,3,Europa League,Ferencváros,8222,Torreense,212820,xG on target (xGOT),1.77,1.05
+6112283,2026-09-17T19:00:00.000Z,1,Europa League,Viktoria Plzeň,6033,Union St.Gilloise,7978,Expected goals (xG),1.06,3.30
+6112283,2026-09-17T19:00:00.000Z,1,Europa League,Viktoria Plzeň,6033,Union St.Gilloise,7978,xG open play,0.62,2.71
+6112283,2026-09-17T19:00:00.000Z,1,Europa League,Viktoria Plzeň,6033,Union St.Gilloise,7978,xG set play,0.44,0.59
+6112283,2026-09-17T19:00:00.000Z,1,Europa League,Viktoria Plzeň,6033,Union St.Gilloise,7978,xG non-penalty,1.06,3.30
+6112283,2026-09-17T19:00:00.000Z,1,Europa League,Viktoria Plzeň,6033,Union St.Gilloise,7978,xG on target (xGOT),1.01,5.79
+6112285,2026-10-22T19:00:00.000Z,3,Europa League,Viktoria Plzeň,6033,Levski Sofia,8632,Expected goals (xG),1.05,1.04
+6112285,2026-10-22T19:00:00.000Z,3,Europa League,Viktoria Plzeň,6033,Levski Sofia,8632,xG open play,0.43,1.04
+6112285,2026-10-22T19:00:00.000Z,3,Europa League,Viktoria Plzeň,6033,Levski Sofia,8632,xG set play,0.63,0.00
+6112285,2026-10-22T19:00:00.000Z,3,Europa League,Viktoria Plzeň,6033,Levski Sofia,8632,xG non-penalty,1.05,1.04
+6112285,2026-10-22T19:00:00.000Z,3,Europa League,Viktoria Plzeň,6033,Levski Sofia,8632,xG on target (xGOT),0.86,1.80
+6112286,2026-10-15T16:45:00.000Z,2,Europa League,Union St.Gilloise,7978,Real Sociedad,8560,Expected goals (xG),1.84,0.70
+6112286,2026-10-15T16:45:00.000Z,2,Europa League,Union St.Gilloise,7978,Real Sociedad,8560,xG open play,0.88,0.70
+6112286,2026-10-15T16:45:00.000Z,2,Europa League,Union St.Gilloise,7978,Real Sociedad,8560,xG set play,0.96,0.00
+6112286,2026-10-15T16:45:00.000Z,2,Europa League,Union St.Gilloise,7978,Real Sociedad,8560,xG non-penalty,1.84,0.70
+6112286,2026-10-15T16:45:00.000Z,2,Europa League,Union St.Gilloise,7978,Real Sociedad,8560,xG on target (xGOT),1.81,0.35
+6112289,2026-10-22T16:45:00.000Z,3,Europa League,Union St.Gilloise,7978,Hapoel Beer Sheva,9754,Expected goals (xG),2.66,0.59
+6112289,2026-10-22T16:45:00.000Z,3,Europa League,Union St.Gilloise,7978,Hapoel Beer Sheva,9754,xG open play,1.57,0.59
+6112289,2026-10-22T16:45:00.000Z,3,Europa League,Union St.Gilloise,7978,Hapoel Beer Sheva,9754,xG set play,0.30,0.00
+6112289,2026-10-22T16:45:00.000Z,3,Europa League,Union St.Gilloise,7978,Hapoel Beer Sheva,9754,xG non-penalty,1.87,0.59
+6112289,2026-10-22T16:45:00.000Z,3,Europa League,Union St.Gilloise,7978,Hapoel Beer Sheva,9754,xG on target (xGOT),3.39,0.78
+6112291,2026-10-15T19:00:00.000Z,2,Europa League,Dinamo Zagreb,10156,Anderlecht,8635,Expected goals (xG),2.07,1.08
+6112291,2026-10-15T19:00:00.000Z,2,Europa League,Dinamo Zagreb,10156,Anderlecht,8635,xG open play,1.23,1.08
+6112291,2026-10-15T19:00:00.000Z,2,Europa League,Dinamo Zagreb,10156,Anderlecht,8635,xG set play,0.05,0.00
+6112291,2026-10-15T19:00:00.000Z,2,Europa League,Dinamo Zagreb,10156,Anderlecht,8635,xG non-penalty,1.28,1.08
+6112291,2026-10-15T19:00:00.000Z,2,Europa League,Dinamo Zagreb,10156,Anderlecht,8635,xG on target (xGOT),0.75,1.30
+6112293,2026-10-22T16:45:00.000Z,3,Europa League,Dinamo Zagreb,10156,NEC Nijmegen,8464,Expected goals (xG),2.63,1.39
+6112293,2026-10-22T16:45:00.000Z,3,Europa League,Dinamo Zagreb,10156,NEC Nijmegen,8464,xG open play,2.55,1.36
+6112293,2026-10-22T16:45:00.000Z,3,Europa League,Dinamo Zagreb,10156,NEC Nijmegen,8464,xG set play,0.08,0.03
+6112293,2026-10-22T16:45:00.000Z,3,Europa League,Dinamo Zagreb,10156,NEC Nijmegen,8464,xG non-penalty,2.63,1.39
+6112293,2026-10-22T16:45:00.000Z,3,Europa League,Dinamo Zagreb,10156,NEC Nijmegen,8464,xG on target (xGOT),2.66,1.30
+6112294,2026-10-15T16:45:00.000Z,2,Europa League,Salzburg,10013,Milan,8564,Expected goals (xG),0.81,3.38
+6112294,2026-10-15T16:45:00.000Z,2,Europa League,Salzburg,10013,Milan,8564,xG open play,0.66,3.36
+6112294,2026-10-15T16:45:00.000Z,2,Europa League,Salzburg,10013,Milan,8564,xG set play,0.15,0.02
+6112294,2026-10-15T16:45:00.000Z,2,Europa League,Salzburg,10013,Milan,8564,xG non-penalty,0.81,3.38
+6112294,2026-10-15T16:45:00.000Z,2,Europa League,Salzburg,10013,Milan,8564,xG on target (xGOT),0.07,4.68
+6112299,2026-09-17T19:00:00.000Z,1,Europa League,Celtic,9925,Ferencváros,8222,Expected goals (xG),1.30,1.15
+6112299,2026-09-17T19:00:00.000Z,1,Europa League,Celtic,9925,Ferencváros,8222,xG open play,0.97,0.58
+6112299,2026-09-17T19:00:00.000Z,1,Europa League,Celtic,9925,Ferencváros,8222,xG set play,0.33,0.57
+6112299,2026-09-17T19:00:00.000Z,1,Europa League,Celtic,9925,Ferencváros,8222,xG non-penalty,1.30,1.15
+6112299,2026-09-17T19:00:00.000Z,1,Europa League,Celtic,9925,Ferencváros,8222,xG on target (xGOT),1.14,2.19
+6112300,2026-10-22T19:00:00.000Z,3,Europa League,Celtic,9925,Celta Vigo,9910,Expected goals (xG),0.48,1.30
+6112300,2026-10-22T19:00:00.000Z,3,Europa League,Celtic,9925,Celta Vigo,9910,xG open play,0.40,1.03
+6112300,2026-10-22T19:00:00.000Z,3,Europa League,Celtic,9925,Celta Vigo,9910,xG set play,0.08,0.28
+6112300,2026-10-22T19:00:00.000Z,3,Europa League,Celtic,9925,Celta Vigo,9910,xG non-penalty,0.48,1.30
+6112300,2026-10-22T19:00:00.000Z,3,Europa League,Celtic,9925,Celta Vigo,9910,xG on target (xGOT),0.99,1.13
+6112305,2026-10-15T16:45:00.000Z,2,Europa League,Sparta Prague,10247,Lillestrøm,8476,Expected goals (xG),1.04,0.78
+6112305,2026-10-15T16:45:00.000Z,2,Europa League,Sparta Prague,10247,Lillestrøm,8476,xG open play,0.53,0.78
+6112305,2026-10-15T16:45:00.000Z,2,Europa League,Sparta Prague,10247,Lillestrøm,8476,xG set play,0.51,0.00
+6112305,2026-10-15T16:45:00.000Z,2,Europa League,Sparta Prague,10247,Lillestrøm,8476,xG non-penalty,1.04,0.78
+6112305,2026-10-15T16:45:00.000Z,2,Europa League,Sparta Prague,10247,Lillestrøm,8476,xG on target (xGOT),0.68,0.47
+6112309,2026-10-15T19:00:00.000Z,2,Europa League,Rennes,9851,OFI Crete,7753,Expected goals (xG),1.46,0.06
+6112309,2026-10-15T19:00:00.000Z,2,Europa League,Rennes,9851,OFI Crete,7753,xG open play,1.12,0.06
+6112309,2026-10-15T19:00:00.000Z,2,Europa League,Rennes,9851,OFI Crete,7753,xG set play,0.34,0.00
+6112309,2026-10-15T19:00:00.000Z,2,Europa League,Rennes,9851,OFI Crete,7753,xG non-penalty,1.46,0.06
+6112309,2026-10-15T19:00:00.000Z,2,Europa League,Rennes,9851,OFI Crete,7753,xG on target (xGOT),2.30,0.51
+6112310,2026-09-16T19:00:00.000Z,1,Europa League,Anderlecht,8635,Lyon,9748,Expected goals (xG),1.82,1.20
+6112310,2026-09-16T19:00:00.000Z,1,Europa League,Anderlecht,8635,Lyon,9748,xG open play,1.02,0.84
+6112310,2026-09-16T19:00:00.000Z,1,Europa League,Anderlecht,8635,Lyon,9748,xG set play,0.80,0.37
+6112310,2026-09-16T19:00:00.000Z,1,Europa League,Anderlecht,8635,Lyon,9748,xG non-penalty,1.82,1.20
+6112310,2026-09-16T19:00:00.000Z,1,Europa League,Anderlecht,8635,Lyon,9748,xG on target (xGOT),0.47,2.14
+6112314,2026-10-22T16:45:00.000Z,3,Europa League,Sturm Graz,10014,Marseille,8592,Expected goals (xG),1.79,0.74
+6112314,2026-10-22T16:45:00.000Z,3,Europa League,Sturm Graz,10014,Marseille,8592,xG open play,1.48,0.68
+6112314,2026-10-22T16:45:00.000Z,3,Europa League,Sturm Graz,10014,Marseille,8592,xG set play,0.31,0.06
+6112314,2026-10-22T16:45:00.000Z,3,Europa League,Sturm Graz,10014,Marseille,8592,xG non-penalty,1.79,0.74
+6112314,2026-10-22T16:45:00.000Z,3,Europa League,Sturm Graz,10014,Marseille,8592,xG on target (xGOT),2.12,0.03
+6112315,2026-09-16T19:00:00.000Z,1,Europa League,Sturm Graz,10014,Rennes,9851,Expected goals (xG),0.73,1.75
+6112315,2026-09-16T19:00:00.000Z,1,Europa League,Sturm Graz,10014,Rennes,9851,xG open play,0.46,1.38
+6112315,2026-09-16T19:00:00.000Z,1,Europa League,Sturm Graz,10014,Rennes,9851,xG set play,0.27,0.37
+6112315,2026-09-16T19:00:00.000Z,1,Europa League,Sturm Graz,10014,Rennes,9851,xG non-penalty,0.73,1.75
+6112315,2026-09-16T19:00:00.000Z,1,Europa League,Sturm Graz,10014,Rennes,9851,xG on target (xGOT),0.32,0.73
+6112318,2026-10-15T16:45:00.000Z,2,Europa League,Lech Poznań,2182,Bayer Leverkusen,8178,Expected goals (xG),0.50,5.16
+6112318,2026-10-15T16:45:00.000Z,2,Europa League,Lech Poznań,2182,Bayer Leverkusen,8178,xG open play,0.44,3.33
+6112318,2026-10-15T16:45:00.000Z,2,Europa League,Lech Poznań,2182,Bayer Leverkusen,8178,xG set play,0.06,0.25
+6112318,2026-10-15T16:45:00.000Z,2,Europa League,Lech Poznań,2182,Bayer Leverkusen,8178,xG non-penalty,0.50,3.58
+6112318,2026-10-15T16:45:00.000Z,2,Europa League,Lech Poznań,2182,Bayer Leverkusen,8178,xG on target (xGOT),0.34,4.38
+6112320,2026-10-22T16:45:00.000Z,3,Europa League,Lech Poznań,2182,Sunderland,8472,Expected goals (xG),2.64,2.97
+6112320,2026-10-22T16:45:00.000Z,3,Europa League,Lech Poznań,2182,Sunderland,8472,xG open play,2.47,2.83
+6112320,2026-10-22T16:45:00.000Z,3,Europa League,Lech Poznań,2182,Sunderland,8472,xG set play,0.17,0.14
+6112320,2026-10-22T16:45:00.000Z,3,Europa League,Lech Poznań,2182,Sunderland,8472,xG non-penalty,2.64,2.97
+6112320,2026-10-22T16:45:00.000Z,3,Europa League,Lech Poznań,2182,Sunderland,8472,xG on target (xGOT),2.23,2.35
+6112324,2026-09-17T19:00:00.000Z,1,Europa League,Crystal Palace,9826,Lech Poznań,2182,Expected goals (xG),2.23,1.55
+6112324,2026-09-17T19:00:00.000Z,1,Europa League,Crystal Palace,9826,Lech Poznań,2182,xG open play,1.34,1.45
+6112324,2026-09-17T19:00:00.000Z,1,Europa League,Crystal Palace,9826,Lech Poznań,2182,xG set play,0.10,0.09
+6112324,2026-09-17T19:00:00.000Z,1,Europa League,Crystal Palace,9826,Lech Poznań,2182,xG non-penalty,1.44,1.55
+6112324,2026-09-17T19:00:00.000Z,1,Europa League,Crystal Palace,9826,Lech Poznań,2182,xG on target (xGOT),3.11,1.34
+6112326,2026-10-22T19:00:00.000Z,3,Europa League,AFC Bournemouth,8678,Milan,8564,Expected goals (xG),3.14,0.11
+6112326,2026-10-22T19:00:00.000Z,3,Europa League,AFC Bournemouth,8678,Milan,8564,xG open play,1.06,0.02
+6112326,2026-10-22T19:00:00.000Z,3,Europa League,AFC Bournemouth,8678,Milan,8564,xG set play,0.51,0.09
+6112326,2026-10-22T19:00:00.000Z,3,Europa League,AFC Bournemouth,8678,Milan,8564,xG non-penalty,1.56,0.11
+6112326,2026-10-22T19:00:00.000Z,3,Europa League,AFC Bournemouth,8678,Milan,8564,xG on target (xGOT),2.91,0.00
+6112328,2026-10-15T19:00:00.000Z,2,Europa League,AFC Bournemouth,8678,Sturm Graz,10014,Expected goals (xG),2.84,0.35
+6112328,2026-10-15T19:00:00.000Z,2,Europa League,AFC Bournemouth,8678,Sturm Graz,10014,xG open play,0.93,0.29
+6112328,2026-10-15T19:00:00.000Z,2,Europa League,AFC Bournemouth,8678,Sturm Graz,10014,xG set play,1.12,0.06
+6112328,2026-10-15T19:00:00.000Z,2,Europa League,AFC Bournemouth,8678,Sturm Graz,10014,xG non-penalty,2.06,0.35
+6112328,2026-10-15T19:00:00.000Z,2,Europa League,AFC Bournemouth,8678,Sturm Graz,10014,xG on target (xGOT),1.59,0.04
+6112330,2026-09-16T19:00:00.000Z,1,Europa League,Sunderland,8472,AZ Alkmaar,10229,Expected goals (xG),2.96,1.32
+6112330,2026-09-16T19:00:00.000Z,1,Europa League,Sunderland,8472,AZ Alkmaar,10229,xG open play,1.32,1.22
+6112330,2026-09-16T19:00:00.000Z,1,Europa League,Sunderland,8472,AZ Alkmaar,10229,xG set play,0.85,0.10
+6112330,2026-09-16T19:00:00.000Z,1,Europa League,Sunderland,8472,AZ Alkmaar,10229,xG non-penalty,2.17,1.32
+6112330,2026-09-16T19:00:00.000Z,1,Europa League,Sunderland,8472,AZ Alkmaar,10229,xG on target (xGOT),1.16,0.83
+6112335,2026-10-22T19:00:00.000Z,3,Europa League,NK Celje,4622,Salzburg,10013,Expected goals (xG),1.47,1.66
+6112335,2026-10-22T19:00:00.000Z,3,Europa League,NK Celje,4622,Salzburg,10013,xG open play,1.41,1.61
+6112335,2026-10-22T19:00:00.000Z,3,Europa League,NK Celje,4622,Salzburg,10013,xG set play,0.06,0.05
+6112335,2026-10-22T19:00:00.000Z,3,Europa League,NK Celje,4622,Salzburg,10013,xG non-penalty,1.47,1.66
+6112335,2026-10-22T19:00:00.000Z,3,Europa League,NK Celje,4622,Salzburg,10013,xG on target (xGOT),1.90,1.59
+6112336,2026-10-15T16:45:00.000Z,2,Europa League,NK Celje,4622,Omonia Nicosia,8044,Expected goals (xG),0.89,2.06
+6112336,2026-10-15T16:45:00.000Z,2,Europa League,NK Celje,4622,Omonia Nicosia,8044,xG open play,0.51,1.94
+6112336,2026-10-15T16:45:00.000Z,2,Europa League,NK Celje,4622,Omonia Nicosia,8044,xG set play,0.38,0.13
+6112336,2026-10-15T16:45:00.000Z,2,Europa League,NK Celje,4622,Omonia Nicosia,8044,xG non-penalty,0.89,2.06
+6112336,2026-10-15T16:45:00.000Z,2,Europa League,NK Celje,4622,Omonia Nicosia,8044,xG on target (xGOT),0.56,2.14
+6112339,2026-10-22T19:00:00.000Z,3,Europa League,Jagiellonia Białystok,1957,Anderlecht,8635,Expected goals (xG),0.36,1.00
+6112339,2026-10-22T19:00:00.000Z,3,Europa League,Jagiellonia Białystok,1957,Anderlecht,8635,xG open play,0.32,0.84
+6112339,2026-10-22T19:00:00.000Z,3,Europa League,Jagiellonia Białystok,1957,Anderlecht,8635,xG set play,0.03,0.16
+6112339,2026-10-22T19:00:00.000Z,3,Europa League,Jagiellonia Białystok,1957,Anderlecht,8635,xG non-penalty,0.36,1.00
+6112339,2026-10-22T19:00:00.000Z,3,Europa League,Jagiellonia Białystok,1957,Anderlecht,8635,xG on target (xGOT),0.03,2.51
+6112341,2026-10-15T19:00:00.000Z,2,Europa League,Jagiellonia Białystok,1957,Ararat Armenia,866109,Expected goals (xG),2.01,0.96
+6112341,2026-10-15T19:00:00.000Z,2,Europa League,Jagiellonia Białystok,1957,Ararat Armenia,866109,xG open play,1.93,0.76
+6112341,2026-10-15T19:00:00.000Z,2,Europa League,Jagiellonia Białystok,1957,Ararat Armenia,866109,xG set play,0.09,0.21
+6112341,2026-10-15T19:00:00.000Z,2,Europa League,Jagiellonia Białystok,1957,Ararat Armenia,866109,xG non-penalty,2.01,0.96
+6112341,2026-10-15T19:00:00.000Z,2,Europa League,Jagiellonia Białystok,1957,Ararat Armenia,866109,xG on target (xGOT),1.72,0.35
+6112342,2026-10-22T19:00:00.000Z,3,Europa League,Omonia Nicosia,8044,Benfica,9772,Expected goals (xG),0.83,3.02
+6112342,2026-10-22T19:00:00.000Z,3,Europa League,Omonia Nicosia,8044,Benfica,9772,xG open play,0.83,2.64
+6112342,2026-10-22T19:00:00.000Z,3,Europa League,Omonia Nicosia,8044,Benfica,9772,xG set play,0.00,0.38
+6112342,2026-10-22T19:00:00.000Z,3,Europa League,Omonia Nicosia,8044,Benfica,9772,xG non-penalty,0.83,3.02
+6112342,2026-10-22T19:00:00.000Z,3,Europa League,Omonia Nicosia,8044,Benfica,9772,xG on target (xGOT),1.12,3.18
+6112344,2026-09-16T16:45:00.000Z,1,Europa League,Omonia Nicosia,8044,Celta Vigo,9910,Expected goals (xG),0.30,1.46
+6112344,2026-09-16T16:45:00.000Z,1,Europa League,Omonia Nicosia,8044,Celta Vigo,9910,xG open play,0.18,0.62
+6112344,2026-09-16T16:45:00.000Z,1,Europa League,Omonia Nicosia,8044,Celta Vigo,9910,xG set play,0.11,0.84
+6112344,2026-09-16T16:45:00.000Z,1,Europa League,Omonia Nicosia,8044,Celta Vigo,9910,xG non-penalty,0.30,1.46
+6112344,2026-09-16T16:45:00.000Z,1,Europa League,Omonia Nicosia,8044,Celta Vigo,9910,xG on target (xGOT),1.03,0.25
+6112346,2026-10-15T19:00:00.000Z,2,Europa League,Celta Vigo,9910,Juventus,9885,Expected goals (xG),1.00,1.89
+6112346,2026-10-15T19:00:00.000Z,2,Europa League,Celta Vigo,9910,Juventus,9885,xG open play,1.00,1.67
+6112346,2026-10-15T19:00:00.000Z,2,Europa League,Celta Vigo,9910,Juventus,9885,xG set play,0.00,0.23
+6112346,2026-10-15T19:00:00.000Z,2,Europa League,Celta Vigo,9910,Juventus,9885,xG non-penalty,1.00,1.89
+6112346,2026-10-15T19:00:00.000Z,2,Europa League,Celta Vigo,9910,Juventus,9885,xG on target (xGOT),0.85,1.70
+6112350,2026-10-22T19:00:00.000Z,3,Europa League,Hoffenheim,8226,Lyon,9748,Expected goals (xG),2.09,0.87
+6112350,2026-10-22T19:00:00.000Z,3,Europa League,Hoffenheim,8226,Lyon,9748,xG open play,1.16,0.56
+6112350,2026-10-22T19:00:00.000Z,3,Europa League,Hoffenheim,8226,Lyon,9748,xG set play,0.93,0.31
+6112350,2026-10-22T19:00:00.000Z,3,Europa League,Hoffenheim,8226,Lyon,9748,xG non-penalty,2.09,0.87
+6112350,2026-10-22T19:00:00.000Z,3,Europa League,Hoffenheim,8226,Lyon,9748,xG on target (xGOT),2.51,0.63
+6112353,2026-10-15T19:00:00.000Z,2,Europa League,Hoffenheim,8226,Beşiktaş,10188,Expected goals (xG),1.15,3.33
+6112353,2026-10-15T19:00:00.000Z,2,Europa League,Hoffenheim,8226,Beşiktaş,10188,xG open play,0.60,2.21
+6112353,2026-10-15T19:00:00.000Z,2,Europa League,Hoffenheim,8226,Beşiktaş,10188,xG set play,0.54,1.12
+6112353,2026-10-15T19:00:00.000Z,2,Europa League,Hoffenheim,8226,Beşiktaş,10188,xG non-penalty,1.15,3.33
+6112353,2026-10-15T19:00:00.000Z,2,Europa League,Hoffenheim,8226,Beşiktaş,10188,xG on target (xGOT),1.00,2.12
+6112354,2026-09-17T19:00:00.000Z,1,Europa League,Beşiktaş,10188,Marseille,8592,Expected goals (xG),2.93,1.26
+6112354,2026-09-17T19:00:00.000Z,1,Europa League,Beşiktaş,10188,Marseille,8592,xG open play,2.81,1.20
+6112354,2026-09-17T19:00:00.000Z,1,Europa League,Beşiktaş,10188,Marseille,8592,xG set play,0.12,0.06
+6112354,2026-09-17T19:00:00.000Z,1,Europa League,Beşiktaş,10188,Marseille,8592,xG non-penalty,2.93,1.26
+6112354,2026-09-17T19:00:00.000Z,1,Europa League,Beşiktaş,10188,Marseille,8592,xG on target (xGOT),3.79,1.01
+6112356,2026-10-22T19:00:00.000Z,3,Europa League,Beşiktaş,10188,Crystal Palace,9826,Expected goals (xG),0.69,0.44
+6112356,2026-10-22T19:00:00.000Z,3,Europa League,Beşiktaş,10188,Crystal Palace,9826,xG open play,0.52,0.31
+6112356,2026-10-22T19:00:00.000Z,3,Europa League,Beşiktaş,10188,Crystal Palace,9826,xG set play,0.16,0.13
+6112356,2026-10-22T19:00:00.000Z,3,Europa League,Beşiktaş,10188,Crystal Palace,9826,xG non-penalty,0.69,0.44
+6112356,2026-10-22T19:00:00.000Z,3,Europa League,Beşiktaş,10188,Crystal Palace,9826,xG on target (xGOT),0.90,1.07
+6112360,2026-10-15T16:45:00.000Z,2,Europa League,Torreense,212820,Sunderland,8472,Expected goals (xG),0.04,1.79
+6112360,2026-10-15T16:45:00.000Z,2,Europa League,Torreense,212820,Sunderland,8472,xG open play,0.04,0.99
+6112360,2026-10-15T16:45:00.000Z,2,Europa League,Torreense,212820,Sunderland,8472,xG set play,0.00,0.80
+6112360,2026-10-15T16:45:00.000Z,2,Europa League,Torreense,212820,Sunderland,8472,xG non-penalty,0.04,1.79
+6112360,2026-10-15T16:45:00.000Z,2,Europa League,Torreense,212820,Sunderland,8472,xG on target (xGOT),0.49,2.40
+6112363,2026-09-16T19:00:00.000Z,1,Europa League,Hapoel Beer Sheva,9754,Dinamo Zagreb,10156,Expected goals (xG),0.96,0.30
+6112363,2026-09-16T19:00:00.000Z,1,Europa League,Hapoel Beer Sheva,9754,Dinamo Zagreb,10156,xG open play,0.64,0.28
+6112363,2026-09-16T19:00:00.000Z,1,Europa League,Hapoel Beer Sheva,9754,Dinamo Zagreb,10156,xG set play,0.32,0.02
+6112363,2026-09-16T19:00:00.000Z,1,Europa League,Hapoel Beer Sheva,9754,Dinamo Zagreb,10156,xG non-penalty,0.96,0.30
+6112363,2026-09-16T19:00:00.000Z,1,Europa League,Hapoel Beer Sheva,9754,Dinamo Zagreb,10156,xG on target (xGOT),0.21,0.08
+6112369,2026-10-15T19:00:00.000Z,2,Europa League,NEC Nijmegen,8464,Levski Sofia,8632,Expected goals (xG),1.97,1.34
+6112369,2026-10-15T19:00:00.000Z,2,Europa League,NEC Nijmegen,8464,Levski Sofia,8632,xG open play,1.96,1.25
+6112369,2026-10-15T19:00:00.000Z,2,Europa League,NEC Nijmegen,8464,Levski Sofia,8632,xG set play,0.01,0.08
+6112369,2026-10-15T19:00:00.000Z,2,Europa League,NEC Nijmegen,8464,Levski Sofia,8632,xG non-penalty,1.97,1.34
+6112369,2026-10-15T19:00:00.000Z,2,Europa League,NEC Nijmegen,8464,Levski Sofia,8632,xG on target (xGOT),2.89,1.12
+6112370,2026-10-22T16:45:00.000Z,3,Europa League,OFI Crete,7753,Bayer Leverkusen,8178,Expected goals (xG),0.24,3.40
+6112370,2026-10-22T16:45:00.000Z,3,Europa League,OFI Crete,7753,Bayer Leverkusen,8178,xG open play,0.19,3.06
+6112370,2026-10-22T16:45:00.000Z,3,Europa League,OFI Crete,7753,Bayer Leverkusen,8178,xG set play,0.05,0.35
+6112370,2026-10-22T16:45:00.000Z,3,Europa League,OFI Crete,7753,Bayer Leverkusen,8178,xG non-penalty,0.24,3.40
+6112370,2026-10-22T16:45:00.000Z,3,Europa League,OFI Crete,7753,Bayer Leverkusen,8178,xG on target (xGOT),0.83,3.72
+6112373,2026-09-17T16:45:00.000Z,1,Europa League,OFI Crete,7753,Hoffenheim,8226,Expected goals (xG),1.41,1.74
+6112373,2026-09-17T16:45:00.000Z,1,Europa League,OFI Crete,7753,Hoffenheim,8226,xG open play,1.19,1.38
+6112373,2026-09-17T16:45:00.000Z,1,Europa League,OFI Crete,7753,Hoffenheim,8226,xG set play,0.22,0.36
+6112373,2026-09-17T16:45:00.000Z,1,Europa League,OFI Crete,7753,Hoffenheim,8226,xG non-penalty,1.41,1.74
+6112373,2026-09-17T16:45:00.000Z,1,Europa League,OFI Crete,7753,Hoffenheim,8226,xG on target (xGOT),1.34,1.07
+6112374,2026-10-22T19:00:00.000Z,3,Europa League,Lillestrøm,8476,Real Sociedad,8560,Expected goals (xG),2.25,2.44
+6112374,2026-10-22T19:00:00.000Z,3,Europa League,Lillestrøm,8476,Real Sociedad,8560,xG open play,1.46,2.27
+6112374,2026-10-22T19:00:00.000Z,3,Europa League,Lillestrøm,8476,Real Sociedad,8560,xG set play,0.00,0.17
+6112374,2026-10-22T19:00:00.000Z,3,Europa League,Lillestrøm,8476,Real Sociedad,8560,xG non-penalty,1.46,2.44
+6112374,2026-10-22T19:00:00.000Z,3,Europa League,Lillestrøm,8476,Real Sociedad,8560,xG on target (xGOT),0.76,4.49
+6112377,2026-09-17T19:00:00.000Z,1,Europa League,Lillestrøm,8476,Torreense,212820,Expected goals (xG),2.58,1.52
+6112377,2026-09-17T19:00:00.000Z,1,Europa League,Lillestrøm,8476,Torreense,212820,xG open play,1.68,1.44
+6112377,2026-09-17T19:00:00.000Z,1,Europa League,Lillestrøm,8476,Torreense,212820,xG set play,0.91,0.08
+6112377,2026-09-17T19:00:00.000Z,1,Europa League,Lillestrøm,8476,Torreense,212820,xG non-penalty,2.58,1.52
+6112377,2026-09-17T19:00:00.000Z,1,Europa League,Lillestrøm,8476,Torreense,212820,xG on target (xGOT),1.83,1.79
+6112379,2026-09-17T16:45:00.000Z,1,Europa League,Levski Sofia,8632,Salzburg,10013,Expected goals (xG),0.93,1.59
+6112379,2026-09-17T16:45:00.000Z,1,Europa League,Levski Sofia,8632,Salzburg,10013,xG open play,0.68,1.51
+6112379,2026-09-17T16:45:00.000Z,1,Europa League,Levski Sofia,8632,Salzburg,10013,xG set play,0.25,0.08
+6112379,2026-09-17T16:45:00.000Z,1,Europa League,Levski Sofia,8632,Salzburg,10013,xG non-penalty,0.93,1.59
+6112379,2026-09-17T16:45:00.000Z,1,Europa League,Levski Sofia,8632,Salzburg,10013,xG on target (xGOT),0.00,1.90
+6112382,2026-10-22T16:45:00.000Z,3,Europa League,Ararat Armenia,866109,AZ Alkmaar,10229,Expected goals (xG),0.35,1.83
+6112382,2026-10-22T16:45:00.000Z,3,Europa League,Ararat Armenia,866109,AZ Alkmaar,10229,xG open play,0.17,1.38
+6112382,2026-10-22T16:45:00.000Z,3,Europa League,Ararat Armenia,866109,AZ Alkmaar,10229,xG set play,0.18,0.44
+6112382,2026-10-22T16:45:00.000Z,3,Europa League,Ararat Armenia,866109,AZ Alkmaar,10229,xG non-penalty,0.35,1.83
+6112382,2026-10-22T16:45:00.000Z,3,Europa League,Ararat Armenia,866109,AZ Alkmaar,10229,xG on target (xGOT),0.13,2.57
+6112383,2026-09-16T16:45:00.000Z,1,Europa League,Ararat Armenia,866109,Sparta Prague,10247,Expected goals (xG),1.92,2.62
+6112383,2026-09-16T16:45:00.000Z,1,Europa League,Ararat Armenia,866109,Sparta Prague,10247,xG open play,0.86,1.51
+6112383,2026-09-16T16:45:00.000Z,1,Europa League,Ararat Armenia,866109,Sparta Prague,10247,xG set play,1.05,1.11
+6112383,2026-09-16T16:45:00.000Z,1,Europa League,Ararat Armenia,866109,Sparta Prague,10247,xG non-penalty,1.92,2.62
+6112383,2026-09-16T16:45:00.000Z,1,Europa League,Ararat Armenia,866109,Sparta Prague,10247,xG on target (xGOT),1.06,4.08

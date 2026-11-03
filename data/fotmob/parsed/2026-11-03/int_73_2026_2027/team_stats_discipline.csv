@@ -1,0 +1,163 @@
+match_id,match_date,match_round,league_name,home_team,home_team_id,away_team,away_team_id,stat,home,away
+6112244,2026-09-16T19:00:00.000Z,1,Europa League,Bayer Leverkusen,8178,NK Celje,4622,Yellow cards,0,0
+6112244,2026-09-16T19:00:00.000Z,1,Europa League,Bayer Leverkusen,8178,NK Celje,4622,Red cards,0,0
+6112244,2026-09-16T19:00:00.000Z,1,Europa League,Bayer Leverkusen,8178,NK Celje,4622,Fouls committed,16,10
+6112247,2026-10-15T19:00:00.000Z,2,Europa League,Benfica,9772,Celtic,9925,Yellow cards,3,0
+6112247,2026-10-15T19:00:00.000Z,2,Europa League,Benfica,9772,Celtic,9925,Red cards,0,0
+6112247,2026-10-15T19:00:00.000Z,2,Europa League,Benfica,9772,Celtic,9925,Fouls committed,9,7
+6112251,2026-10-22T16:45:00.000Z,3,Europa League,Juventus,9885,Rennes,9851,Yellow cards,1,1
+6112251,2026-10-22T16:45:00.000Z,3,Europa League,Juventus,9885,Rennes,9851,Red cards,0,0
+6112251,2026-10-22T16:45:00.000Z,3,Europa League,Juventus,9885,Rennes,9851,Fouls committed,14,10
+6112253,2026-09-17T19:00:00.000Z,1,Europa League,Juventus,9885,NEC Nijmegen,8464,Yellow cards,1,1
+6112253,2026-09-17T19:00:00.000Z,1,Europa League,Juventus,9885,NEC Nijmegen,8464,Red cards,0,0
+6112253,2026-09-17T19:00:00.000Z,1,Europa League,Juventus,9885,NEC Nijmegen,8464,Fouls committed,9,19
+6112254,2026-09-16T19:00:00.000Z,1,Europa League,Milan,8564,Benfica,9772,Yellow cards,1,5
+6112254,2026-09-16T19:00:00.000Z,1,Europa League,Milan,8564,Benfica,9772,Red cards,0,0
+6112254,2026-09-16T19:00:00.000Z,1,Europa League,Milan,8564,Benfica,9772,Fouls committed,14,12
+6112260,2026-10-15T16:45:00.000Z,2,Europa League,Lyon,9748,Crystal Palace,9826,Yellow cards,1,3
+6112260,2026-10-15T16:45:00.000Z,2,Europa League,Lyon,9748,Crystal Palace,9826,Red cards,0,0
+6112260,2026-10-15T16:45:00.000Z,2,Europa League,Lyon,9748,Crystal Palace,9826,Fouls committed,4,8
+6112265,2026-10-15T16:45:00.000Z,2,Europa League,AZ Alkmaar,10229,Hapoel Beer Sheva,9754,Yellow cards,4,4
+6112265,2026-10-15T16:45:00.000Z,2,Europa League,AZ Alkmaar,10229,Hapoel Beer Sheva,9754,Red cards,0,0
+6112265,2026-10-15T16:45:00.000Z,2,Europa League,AZ Alkmaar,10229,Hapoel Beer Sheva,9754,Fouls committed,14,17
+6112267,2026-10-22T19:00:00.000Z,3,Europa League,Olympiacos,8638,Sparta Prague,10247,Yellow cards,2,4
+6112267,2026-10-22T19:00:00.000Z,3,Europa League,Olympiacos,8638,Sparta Prague,10247,Red cards,0,0
+6112267,2026-10-22T19:00:00.000Z,3,Europa League,Olympiacos,8638,Sparta Prague,10247,Fouls committed,7,13
+6112268,2026-09-16T19:00:00.000Z,1,Europa League,Olympiacos,8638,Jagiellonia Białystok,1957,Yellow cards,2,3
+6112268,2026-09-16T19:00:00.000Z,1,Europa League,Olympiacos,8638,Jagiellonia Białystok,1957,Red cards,0,0
+6112268,2026-09-16T19:00:00.000Z,1,Europa League,Olympiacos,8638,Jagiellonia Białystok,1957,Fouls committed,10,13
+6112272,2026-09-17T19:00:00.000Z,1,Europa League,Real Sociedad,8560,AFC Bournemouth,8678,Yellow cards,3,3
+6112272,2026-09-17T19:00:00.000Z,1,Europa League,Real Sociedad,8560,AFC Bournemouth,8678,Red cards,0,0
+6112272,2026-09-17T19:00:00.000Z,1,Europa League,Real Sociedad,8560,AFC Bournemouth,8678,Fouls committed,14,13
+6112274,2026-10-15T19:00:00.000Z,2,Europa League,Marseille,8592,Olympiacos,8638,Yellow cards,2,2
+6112274,2026-10-15T19:00:00.000Z,2,Europa League,Marseille,8592,Olympiacos,8638,Red cards,0,0
+6112274,2026-10-15T19:00:00.000Z,2,Europa League,Marseille,8592,Olympiacos,8638,Fouls committed,15,11
+6112279,2026-10-15T19:00:00.000Z,2,Europa League,Ferencváros,8222,Viktoria Plzeň,6033,Yellow cards,3,1
+6112279,2026-10-15T19:00:00.000Z,2,Europa League,Ferencváros,8222,Viktoria Plzeň,6033,Red cards,0,0
+6112279,2026-10-15T19:00:00.000Z,2,Europa League,Ferencváros,8222,Viktoria Plzeň,6033,Fouls committed,11,15
+6112281,2026-10-22T16:45:00.000Z,3,Europa League,Ferencváros,8222,Torreense,212820,Yellow cards,4,2
+6112281,2026-10-22T16:45:00.000Z,3,Europa League,Ferencváros,8222,Torreense,212820,Red cards,0,0
+6112281,2026-10-22T16:45:00.000Z,3,Europa League,Ferencváros,8222,Torreense,212820,Fouls committed,18,11
+6112283,2026-09-17T19:00:00.000Z,1,Europa League,Viktoria Plzeň,6033,Union St.Gilloise,7978,Yellow cards,2,2
+6112283,2026-09-17T19:00:00.000Z,1,Europa League,Viktoria Plzeň,6033,Union St.Gilloise,7978,Red cards,0,0
+6112283,2026-09-17T19:00:00.000Z,1,Europa League,Viktoria Plzeň,6033,Union St.Gilloise,7978,Fouls committed,13,11
+6112285,2026-10-22T19:00:00.000Z,3,Europa League,Viktoria Plzeň,6033,Levski Sofia,8632,Yellow cards,1,1
+6112285,2026-10-22T19:00:00.000Z,3,Europa League,Viktoria Plzeň,6033,Levski Sofia,8632,Red cards,0,0
+6112285,2026-10-22T19:00:00.000Z,3,Europa League,Viktoria Plzeň,6033,Levski Sofia,8632,Fouls committed,9,11
+6112286,2026-10-15T16:45:00.000Z,2,Europa League,Union St.Gilloise,7978,Real Sociedad,8560,Yellow cards,2,1
+6112286,2026-10-15T16:45:00.000Z,2,Europa League,Union St.Gilloise,7978,Real Sociedad,8560,Red cards,0,0
+6112286,2026-10-15T16:45:00.000Z,2,Europa League,Union St.Gilloise,7978,Real Sociedad,8560,Fouls committed,15,13
+6112289,2026-10-22T16:45:00.000Z,3,Europa League,Union St.Gilloise,7978,Hapoel Beer Sheva,9754,Yellow cards,2,3
+6112289,2026-10-22T16:45:00.000Z,3,Europa League,Union St.Gilloise,7978,Hapoel Beer Sheva,9754,Red cards,0,0
+6112289,2026-10-22T16:45:00.000Z,3,Europa League,Union St.Gilloise,7978,Hapoel Beer Sheva,9754,Fouls committed,6,13
+6112291,2026-10-15T19:00:00.000Z,2,Europa League,Dinamo Zagreb,10156,Anderlecht,8635,Yellow cards,2,2
+6112291,2026-10-15T19:00:00.000Z,2,Europa League,Dinamo Zagreb,10156,Anderlecht,8635,Red cards,0,0
+6112291,2026-10-15T19:00:00.000Z,2,Europa League,Dinamo Zagreb,10156,Anderlecht,8635,Fouls committed,21,13
+6112293,2026-10-22T16:45:00.000Z,3,Europa League,Dinamo Zagreb,10156,NEC Nijmegen,8464,Yellow cards,1,2
+6112293,2026-10-22T16:45:00.000Z,3,Europa League,Dinamo Zagreb,10156,NEC Nijmegen,8464,Red cards,0,0
+6112293,2026-10-22T16:45:00.000Z,3,Europa League,Dinamo Zagreb,10156,NEC Nijmegen,8464,Fouls committed,11,18
+6112294,2026-10-15T16:45:00.000Z,2,Europa League,Salzburg,10013,Milan,8564,Yellow cards,1,1
+6112294,2026-10-15T16:45:00.000Z,2,Europa League,Salzburg,10013,Milan,8564,Red cards,0,1
+6112294,2026-10-15T16:45:00.000Z,2,Europa League,Salzburg,10013,Milan,8564,Fouls committed,13,12
+6112299,2026-09-17T19:00:00.000Z,1,Europa League,Celtic,9925,Ferencváros,8222,Yellow cards,0,2
+6112299,2026-09-17T19:00:00.000Z,1,Europa League,Celtic,9925,Ferencváros,8222,Red cards,0,0
+6112299,2026-09-17T19:00:00.000Z,1,Europa League,Celtic,9925,Ferencváros,8222,Fouls committed,18,14
+6112300,2026-10-22T19:00:00.000Z,3,Europa League,Celtic,9925,Celta Vigo,9910,Yellow cards,4,0
+6112300,2026-10-22T19:00:00.000Z,3,Europa League,Celtic,9925,Celta Vigo,9910,Red cards,0,0
+6112300,2026-10-22T19:00:00.000Z,3,Europa League,Celtic,9925,Celta Vigo,9910,Fouls committed,10,5
+6112305,2026-10-15T16:45:00.000Z,2,Europa League,Sparta Prague,10247,Lillestrøm,8476,Yellow cards,3,2
+6112305,2026-10-15T16:45:00.000Z,2,Europa League,Sparta Prague,10247,Lillestrøm,8476,Red cards,0,0
+6112305,2026-10-15T16:45:00.000Z,2,Europa League,Sparta Prague,10247,Lillestrøm,8476,Fouls committed,12,9
+6112309,2026-10-15T19:00:00.000Z,2,Europa League,Rennes,9851,OFI Crete,7753,Yellow cards,3,2
+6112309,2026-10-15T19:00:00.000Z,2,Europa League,Rennes,9851,OFI Crete,7753,Red cards,0,0
+6112309,2026-10-15T19:00:00.000Z,2,Europa League,Rennes,9851,OFI Crete,7753,Fouls committed,13,11
+6112310,2026-09-16T19:00:00.000Z,1,Europa League,Anderlecht,8635,Lyon,9748,Yellow cards,0,2
+6112310,2026-09-16T19:00:00.000Z,1,Europa League,Anderlecht,8635,Lyon,9748,Red cards,0,0
+6112310,2026-09-16T19:00:00.000Z,1,Europa League,Anderlecht,8635,Lyon,9748,Fouls committed,14,12
+6112314,2026-10-22T16:45:00.000Z,3,Europa League,Sturm Graz,10014,Marseille,8592,Yellow cards,3,3
+6112314,2026-10-22T16:45:00.000Z,3,Europa League,Sturm Graz,10014,Marseille,8592,Red cards,0,0
+6112314,2026-10-22T16:45:00.000Z,3,Europa League,Sturm Graz,10014,Marseille,8592,Fouls committed,23,9
+6112315,2026-09-16T19:00:00.000Z,1,Europa League,Sturm Graz,10014,Rennes,9851,Yellow cards,2,0
+6112315,2026-09-16T19:00:00.000Z,1,Europa League,Sturm Graz,10014,Rennes,9851,Red cards,0,0
+6112315,2026-09-16T19:00:00.000Z,1,Europa League,Sturm Graz,10014,Rennes,9851,Fouls committed,12,6
+6112318,2026-10-15T16:45:00.000Z,2,Europa League,Lech Poznań,2182,Bayer Leverkusen,8178,Yellow cards,1,2
+6112318,2026-10-15T16:45:00.000Z,2,Europa League,Lech Poznań,2182,Bayer Leverkusen,8178,Red cards,0,0
+6112318,2026-10-15T16:45:00.000Z,2,Europa League,Lech Poznań,2182,Bayer Leverkusen,8178,Fouls committed,5,16
+6112320,2026-10-22T16:45:00.000Z,3,Europa League,Lech Poznań,2182,Sunderland,8472,Yellow cards,0,1
+6112320,2026-10-22T16:45:00.000Z,3,Europa League,Lech Poznań,2182,Sunderland,8472,Red cards,0,0
+6112320,2026-10-22T16:45:00.000Z,3,Europa League,Lech Poznań,2182,Sunderland,8472,Fouls committed,7,13
+6112324,2026-09-17T19:00:00.000Z,1,Europa League,Crystal Palace,9826,Lech Poznań,2182,Yellow cards,0,0
+6112324,2026-09-17T19:00:00.000Z,1,Europa League,Crystal Palace,9826,Lech Poznań,2182,Red cards,0,1
+6112324,2026-09-17T19:00:00.000Z,1,Europa League,Crystal Palace,9826,Lech Poznań,2182,Fouls committed,11,7
+6112326,2026-10-22T19:00:00.000Z,3,Europa League,AFC Bournemouth,8678,Milan,8564,Yellow cards,2,3
+6112326,2026-10-22T19:00:00.000Z,3,Europa League,AFC Bournemouth,8678,Milan,8564,Red cards,0,1
+6112326,2026-10-22T19:00:00.000Z,3,Europa League,AFC Bournemouth,8678,Milan,8564,Fouls committed,18,15
+6112328,2026-10-15T19:00:00.000Z,2,Europa League,AFC Bournemouth,8678,Sturm Graz,10014,Yellow cards,3,3
+6112328,2026-10-15T19:00:00.000Z,2,Europa League,AFC Bournemouth,8678,Sturm Graz,10014,Red cards,0,0
+6112328,2026-10-15T19:00:00.000Z,2,Europa League,AFC Bournemouth,8678,Sturm Graz,10014,Fouls committed,11,18
+6112330,2026-09-16T19:00:00.000Z,1,Europa League,Sunderland,8472,AZ Alkmaar,10229,Yellow cards,3,2
+6112330,2026-09-16T19:00:00.000Z,1,Europa League,Sunderland,8472,AZ Alkmaar,10229,Red cards,0,0
+6112330,2026-09-16T19:00:00.000Z,1,Europa League,Sunderland,8472,AZ Alkmaar,10229,Fouls committed,14,13
+6112335,2026-10-22T19:00:00.000Z,3,Europa League,NK Celje,4622,Salzburg,10013,Yellow cards,2,2
+6112335,2026-10-22T19:00:00.000Z,3,Europa League,NK Celje,4622,Salzburg,10013,Red cards,0,0
+6112335,2026-10-22T19:00:00.000Z,3,Europa League,NK Celje,4622,Salzburg,10013,Fouls committed,14,10
+6112336,2026-10-15T16:45:00.000Z,2,Europa League,NK Celje,4622,Omonia Nicosia,8044,Yellow cards,4,2
+6112336,2026-10-15T16:45:00.000Z,2,Europa League,NK Celje,4622,Omonia Nicosia,8044,Red cards,0,0
+6112336,2026-10-15T16:45:00.000Z,2,Europa League,NK Celje,4622,Omonia Nicosia,8044,Fouls committed,9,9
+6112339,2026-10-22T19:00:00.000Z,3,Europa League,Jagiellonia Białystok,1957,Anderlecht,8635,Yellow cards,3,3
+6112339,2026-10-22T19:00:00.000Z,3,Europa League,Jagiellonia Białystok,1957,Anderlecht,8635,Red cards,0,0
+6112339,2026-10-22T19:00:00.000Z,3,Europa League,Jagiellonia Białystok,1957,Anderlecht,8635,Fouls committed,12,20
+6112341,2026-10-15T19:00:00.000Z,2,Europa League,Jagiellonia Białystok,1957,Ararat Armenia,866109,Yellow cards,3,2
+6112341,2026-10-15T19:00:00.000Z,2,Europa League,Jagiellonia Białystok,1957,Ararat Armenia,866109,Red cards,0,0
+6112341,2026-10-15T19:00:00.000Z,2,Europa League,Jagiellonia Białystok,1957,Ararat Armenia,866109,Fouls committed,22,14
+6112342,2026-10-22T19:00:00.000Z,3,Europa League,Omonia Nicosia,8044,Benfica,9772,Yellow cards,1,4
+6112342,2026-10-22T19:00:00.000Z,3,Europa League,Omonia Nicosia,8044,Benfica,9772,Red cards,0,0
+6112342,2026-10-22T19:00:00.000Z,3,Europa League,Omonia Nicosia,8044,Benfica,9772,Fouls committed,12,11
+6112344,2026-09-16T16:45:00.000Z,1,Europa League,Omonia Nicosia,8044,Celta Vigo,9910,Yellow cards,0,1
+6112344,2026-09-16T16:45:00.000Z,1,Europa League,Omonia Nicosia,8044,Celta Vigo,9910,Red cards,0,0
+6112344,2026-09-16T16:45:00.000Z,1,Europa League,Omonia Nicosia,8044,Celta Vigo,9910,Fouls committed,4,15
+6112346,2026-10-15T19:00:00.000Z,2,Europa League,Celta Vigo,9910,Juventus,9885,Yellow cards,2,2
+6112346,2026-10-15T19:00:00.000Z,2,Europa League,Celta Vigo,9910,Juventus,9885,Red cards,0,0
+6112346,2026-10-15T19:00:00.000Z,2,Europa League,Celta Vigo,9910,Juventus,9885,Fouls committed,12,19
+6112350,2026-10-22T19:00:00.000Z,3,Europa League,Hoffenheim,8226,Lyon,9748,Yellow cards,3,1
+6112350,2026-10-22T19:00:00.000Z,3,Europa League,Hoffenheim,8226,Lyon,9748,Red cards,0,0
+6112350,2026-10-22T19:00:00.000Z,3,Europa League,Hoffenheim,8226,Lyon,9748,Fouls committed,20,6
+6112353,2026-10-15T19:00:00.000Z,2,Europa League,Hoffenheim,8226,Beşiktaş,10188,Yellow cards,5,1
+6112353,2026-10-15T19:00:00.000Z,2,Europa League,Hoffenheim,8226,Beşiktaş,10188,Red cards,0,0
+6112353,2026-10-15T19:00:00.000Z,2,Europa League,Hoffenheim,8226,Beşiktaş,10188,Fouls committed,18,8
+6112354,2026-09-17T19:00:00.000Z,1,Europa League,Beşiktaş,10188,Marseille,8592,Yellow cards,2,1
+6112354,2026-09-17T19:00:00.000Z,1,Europa League,Beşiktaş,10188,Marseille,8592,Red cards,0,0
+6112354,2026-09-17T19:00:00.000Z,1,Europa League,Beşiktaş,10188,Marseille,8592,Fouls committed,11,12
+6112356,2026-10-22T19:00:00.000Z,3,Europa League,Beşiktaş,10188,Crystal Palace,9826,Yellow cards,2,1
+6112356,2026-10-22T19:00:00.000Z,3,Europa League,Beşiktaş,10188,Crystal Palace,9826,Red cards,1,0
+6112356,2026-10-22T19:00:00.000Z,3,Europa League,Beşiktaş,10188,Crystal Palace,9826,Fouls committed,11,16
+6112360,2026-10-15T16:45:00.000Z,2,Europa League,Torreense,212820,Sunderland,8472,Yellow cards,1,3
+6112360,2026-10-15T16:45:00.000Z,2,Europa League,Torreense,212820,Sunderland,8472,Red cards,0,0
+6112360,2026-10-15T16:45:00.000Z,2,Europa League,Torreense,212820,Sunderland,8472,Fouls committed,13,19
+6112363,2026-09-16T19:00:00.000Z,1,Europa League,Hapoel Beer Sheva,9754,Dinamo Zagreb,10156,Yellow cards,0,0
+6112363,2026-09-16T19:00:00.000Z,1,Europa League,Hapoel Beer Sheva,9754,Dinamo Zagreb,10156,Red cards,0,0
+6112363,2026-09-16T19:00:00.000Z,1,Europa League,Hapoel Beer Sheva,9754,Dinamo Zagreb,10156,Fouls committed,10,13
+6112369,2026-10-15T19:00:00.000Z,2,Europa League,NEC Nijmegen,8464,Levski Sofia,8632,Yellow cards,1,0
+6112369,2026-10-15T19:00:00.000Z,2,Europa League,NEC Nijmegen,8464,Levski Sofia,8632,Red cards,0,0
+6112369,2026-10-15T19:00:00.000Z,2,Europa League,NEC Nijmegen,8464,Levski Sofia,8632,Fouls committed,14,14
+6112370,2026-10-22T16:45:00.000Z,3,Europa League,OFI Crete,7753,Bayer Leverkusen,8178,Yellow cards,1,3
+6112370,2026-10-22T16:45:00.000Z,3,Europa League,OFI Crete,7753,Bayer Leverkusen,8178,Red cards,0,0
+6112370,2026-10-22T16:45:00.000Z,3,Europa League,OFI Crete,7753,Bayer Leverkusen,8178,Fouls committed,5,21
+6112373,2026-09-17T16:45:00.000Z,1,Europa League,OFI Crete,7753,Hoffenheim,8226,Yellow cards,2,3
+6112373,2026-09-17T16:45:00.000Z,1,Europa League,OFI Crete,7753,Hoffenheim,8226,Red cards,0,0
+6112373,2026-09-17T16:45:00.000Z,1,Europa League,OFI Crete,7753,Hoffenheim,8226,Fouls committed,8,23
+6112374,2026-10-22T19:00:00.000Z,3,Europa League,Lillestrøm,8476,Real Sociedad,8560,Yellow cards,1,2
+6112374,2026-10-22T19:00:00.000Z,3,Europa League,Lillestrøm,8476,Real Sociedad,8560,Red cards,0,0
+6112374,2026-10-22T19:00:00.000Z,3,Europa League,Lillestrøm,8476,Real Sociedad,8560,Fouls committed,8,6
+6112377,2026-09-17T19:00:00.000Z,1,Europa League,Lillestrøm,8476,Torreense,212820,Yellow cards,1,3
+6112377,2026-09-17T19:00:00.000Z,1,Europa League,Lillestrøm,8476,Torreense,212820,Red cards,0,1
+6112377,2026-09-17T19:00:00.000Z,1,Europa League,Lillestrøm,8476,Torreense,212820,Fouls committed,14,14
+6112379,2026-09-17T16:45:00.000Z,1,Europa League,Levski Sofia,8632,Salzburg,10013,Yellow cards,1,5
+6112379,2026-09-17T16:45:00.000Z,1,Europa League,Levski Sofia,8632,Salzburg,10013,Red cards,0,0
+6112379,2026-09-17T16:45:00.000Z,1,Europa League,Levski Sofia,8632,Salzburg,10013,Fouls committed,9,21
+6112382,2026-10-22T16:45:00.000Z,3,Europa League,Ararat Armenia,866109,AZ Alkmaar,10229,Yellow cards,2,0
+6112382,2026-10-22T16:45:00.000Z,3,Europa League,Ararat Armenia,866109,AZ Alkmaar,10229,Red cards,0,0
+6112382,2026-10-22T16:45:00.000Z,3,Europa League,Ararat Armenia,866109,AZ Alkmaar,10229,Fouls committed,9,15
+6112383,2026-09-16T16:45:00.000Z,1,Europa League,Ararat Armenia,866109,Sparta Prague,10247,Yellow cards,3,0
+6112383,2026-09-16T16:45:00.000Z,1,Europa League,Ararat Armenia,866109,Sparta Prague,10247,Red cards,0,0
+6112383,2026-09-16T16:45:00.000Z,1,Europa League,Ararat Armenia,866109,Sparta Prague,10247,Fouls committed,16,19
