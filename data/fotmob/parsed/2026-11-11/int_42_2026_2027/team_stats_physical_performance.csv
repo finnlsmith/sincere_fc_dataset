@@ -1,0 +1,341 @@
+match_id,match_date,match_round,league_name,home_team,home_team_id,away_team,away_team_id,stat,home,away
+6106234,2026-10-20T19:00:00.000Z,3,Champions League,Paris Saint-Germain,9847,Barcelona,8634,Distance covered,123222,127829
+6106234,2026-10-20T19:00:00.000Z,3,Champions League,Paris Saint-Germain,9847,Barcelona,8634,Walking distance,31892,31074
+6106234,2026-10-20T19:00:00.000Z,3,Champions League,Paris Saint-Germain,9847,Barcelona,8634,Running distance,88245,93232
+6106234,2026-10-20T19:00:00.000Z,3,Champions League,Paris Saint-Germain,9847,Barcelona,8634,Sprinting distance,3085,3523
+6106234,2026-10-20T19:00:00.000Z,3,Champions League,Paris Saint-Germain,9847,Barcelona,8634,Number of sprints,154,174
+6106237,2026-09-09T19:00:00.000Z,1,Champions League,Paris Saint-Germain,9847,Slovan Bratislava,6019,Distance covered,113796,114176
+6106237,2026-09-09T19:00:00.000Z,1,Champions League,Paris Saint-Germain,9847,Slovan Bratislava,6019,Walking distance,32714,31958
+6106237,2026-09-09T19:00:00.000Z,1,Champions League,Paris Saint-Germain,9847,Slovan Bratislava,6019,Running distance,78360,79893
+6106237,2026-09-09T19:00:00.000Z,1,Champions League,Paris Saint-Germain,9847,Slovan Bratislava,6019,Sprinting distance,2722,2325
+6106237,2026-09-09T19:00:00.000Z,1,Champions League,Paris Saint-Germain,9847,Slovan Bratislava,6019,Number of sprints,126,110
+6106238,2026-10-21T19:00:00.000Z,3,Champions League,Bayern München,9823,Arsenal,9825,Distance covered,119141,122321
+6106238,2026-10-21T19:00:00.000Z,3,Champions League,Bayern München,9823,Arsenal,9825,Walking distance,31734,31565
+6106238,2026-10-21T19:00:00.000Z,3,Champions League,Bayern München,9823,Arsenal,9825,Running distance,84731,87551
+6106238,2026-10-21T19:00:00.000Z,3,Champions League,Bayern München,9823,Arsenal,9825,Sprinting distance,2676,3205
+6106238,2026-10-21T19:00:00.000Z,3,Champions League,Bayern München,9823,Arsenal,9825,Number of sprints,130,158
+6106240,2026-09-10T19:00:00.000Z,1,Champions League,Bayern München,9823,Bodø/Glimt,8402,Distance covered,119916,123957
+6106240,2026-09-10T19:00:00.000Z,1,Champions League,Bayern München,9823,Bodø/Glimt,8402,Walking distance,32402,30330
+6106240,2026-09-10T19:00:00.000Z,1,Champions League,Bayern München,9823,Bodø/Glimt,8402,Running distance,85250,91251
+6106240,2026-09-10T19:00:00.000Z,1,Champions League,Bayern München,9823,Bodø/Glimt,8402,Sprinting distance,2264,2376
+6106240,2026-09-10T19:00:00.000Z,1,Champions League,Bayern München,9823,Bodø/Glimt,8402,Number of sprints,107,114
+6106242,2026-09-08T19:00:00.000Z,1,Champions League,Real Madrid,8633,Inter,8636,Distance covered,108812,116950
+6106242,2026-09-08T19:00:00.000Z,1,Champions League,Real Madrid,8633,Inter,8636,Walking distance,35688,33323
+6106242,2026-09-08T19:00:00.000Z,1,Champions League,Real Madrid,8633,Inter,8636,Running distance,70154,80515
+6106242,2026-09-08T19:00:00.000Z,1,Champions League,Real Madrid,8633,Inter,8636,Sprinting distance,2970,3112
+6106242,2026-09-08T19:00:00.000Z,1,Champions League,Real Madrid,8633,Inter,8636,Number of sprints,134,135
+6106244,2026-10-21T19:00:00.000Z,3,Champions League,Real Madrid,8633,RB Leipzig,178475,Distance covered,114386,124229
+6106244,2026-10-21T19:00:00.000Z,3,Champions League,Real Madrid,8633,RB Leipzig,178475,Walking distance,34579,31379
+6106244,2026-10-21T19:00:00.000Z,3,Champions League,Real Madrid,8633,RB Leipzig,178475,Running distance,76656,89549
+6106244,2026-10-21T19:00:00.000Z,3,Champions League,Real Madrid,8633,RB Leipzig,178475,Sprinting distance,3151,3301
+6106244,2026-10-21T19:00:00.000Z,3,Champions League,Real Madrid,8633,RB Leipzig,178475,Number of sprints,139,150
+6106246,2026-09-09T19:00:00.000Z,1,Champions League,Liverpool,8650,Atlético Madrid,9906,Distance covered,114050,118662
+6106246,2026-09-09T19:00:00.000Z,1,Champions League,Liverpool,8650,Atlético Madrid,9906,Walking distance,34129,32567
+6106246,2026-09-09T19:00:00.000Z,1,Champions League,Liverpool,8650,Atlético Madrid,9906,Running distance,76219,82344
+6106246,2026-09-09T19:00:00.000Z,1,Champions League,Liverpool,8650,Atlético Madrid,9906,Sprinting distance,3702,3751
+6106246,2026-09-09T19:00:00.000Z,1,Champions League,Liverpool,8650,Atlético Madrid,9906,Number of sprints,168,166
+6106248,2026-10-20T19:00:00.000Z,3,Champions League,Liverpool,8650,Villarreal,10205,Distance covered,118383,122385
+6106248,2026-10-20T19:00:00.000Z,3,Champions League,Liverpool,8650,Villarreal,10205,Walking distance,32932,30653
+6106248,2026-10-20T19:00:00.000Z,3,Champions League,Liverpool,8650,Villarreal,10205,Running distance,82648,88916
+6106248,2026-10-20T19:00:00.000Z,3,Champions League,Liverpool,8650,Villarreal,10205,Sprinting distance,2803,2816
+6106248,2026-10-20T19:00:00.000Z,3,Champions League,Liverpool,8650,Villarreal,10205,Number of sprints,138,138
+6106252,2026-10-21T19:00:00.000Z,3,Champions League,Inter,8636,Shakhtar Donetsk,9728,Distance covered,117836,117871
+6106252,2026-10-21T19:00:00.000Z,3,Champions League,Inter,8636,Shakhtar Donetsk,9728,Walking distance,31845,31886
+6106252,2026-10-21T19:00:00.000Z,3,Champions League,Inter,8636,Shakhtar Donetsk,9728,Running distance,83842,83714
+6106252,2026-10-21T19:00:00.000Z,3,Champions League,Inter,8636,Shakhtar Donetsk,9728,Sprinting distance,2149,2271
+6106252,2026-10-21T19:00:00.000Z,3,Champions League,Inter,8636,Shakhtar Donetsk,9728,Number of sprints,103,113
+6106254,2026-10-14T19:00:00.000Z,2,Champions League,Manchester City,8456,Paris Saint-Germain,9847,Distance covered,119318,118319
+6106254,2026-10-14T19:00:00.000Z,2,Champions League,Manchester City,8456,Paris Saint-Germain,9847,Walking distance,32043,32894
+6106254,2026-10-14T19:00:00.000Z,2,Champions League,Manchester City,8456,Paris Saint-Germain,9847,Running distance,84208,82301
+6106254,2026-10-14T19:00:00.000Z,2,Champions League,Manchester City,8456,Paris Saint-Germain,9847,Sprinting distance,3067,3124
+6106254,2026-10-14T19:00:00.000Z,2,Champions League,Manchester City,8456,Paris Saint-Germain,9847,Number of sprints,146,153
+6106257,2026-10-20T19:00:00.000Z,3,Champions League,Manchester City,8456,AEK Athens,8563,Distance covered,116571,120559
+6106257,2026-10-20T19:00:00.000Z,3,Champions League,Manchester City,8456,AEK Athens,8563,Walking distance,31185,31383
+6106257,2026-10-20T19:00:00.000Z,3,Champions League,Manchester City,8456,AEK Athens,8563,Running distance,82586,86113
+6106257,2026-10-20T19:00:00.000Z,3,Champions League,Manchester City,8456,AEK Athens,8563,Sprinting distance,2800,3063
+6106257,2026-10-20T19:00:00.000Z,3,Champions League,Manchester City,8456,AEK Athens,8563,Number of sprints,143,146
+6106260,2026-10-13T19:00:00.000Z,2,Champions League,Arsenal,9825,Lille,8639,Distance covered,116096,112528
+6106260,2026-10-13T19:00:00.000Z,2,Champions League,Arsenal,9825,Lille,8639,Walking distance,32045,32153
+6106260,2026-10-13T19:00:00.000Z,2,Champions League,Arsenal,9825,Lille,8639,Running distance,81698,78309
+6106260,2026-10-13T19:00:00.000Z,2,Champions League,Arsenal,9825,Lille,8639,Sprinting distance,2353,2066
+6106260,2026-10-13T19:00:00.000Z,2,Champions League,Arsenal,9825,Lille,8639,Number of sprints,117,101
+6106263,2026-11-03T20:00:00.000Z,4,Champions League,Barcelona,8634,Aston Villa,10252,Distance covered,116886,115014
+6106263,2026-11-03T20:00:00.000Z,4,Champions League,Barcelona,8634,Aston Villa,10252,Walking distance,32342,31465
+6106263,2026-11-03T20:00:00.000Z,4,Champions League,Barcelona,8634,Aston Villa,10252,Running distance,81443,80736
+6106263,2026-11-03T20:00:00.000Z,4,Champions League,Barcelona,8634,Aston Villa,10252,Sprinting distance,3101,2813
+6106263,2026-11-03T20:00:00.000Z,4,Champions League,Barcelona,8634,Aston Villa,10252,Number of sprints,146,127
+6106264,2026-09-09T16:45:00.000Z,1,Champions League,Barcelona,8634,Feyenoord,10235,Distance covered,116939,115340
+6106264,2026-09-09T16:45:00.000Z,1,Champions League,Barcelona,8634,Feyenoord,10235,Walking distance,32130,32959
+6106264,2026-09-09T16:45:00.000Z,1,Champions League,Barcelona,8634,Feyenoord,10235,Running distance,81851,79560
+6106264,2026-09-09T16:45:00.000Z,1,Champions League,Barcelona,8634,Feyenoord,10235,Sprinting distance,2958,2821
+6106264,2026-09-09T16:45:00.000Z,1,Champions League,Barcelona,8634,Feyenoord,10235,Number of sprints,135,129
+6106266,2026-11-03T20:00:00.000Z,4,Champions League,Atlético Madrid,9906,Bayern München,9823,Distance covered,117196,117980
+6106266,2026-11-03T20:00:00.000Z,4,Champions League,Atlético Madrid,9906,Bayern München,9823,Walking distance,32541,31824
+6106266,2026-11-03T20:00:00.000Z,4,Champions League,Atlético Madrid,9906,Bayern München,9823,Running distance,82086,83652
+6106266,2026-11-03T20:00:00.000Z,4,Champions League,Atlético Madrid,9906,Bayern München,9823,Sprinting distance,2569,2504
+6106266,2026-11-03T20:00:00.000Z,4,Champions League,Atlético Madrid,9906,Bayern München,9823,Number of sprints,127,120
+6106271,2026-11-04T20:00:00.000Z,4,Champions League,Borussia Dortmund,9789,Real Betis,8603,Distance covered,119358,113491
+6106271,2026-11-04T20:00:00.000Z,4,Champions League,Borussia Dortmund,9789,Real Betis,8603,Walking distance,32802,33647
+6106271,2026-11-04T20:00:00.000Z,4,Champions League,Borussia Dortmund,9789,Real Betis,8603,Running distance,83748,77711
+6106271,2026-11-04T20:00:00.000Z,4,Champions League,Borussia Dortmund,9789,Real Betis,8603,Sprinting distance,2808,2133
+6106271,2026-11-04T20:00:00.000Z,4,Champions League,Borussia Dortmund,9789,Real Betis,8603,Number of sprints,139,108
+6106272,2026-09-08T19:00:00.000Z,1,Champions League,Borussia Dortmund,9789,Villarreal,10205,Distance covered,120537,117190
+6106272,2026-09-08T19:00:00.000Z,1,Champions League,Borussia Dortmund,9789,Villarreal,10205,Walking distance,31507,32634
+6106272,2026-09-08T19:00:00.000Z,1,Champions League,Borussia Dortmund,9789,Villarreal,10205,Running distance,86839,81930
+6106272,2026-09-08T19:00:00.000Z,1,Champions League,Borussia Dortmund,9789,Villarreal,10205,Sprinting distance,2191,2626
+6106272,2026-09-08T19:00:00.000Z,1,Champions League,Borussia Dortmund,9789,Villarreal,10205,Number of sprints,114,126
+6106274,2026-10-14T19:00:00.000Z,2,Champions League,Roma,8686,Real Madrid,8633,Distance covered,113736,113919
+6106274,2026-10-14T19:00:00.000Z,2,Champions League,Roma,8686,Real Madrid,8633,Walking distance,33340,34760
+6106274,2026-10-14T19:00:00.000Z,2,Champions League,Roma,8686,Real Madrid,8633,Running distance,77627,76657
+6106274,2026-10-14T19:00:00.000Z,2,Champions League,Roma,8686,Real Madrid,8633,Sprinting distance,2769,2502
+6106274,2026-10-14T19:00:00.000Z,2,Champions League,Roma,8686,Real Madrid,8633,Number of sprints,139,129
+6106277,2026-10-20T19:00:00.000Z,3,Champions League,Roma,8686,Slovan Bratislava,6019,Distance covered,108559,111607
+6106277,2026-10-20T19:00:00.000Z,3,Champions League,Roma,8686,Slovan Bratislava,6019,Walking distance,33135,31423
+6106277,2026-10-20T19:00:00.000Z,3,Champions League,Roma,8686,Slovan Bratislava,6019,Running distance,73044,78107
+6106277,2026-10-20T19:00:00.000Z,3,Champions League,Roma,8686,Slovan Bratislava,6019,Sprinting distance,2380,2077
+6106277,2026-10-20T19:00:00.000Z,3,Champions League,Roma,8686,Slovan Bratislava,6019,Number of sprints,121,101
+6106280,2026-09-09T19:00:00.000Z,1,Champions League,Sporting CP,9768,Galatasaray,8637,Distance covered,114884,115329
+6106280,2026-09-09T19:00:00.000Z,1,Champions League,Sporting CP,9768,Galatasaray,8637,Walking distance,33897,32794
+6106280,2026-09-09T19:00:00.000Z,1,Champions League,Sporting CP,9768,Galatasaray,8637,Running distance,78250,79767
+6106280,2026-09-09T19:00:00.000Z,1,Champions League,Sporting CP,9768,Galatasaray,8637,Sprinting distance,2737,2768
+6106280,2026-09-09T19:00:00.000Z,1,Champions League,Sporting CP,9768,Galatasaray,8637,Number of sprints,131,127
+6106281,2026-10-21T19:00:00.000Z,3,Champions League,Sporting CP,9768,LASK,9977,Distance covered,120472,123791
+6106281,2026-10-21T19:00:00.000Z,3,Champions League,Sporting CP,9768,LASK,9977,Walking distance,34011,32396
+6106281,2026-10-21T19:00:00.000Z,3,Champions League,Sporting CP,9768,LASK,9977,Running distance,83395,88393
+6106281,2026-10-21T19:00:00.000Z,3,Champions League,Sporting CP,9768,LASK,9977,Sprinting distance,3066,3002
+6106281,2026-10-21T19:00:00.000Z,3,Champions League,Sporting CP,9768,LASK,9977,Number of sprints,146,140
+6106285,2026-10-21T19:00:00.000Z,3,Champions League,Aston Villa,10252,Viking,8478,Distance covered,113199,115873
+6106285,2026-10-21T19:00:00.000Z,3,Champions League,Aston Villa,10252,Viking,8478,Walking distance,34020,33256
+6106285,2026-10-21T19:00:00.000Z,3,Champions League,Aston Villa,10252,Viking,8478,Running distance,76529,79649
+6106285,2026-10-21T19:00:00.000Z,3,Champions League,Aston Villa,10252,Viking,8478,Sprinting distance,2650,2968
+6106285,2026-10-21T19:00:00.000Z,3,Champions League,Aston Villa,10252,Viking,8478,Number of sprints,122,143
+6106286,2026-09-08T19:00:00.000Z,1,Champions League,FC Porto,9773,Manchester City,8456,Distance covered,120113,115144
+6106286,2026-09-08T19:00:00.000Z,1,Champions League,FC Porto,9773,Manchester City,8456,Walking distance,33480,34074
+6106286,2026-09-08T19:00:00.000Z,1,Champions League,FC Porto,9773,Manchester City,8456,Running distance,82862,78116
+6106286,2026-09-08T19:00:00.000Z,1,Champions League,FC Porto,9773,Manchester City,8456,Sprinting distance,3771,2954
+6106286,2026-09-08T19:00:00.000Z,1,Champions League,FC Porto,9773,Manchester City,8456,Number of sprints,163,132
+6106287,2026-10-20T19:00:00.000Z,3,Champions League,FC Porto,9773,PSV Eindhoven,8640,Distance covered,125483,123449
+6106287,2026-10-20T19:00:00.000Z,3,Champions League,FC Porto,9773,PSV Eindhoven,8640,Walking distance,31664,32400
+6106287,2026-10-20T19:00:00.000Z,3,Champions League,FC Porto,9773,PSV Eindhoven,8640,Running distance,90799,87967
+6106287,2026-10-20T19:00:00.000Z,3,Champions League,FC Porto,9773,PSV Eindhoven,8640,Sprinting distance,3020,3082
+6106287,2026-10-20T19:00:00.000Z,3,Champions League,FC Porto,9773,PSV Eindhoven,8640,Number of sprints,140,145
+6106288,2026-11-04T20:00:00.000Z,4,Champions League,FC Porto,9773,Napoli,9875,Distance covered,124453,122141
+6106288,2026-11-04T20:00:00.000Z,4,Champions League,FC Porto,9773,Napoli,9875,Walking distance,31557,31251
+6106288,2026-11-04T20:00:00.000Z,4,Champions League,FC Porto,9773,Napoli,9875,Running distance,89538,87983
+6106288,2026-11-04T20:00:00.000Z,4,Champions League,FC Porto,9773,Napoli,9875,Sprinting distance,3358,2907
+6106288,2026-11-04T20:00:00.000Z,4,Champions League,FC Porto,9773,Napoli,9875,Number of sprints,162,142
+6106291,2026-11-03T20:00:00.000Z,4,Champions League,Manchester United,10260,Roma,8686,Distance covered,115277,116168
+6106291,2026-11-03T20:00:00.000Z,4,Champions League,Manchester United,10260,Roma,8686,Walking distance,33242,32740
+6106291,2026-11-03T20:00:00.000Z,4,Champions League,Manchester United,10260,Roma,8686,Running distance,79312,80877
+6106291,2026-11-03T20:00:00.000Z,4,Champions League,Manchester United,10260,Roma,8686,Sprinting distance,2723,2551
+6106291,2026-11-03T20:00:00.000Z,4,Champions League,Manchester United,10260,Roma,8686,Number of sprints,131,125
+6106293,2026-09-10T19:00:00.000Z,1,Champions League,Manchester United,10260,Sabah FK,951893,Distance covered,116496,120781
+6106293,2026-09-10T19:00:00.000Z,1,Champions League,Manchester United,10260,Sabah FK,951893,Walking distance,32275,31270
+6106293,2026-09-10T19:00:00.000Z,1,Champions League,Manchester United,10260,Sabah FK,951893,Running distance,81531,86949
+6106293,2026-09-10T19:00:00.000Z,1,Champions League,Manchester United,10260,Sabah FK,951893,Sprinting distance,2690,2562
+6106293,2026-09-10T19:00:00.000Z,1,Champions League,Manchester United,10260,Sabah FK,951893,Number of sprints,130,124
+6106295,2026-09-08T16:45:00.000Z,1,Champions League,Club Brugge,8342,Aston Villa,10252,Distance covered,122380,123718
+6106295,2026-09-08T16:45:00.000Z,1,Champions League,Club Brugge,8342,Aston Villa,10252,Walking distance,32480,31213
+6106295,2026-09-08T16:45:00.000Z,1,Champions League,Club Brugge,8342,Aston Villa,10252,Running distance,86452,90038
+6106295,2026-09-08T16:45:00.000Z,1,Champions League,Club Brugge,8342,Aston Villa,10252,Sprinting distance,3448,2467
+6106295,2026-09-08T16:45:00.000Z,1,Champions League,Club Brugge,8342,Aston Villa,10252,Number of sprints,154,115
+6106297,2026-10-21T19:00:00.000Z,3,Champions League,Club Brugge,8342,Lens,8588,Distance covered,122608,125681
+6106297,2026-10-21T19:00:00.000Z,3,Champions League,Club Brugge,8342,Lens,8588,Walking distance,32413,31556
+6106297,2026-10-21T19:00:00.000Z,3,Champions League,Club Brugge,8342,Lens,8588,Running distance,87497,91667
+6106297,2026-10-21T19:00:00.000Z,3,Champions League,Club Brugge,8342,Lens,8588,Sprinting distance,2698,2458
+6106297,2026-10-21T19:00:00.000Z,3,Champions League,Club Brugge,8342,Lens,8588,Number of sprints,127,119
+6106299,2026-10-14T19:00:00.000Z,2,Champions League,Real Betis,8603,FC Porto,9773,Distance covered,106138,115004
+6106299,2026-10-14T19:00:00.000Z,2,Champions League,Real Betis,8603,FC Porto,9773,Walking distance,36097,34545
+6106299,2026-10-14T19:00:00.000Z,2,Champions League,Real Betis,8603,FC Porto,9773,Running distance,67505,77082
+6106299,2026-10-14T19:00:00.000Z,2,Champions League,Real Betis,8603,FC Porto,9773,Sprinting distance,2536,3377
+6106299,2026-10-14T19:00:00.000Z,2,Champions League,Real Betis,8603,FC Porto,9773,Number of sprints,118,153
+6106300,2026-10-21T19:00:00.000Z,3,Champions League,Real Betis,8603,Feyenoord,10235,Distance covered,110534,114648
+6106300,2026-10-21T19:00:00.000Z,3,Champions League,Real Betis,8603,Feyenoord,10235,Walking distance,35743,34737
+6106300,2026-10-21T19:00:00.000Z,3,Champions League,Real Betis,8603,Feyenoord,10235,Running distance,72149,77219
+6106300,2026-10-21T19:00:00.000Z,3,Champions League,Real Betis,8603,Feyenoord,10235,Sprinting distance,2642,2692
+6106300,2026-10-21T19:00:00.000Z,3,Champions League,Real Betis,8603,Feyenoord,10235,Number of sprints,131,135
+6106303,2026-11-04T20:00:00.000Z,4,Champions League,PSV Eindhoven,8640,Club Brugge,8342,Distance covered,124617,126440
+6106303,2026-11-04T20:00:00.000Z,4,Champions League,PSV Eindhoven,8640,Club Brugge,8342,Walking distance,32899,32105
+6106303,2026-11-04T20:00:00.000Z,4,Champions League,PSV Eindhoven,8640,Club Brugge,8342,Running distance,88144,90966
+6106303,2026-11-04T20:00:00.000Z,4,Champions League,PSV Eindhoven,8640,Club Brugge,8342,Sprinting distance,3574,3369
+6106303,2026-11-04T20:00:00.000Z,4,Champions League,PSV Eindhoven,8640,Club Brugge,8342,Number of sprints,170,162
+6106304,2026-09-10T16:45:00.000Z,1,Champions League,PSV Eindhoven,8640,Shakhtar Donetsk,9728,Distance covered,116447,117292
+6106304,2026-09-10T16:45:00.000Z,1,Champions League,PSV Eindhoven,8640,Shakhtar Donetsk,9728,Walking distance,33185,31385
+6106304,2026-09-10T16:45:00.000Z,1,Champions League,PSV Eindhoven,8640,Shakhtar Donetsk,9728,Running distance,80479,83411
+6106304,2026-09-10T16:45:00.000Z,1,Champions League,PSV Eindhoven,8640,Shakhtar Donetsk,9728,Sprinting distance,2783,2496
+6106304,2026-09-10T16:45:00.000Z,1,Champions League,PSV Eindhoven,8640,Shakhtar Donetsk,9728,Number of sprints,128,123
+6106306,2026-11-03T20:00:00.000Z,4,Champions League,Feyenoord,10235,Inter,8636,Distance covered,127356,130488
+6106306,2026-11-03T20:00:00.000Z,4,Champions League,Feyenoord,10235,Inter,8636,Walking distance,32155,30610
+6106306,2026-11-03T20:00:00.000Z,4,Champions League,Feyenoord,10235,Inter,8636,Running distance,91808,97362
+6106306,2026-11-03T20:00:00.000Z,4,Champions League,Feyenoord,10235,Inter,8636,Sprinting distance,3393,2516
+6106306,2026-11-03T20:00:00.000Z,4,Champions League,Feyenoord,10235,Inter,8636,Number of sprints,163,128
+6106309,2026-10-14T16:45:00.000Z,2,Champions League,Feyenoord,10235,Como,10171,Distance covered,118363,117496
+6106309,2026-10-14T16:45:00.000Z,2,Champions League,Feyenoord,10235,Como,10171,Walking distance,32901,32547
+6106309,2026-10-14T16:45:00.000Z,2,Champions League,Feyenoord,10235,Como,10171,Running distance,83025,82770
+6106309,2026-10-14T16:45:00.000Z,2,Champions League,Feyenoord,10235,Como,10171,Sprinting distance,2437,2179
+6106309,2026-10-14T16:45:00.000Z,2,Champions League,Feyenoord,10235,Como,10171,Number of sprints,113,111
+6106311,2026-09-08T19:00:00.000Z,1,Champions League,Lille,8639,Real Betis,8603,Distance covered,116004,116364
+6106311,2026-09-08T19:00:00.000Z,1,Champions League,Lille,8639,Real Betis,8603,Walking distance,31094,33947
+6106311,2026-09-08T19:00:00.000Z,1,Champions League,Lille,8639,Real Betis,8603,Running distance,82059,79789
+6106311,2026-09-08T19:00:00.000Z,1,Champions League,Lille,8639,Real Betis,8603,Sprinting distance,2851,2628
+6106311,2026-09-08T19:00:00.000Z,1,Champions League,Lille,8639,Real Betis,8603,Number of sprints,135,114
+6106312,2026-10-21T16:45:00.000Z,3,Champions League,Lille,8639,Galatasaray,8637,Distance covered,119050,117417
+6106312,2026-10-21T16:45:00.000Z,3,Champions League,Lille,8639,Galatasaray,8637,Walking distance,31860,32089
+6106312,2026-10-21T16:45:00.000Z,3,Champions League,Lille,8639,Galatasaray,8637,Running distance,84632,82503
+6106312,2026-10-21T16:45:00.000Z,3,Champions League,Lille,8639,Galatasaray,8637,Sprinting distance,2558,2825
+6106312,2026-10-21T16:45:00.000Z,3,Champions League,Lille,8639,Galatasaray,8637,Number of sprints,127,133
+6106316,2026-11-03T20:00:00.000Z,4,Champions League,Bodø/Glimt,8402,Lille,8639,Distance covered,131871,126678
+6106316,2026-11-03T20:00:00.000Z,4,Champions League,Bodø/Glimt,8402,Lille,8639,Walking distance,28955,29874
+6106316,2026-11-03T20:00:00.000Z,4,Champions League,Bodø/Glimt,8402,Lille,8639,Running distance,100733,94715
+6106316,2026-11-03T20:00:00.000Z,4,Champions League,Bodø/Glimt,8402,Lille,8639,Sprinting distance,2183,2089
+6106316,2026-11-03T20:00:00.000Z,4,Champions League,Bodø/Glimt,8402,Lille,8639,Number of sprints,115,106
+6106318,2026-09-09T19:00:00.000Z,1,Champions League,Napoli,9875,Arsenal,9825,Distance covered,117321,120446
+6106318,2026-09-09T19:00:00.000Z,1,Champions League,Napoli,9875,Arsenal,9825,Walking distance,34188,33512
+6106318,2026-09-09T19:00:00.000Z,1,Champions League,Napoli,9875,Arsenal,9825,Running distance,80409,84250
+6106318,2026-09-09T19:00:00.000Z,1,Champions League,Napoli,9875,Arsenal,9825,Sprinting distance,2724,2684
+6106318,2026-09-09T19:00:00.000Z,1,Champions League,Napoli,9875,Arsenal,9825,Number of sprints,110,122
+6106320,2026-10-20T19:00:00.000Z,3,Champions League,Napoli,9875,Bodø/Glimt,8402,Distance covered,119481,123215
+6106320,2026-10-20T19:00:00.000Z,3,Champions League,Napoli,9875,Bodø/Glimt,8402,Walking distance,33160,31267
+6106320,2026-10-20T19:00:00.000Z,3,Champions League,Napoli,9875,Bodø/Glimt,8402,Running distance,84247,89829
+6106320,2026-10-20T19:00:00.000Z,3,Champions League,Napoli,9875,Bodø/Glimt,8402,Sprinting distance,2074,2119
+6106320,2026-10-20T19:00:00.000Z,3,Champions League,Napoli,9875,Bodø/Glimt,8402,Number of sprints,105,109
+6106322,2026-11-04T20:00:00.000Z,4,Champions League,RB Leipzig,178475,Manchester City,8456,Distance covered,122751,118120
+6106322,2026-11-04T20:00:00.000Z,4,Champions League,RB Leipzig,178475,Manchester City,8456,Walking distance,31308,31632
+6106322,2026-11-04T20:00:00.000Z,4,Champions League,RB Leipzig,178475,Manchester City,8456,Running distance,88269,83836
+6106322,2026-11-04T20:00:00.000Z,4,Champions League,RB Leipzig,178475,Manchester City,8456,Sprinting distance,3174,2652
+6106322,2026-11-04T20:00:00.000Z,4,Champions League,RB Leipzig,178475,Manchester City,8456,Number of sprints,147,126
+6106323,2026-10-13T19:00:00.000Z,2,Champions League,RB Leipzig,178475,PSV Eindhoven,8640,Distance covered,118251,117940
+6106323,2026-10-13T19:00:00.000Z,2,Champions League,RB Leipzig,178475,PSV Eindhoven,8640,Walking distance,31838,32414
+6106323,2026-10-13T19:00:00.000Z,2,Champions League,RB Leipzig,178475,PSV Eindhoven,8640,Running distance,82873,81893
+6106323,2026-10-13T19:00:00.000Z,2,Champions League,RB Leipzig,178475,PSV Eindhoven,8640,Sprinting distance,3540,3633
+6106323,2026-10-13T19:00:00.000Z,2,Champions League,RB Leipzig,178475,PSV Eindhoven,8640,Number of sprints,159,159
+6106326,2026-11-03T20:00:00.000Z,4,Champions League,Villarreal,10205,Paris Saint-Germain,9847,Distance covered,125651,123952
+6106326,2026-11-03T20:00:00.000Z,4,Champions League,Villarreal,10205,Paris Saint-Germain,9847,Walking distance,30895,31532
+6106326,2026-11-03T20:00:00.000Z,4,Champions League,Villarreal,10205,Paris Saint-Germain,9847,Running distance,91427,89084
+6106326,2026-11-03T20:00:00.000Z,4,Champions League,Villarreal,10205,Paris Saint-Germain,9847,Sprinting distance,3329,3336
+6106326,2026-11-03T20:00:00.000Z,4,Champions League,Villarreal,10205,Paris Saint-Germain,9847,Number of sprints,163,161
+6106328,2026-10-13T19:00:00.000Z,2,Champions League,Villarreal,10205,Napoli,9875,Distance covered,116000,117341
+6106328,2026-10-13T19:00:00.000Z,2,Champions League,Villarreal,10205,Napoli,9875,Walking distance,32625,32133
+6106328,2026-10-13T19:00:00.000Z,2,Champions League,Villarreal,10205,Napoli,9875,Running distance,80926,83108
+6106328,2026-10-13T19:00:00.000Z,2,Champions League,Villarreal,10205,Napoli,9875,Sprinting distance,2449,2100
+6106328,2026-10-13T19:00:00.000Z,2,Champions League,Villarreal,10205,Napoli,9875,Number of sprints,120,101
+6106330,2026-11-04T17:45:00.000Z,4,Champions League,Fenerbahçe,8695,Liverpool,8650,Distance covered,109744,106945
+6106330,2026-11-04T17:45:00.000Z,4,Champions League,Fenerbahçe,8695,Liverpool,8650,Walking distance,32020,33732
+6106330,2026-11-04T17:45:00.000Z,4,Champions League,Fenerbahçe,8695,Liverpool,8650,Running distance,75232,70782
+6106330,2026-11-04T17:45:00.000Z,4,Champions League,Fenerbahçe,8695,Liverpool,8650,Sprinting distance,2492,2431
+6106330,2026-11-04T17:45:00.000Z,4,Champions League,Fenerbahçe,8695,Liverpool,8650,Number of sprints,119,118
+6106331,2026-09-10T16:45:00.000Z,1,Champions League,Fenerbahçe,8695,Roma,8686,Distance covered,111251,109783
+6106331,2026-09-10T16:45:00.000Z,1,Champions League,Fenerbahçe,8695,Roma,8686,Walking distance,32629,33885
+6106331,2026-09-10T16:45:00.000Z,1,Champions League,Fenerbahçe,8695,Roma,8686,Running distance,76220,73338
+6106331,2026-09-10T16:45:00.000Z,1,Champions League,Fenerbahçe,8695,Roma,8686,Sprinting distance,2402,2560
+6106331,2026-09-10T16:45:00.000Z,1,Champions League,Fenerbahçe,8695,Roma,8686,Number of sprints,105,124
+6106333,2026-10-20T16:45:00.000Z,3,Champions League,Fenerbahçe,8695,Slavia Prague,7787,Distance covered,116843,121603
+6106333,2026-10-20T16:45:00.000Z,3,Champions League,Fenerbahçe,8695,Slavia Prague,7787,Walking distance,32579,31265
+6106333,2026-10-20T16:45:00.000Z,3,Champions League,Fenerbahçe,8695,Slavia Prague,7787,Running distance,81394,86901
+6106333,2026-10-20T16:45:00.000Z,3,Champions League,Fenerbahçe,8695,Slavia Prague,7787,Sprinting distance,2870,3437
+6106333,2026-10-20T16:45:00.000Z,3,Champions League,Fenerbahçe,8695,Slavia Prague,7787,Number of sprints,131,165
+6106335,2026-11-03T17:45:00.000Z,4,Champions League,Shakhtar Donetsk,9728,Sporting CP,9768,Distance covered,115614,115336
+6106335,2026-11-03T17:45:00.000Z,4,Champions League,Shakhtar Donetsk,9728,Sporting CP,9768,Walking distance,31876,31752
+6106335,2026-11-03T17:45:00.000Z,4,Champions League,Shakhtar Donetsk,9728,Sporting CP,9768,Running distance,80526,80687
+6106335,2026-11-03T17:45:00.000Z,4,Champions League,Shakhtar Donetsk,9728,Sporting CP,9768,Sprinting distance,3212,2897
+6106335,2026-11-03T17:45:00.000Z,4,Champions League,Shakhtar Donetsk,9728,Sporting CP,9768,Number of sprints,151,137
+6106337,2026-10-14T19:00:00.000Z,2,Champions League,Shakhtar Donetsk,9728,AEK Athens,8563,Distance covered,115391,115110
+6106337,2026-10-14T19:00:00.000Z,2,Champions League,Shakhtar Donetsk,9728,AEK Athens,8563,Walking distance,31905,32300
+6106337,2026-10-14T19:00:00.000Z,2,Champions League,Shakhtar Donetsk,9728,AEK Athens,8563,Running distance,81047,80558
+6106337,2026-10-14T19:00:00.000Z,2,Champions League,Shakhtar Donetsk,9728,AEK Athens,8563,Sprinting distance,2439,2252
+6106337,2026-10-14T19:00:00.000Z,2,Champions League,Shakhtar Donetsk,9728,AEK Athens,8563,Number of sprints,122,108
+6106338,2026-10-13T19:00:00.000Z,2,Champions League,Galatasaray,8637,Barcelona,8634,Distance covered,112741,115029
+6106338,2026-10-13T19:00:00.000Z,2,Champions League,Galatasaray,8637,Barcelona,8634,Walking distance,33770,33119
+6106338,2026-10-13T19:00:00.000Z,2,Champions League,Galatasaray,8637,Barcelona,8634,Running distance,76211,78973
+6106338,2026-10-13T19:00:00.000Z,2,Champions League,Galatasaray,8637,Barcelona,8634,Sprinting distance,2760,2937
+6106338,2026-10-13T19:00:00.000Z,2,Champions League,Galatasaray,8637,Barcelona,8634,Number of sprints,129,140
+6106341,2026-11-03T17:45:00.000Z,4,Champions League,Galatasaray,8637,VfB Stuttgart,10269,Distance covered,111531,113889
+6106341,2026-11-03T17:45:00.000Z,4,Champions League,Galatasaray,8637,VfB Stuttgart,10269,Walking distance,33280,32186
+6106341,2026-11-03T17:45:00.000Z,4,Champions League,Galatasaray,8637,VfB Stuttgart,10269,Running distance,75578,79192
+6106341,2026-11-03T17:45:00.000Z,4,Champions League,Galatasaray,8637,VfB Stuttgart,10269,Sprinting distance,2673,2511
+6106341,2026-11-03T17:45:00.000Z,4,Champions League,Galatasaray,8637,VfB Stuttgart,10269,Number of sprints,126,128
+6106389,2026-11-04T20:00:00.000Z,4,Champions League,Slavia Prague,7787,Arsenal,9825,Distance covered,126038,127443
+6106389,2026-11-04T20:00:00.000Z,4,Champions League,Slavia Prague,7787,Arsenal,9825,Walking distance,31090,30878
+6106389,2026-11-04T20:00:00.000Z,4,Champions League,Slavia Prague,7787,Arsenal,9825,Running distance,91103,93302
+6106389,2026-11-04T20:00:00.000Z,4,Champions League,Slavia Prague,7787,Arsenal,9825,Sprinting distance,3845,3263
+6106389,2026-11-04T20:00:00.000Z,4,Champions League,Slavia Prague,7787,Arsenal,9825,Number of sprints,190,157
+6106392,2026-09-10T19:00:00.000Z,1,Champions League,Slavia Prague,7787,Lens,8588,Distance covered,113229,116554
+6106392,2026-09-10T19:00:00.000Z,1,Champions League,Slavia Prague,7787,Lens,8588,Walking distance,31075,32789
+6106392,2026-09-10T19:00:00.000Z,1,Champions League,Slavia Prague,7787,Lens,8588,Running distance,78999,81162
+6106392,2026-09-10T19:00:00.000Z,1,Champions League,Slavia Prague,7787,Lens,8588,Sprinting distance,3155,2603
+6106392,2026-09-10T19:00:00.000Z,1,Champions League,Slavia Prague,7787,Lens,8588,Number of sprints,137,123
+6106396,2026-10-14T19:00:00.000Z,2,Champions League,Slovan Bratislava,6019,VfB Stuttgart,10269,Distance covered,120846,121981
+6106396,2026-10-14T19:00:00.000Z,2,Champions League,Slovan Bratislava,6019,VfB Stuttgart,10269,Walking distance,32659,32436
+6106396,2026-10-14T19:00:00.000Z,2,Champions League,Slovan Bratislava,6019,VfB Stuttgart,10269,Running distance,85419,86673
+6106396,2026-10-14T19:00:00.000Z,2,Champions League,Slovan Bratislava,6019,VfB Stuttgart,10269,Sprinting distance,2768,2872
+6106396,2026-10-14T19:00:00.000Z,2,Champions League,Slovan Bratislava,6019,VfB Stuttgart,10269,Number of sprints,132,132
+6106397,2026-10-20T19:00:00.000Z,3,Champions League,VfB Stuttgart,10269,Atlético Madrid,9906,Distance covered,114476,113955
+6106397,2026-10-20T19:00:00.000Z,3,Champions League,VfB Stuttgart,10269,Atlético Madrid,9906,Walking distance,31639,30794
+6106397,2026-10-20T19:00:00.000Z,3,Champions League,VfB Stuttgart,10269,Atlético Madrid,9906,Running distance,80492,80950
+6106397,2026-10-20T19:00:00.000Z,3,Champions League,VfB Stuttgart,10269,Atlético Madrid,9906,Sprinting distance,2345,2211
+6106397,2026-10-20T19:00:00.000Z,3,Champions League,VfB Stuttgart,10269,Atlético Madrid,9906,Number of sprints,114,101
+6106400,2026-09-09T16:45:00.000Z,1,Champions League,VfB Stuttgart,10269,Viking,8478,Distance covered,119596,121721
+6106400,2026-09-09T16:45:00.000Z,1,Champions League,VfB Stuttgart,10269,Viking,8478,Walking distance,32560,32598
+6106400,2026-09-09T16:45:00.000Z,1,Champions League,VfB Stuttgart,10269,Viking,8478,Running distance,84510,86312
+6106400,2026-09-09T16:45:00.000Z,1,Champions League,VfB Stuttgart,10269,Viking,8478,Sprinting distance,2526,2811
+6106400,2026-09-09T16:45:00.000Z,1,Champions League,VfB Stuttgart,10269,Viking,8478,Number of sprints,121,132
+6106401,2026-11-04T17:45:00.000Z,4,Champions League,AEK Athens,8563,Real Madrid,8633,Distance covered,119286,114068
+6106401,2026-11-04T17:45:00.000Z,4,Champions League,AEK Athens,8563,Real Madrid,8633,Walking distance,32899,34654
+6106401,2026-11-04T17:45:00.000Z,4,Champions League,AEK Athens,8563,Real Madrid,8633,Running distance,83571,76865
+6106401,2026-11-04T17:45:00.000Z,4,Champions League,AEK Athens,8563,Real Madrid,8633,Sprinting distance,2816,2549
+6106401,2026-11-04T17:45:00.000Z,4,Champions League,AEK Athens,8563,Real Madrid,8633,Number of sprints,125,121
+6106404,2026-09-08T16:45:00.000Z,1,Champions League,AEK Athens,8563,LASK,9977,Distance covered,113374,114059
+6106404,2026-09-08T16:45:00.000Z,1,Champions League,AEK Athens,8563,LASK,9977,Walking distance,33442,32551
+6106404,2026-09-08T16:45:00.000Z,1,Champions League,AEK Athens,8563,LASK,9977,Running distance,77410,78834
+6106404,2026-09-08T16:45:00.000Z,1,Champions League,AEK Athens,8563,LASK,9977,Sprinting distance,2522,2674
+6106404,2026-09-08T16:45:00.000Z,1,Champions League,AEK Athens,8563,LASK,9977,Number of sprints,123,131
+6106405,2026-10-14T16:45:00.000Z,2,Champions League,LASK,9977,Liverpool,8650,Distance covered,120947,111983
+6106405,2026-10-14T16:45:00.000Z,2,Champions League,LASK,9977,Liverpool,8650,Walking distance,32220,34630
+6106405,2026-10-14T16:45:00.000Z,2,Champions League,LASK,9977,Liverpool,8650,Running distance,84747,73884
+6106405,2026-10-14T16:45:00.000Z,2,Champions League,LASK,9977,Liverpool,8650,Sprinting distance,3980,3469
+6106405,2026-10-14T16:45:00.000Z,2,Champions League,LASK,9977,Liverpool,8650,Number of sprints,177,153
+6106408,2026-11-03T20:00:00.000Z,4,Champions League,LASK,9977,Slovan Bratislava,6019,Distance covered,121552,120315
+6106408,2026-11-03T20:00:00.000Z,4,Champions League,LASK,9977,Slovan Bratislava,6019,Walking distance,32750,32381
+6106408,2026-11-03T20:00:00.000Z,4,Champions League,LASK,9977,Slovan Bratislava,6019,Running distance,85219,85025
+6106408,2026-11-03T20:00:00.000Z,4,Champions League,LASK,9977,Slovan Bratislava,6019,Sprinting distance,3583,2909
+6106408,2026-11-03T20:00:00.000Z,4,Champions League,LASK,9977,Slovan Bratislava,6019,Number of sprints,168,144
+6106410,2026-10-21T16:45:00.000Z,3,Champions League,Como,10171,Manchester United,10260,Distance covered,118829,118230
+6106410,2026-10-21T16:45:00.000Z,3,Champions League,Como,10171,Manchester United,10260,Walking distance,32861,33394
+6106410,2026-10-21T16:45:00.000Z,3,Champions League,Como,10171,Manchester United,10260,Running distance,83506,82484
+6106410,2026-10-21T16:45:00.000Z,3,Champions League,Como,10171,Manchester United,10260,Sprinting distance,2462,2352
+6106410,2026-10-21T16:45:00.000Z,3,Champions League,Como,10171,Manchester United,10260,Number of sprints,118,113
+6106411,2026-09-10T19:00:00.000Z,1,Champions League,Como,10171,RB Leipzig,178475,Distance covered,115021,116726
+6106411,2026-09-10T19:00:00.000Z,1,Champions League,Como,10171,RB Leipzig,178475,Walking distance,32834,33016
+6106411,2026-09-10T19:00:00.000Z,1,Champions League,Como,10171,RB Leipzig,178475,Running distance,79569,80426
+6106411,2026-09-10T19:00:00.000Z,1,Champions League,Como,10171,RB Leipzig,178475,Sprinting distance,2618,3284
+6106411,2026-09-10T19:00:00.000Z,1,Champions League,Como,10171,RB Leipzig,178475,Number of sprints,126,146
+6106414,2026-10-13T16:45:00.000Z,2,Champions League,Lens,8588,Sporting CP,9768,Distance covered,124121,120889
+6106414,2026-10-13T16:45:00.000Z,2,Champions League,Lens,8588,Sporting CP,9768,Walking distance,31940,32820
+6106414,2026-10-13T16:45:00.000Z,2,Champions League,Lens,8588,Sporting CP,9768,Running distance,89205,85289
+6106414,2026-10-13T16:45:00.000Z,2,Champions League,Lens,8588,Sporting CP,9768,Sprinting distance,2976,2780
+6106414,2026-10-13T16:45:00.000Z,2,Champions League,Lens,8588,Sporting CP,9768,Number of sprints,143,139
+6106416,2026-11-04T20:00:00.000Z,4,Champions League,Lens,8588,Como,10171,Distance covered,122377,120062
+6106416,2026-11-04T20:00:00.000Z,4,Champions League,Lens,8588,Como,10171,Walking distance,31629,32101
+6106416,2026-11-04T20:00:00.000Z,4,Champions League,Lens,8588,Como,10171,Running distance,88374,85582
+6106416,2026-11-04T20:00:00.000Z,4,Champions League,Lens,8588,Como,10171,Sprinting distance,2374,2379
+6106416,2026-11-04T20:00:00.000Z,4,Champions League,Lens,8588,Como,10171,Number of sprints,107,112
+6106417,2026-10-13T19:00:00.000Z,2,Champions League,Viking,8478,Bayern München,9823,Distance covered,119692,118053
+6106417,2026-10-13T19:00:00.000Z,2,Champions League,Viking,8478,Bayern München,9823,Walking distance,32004,31139
+6106417,2026-10-13T19:00:00.000Z,2,Champions League,Viking,8478,Bayern München,9823,Running distance,85069,84464
+6106417,2026-10-13T19:00:00.000Z,2,Champions League,Viking,8478,Bayern München,9823,Sprinting distance,2619,2450
+6106417,2026-10-13T19:00:00.000Z,2,Champions League,Viking,8478,Bayern München,9823,Number of sprints,113,110
+6106420,2026-11-04T20:00:00.000Z,4,Champions League,Viking,8478,Sabah FK,951893,Distance covered,127241,125122
+6106420,2026-11-04T20:00:00.000Z,4,Champions League,Viking,8478,Sabah FK,951893,Walking distance,31600,30429
+6106420,2026-11-04T20:00:00.000Z,4,Champions League,Viking,8478,Sabah FK,951893,Running distance,91748,91050
+6106420,2026-11-04T20:00:00.000Z,4,Champions League,Viking,8478,Sabah FK,951893,Sprinting distance,3893,3643
+6106420,2026-11-04T20:00:00.000Z,4,Champions League,Viking,8478,Sabah FK,951893,Number of sprints,169,162
+6106422,2026-10-20T16:45:00.000Z,3,Champions League,Sabah FK,951893,Borussia Dortmund,9789,Distance covered,116192,117371
+6106422,2026-10-20T16:45:00.000Z,3,Champions League,Sabah FK,951893,Borussia Dortmund,9789,Walking distance,31091,31452
+6106422,2026-10-20T16:45:00.000Z,3,Champions League,Sabah FK,951893,Borussia Dortmund,9789,Running distance,82059,82622
+6106422,2026-10-20T16:45:00.000Z,3,Champions League,Sabah FK,951893,Borussia Dortmund,9789,Sprinting distance,3042,3297
+6106422,2026-10-20T16:45:00.000Z,3,Champions League,Sabah FK,951893,Borussia Dortmund,9789,Number of sprints,149,159
+6106424,2026-10-13T16:45:00.000Z,2,Champions League,Sabah FK,951893,Slavia Prague,7787,Distance covered,117849,119104
+6106424,2026-10-13T16:45:00.000Z,2,Champions League,Sabah FK,951893,Slavia Prague,7787,Walking distance,31786,32131
+6106424,2026-10-13T16:45:00.000Z,2,Champions League,Sabah FK,951893,Slavia Prague,7787,Running distance,82613,83506
+6106424,2026-10-13T16:45:00.000Z,2,Champions League,Sabah FK,951893,Slavia Prague,7787,Sprinting distance,3450,3467
+6106424,2026-10-13T16:45:00.000Z,2,Champions League,Sabah FK,951893,Slavia Prague,7787,Number of sprints,159,160

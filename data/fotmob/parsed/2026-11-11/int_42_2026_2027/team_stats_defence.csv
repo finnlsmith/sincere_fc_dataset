@@ -1,0 +1,361 @@
+match_id,match_date,match_round,league_name,home_team,home_team_id,away_team,away_team_id,stat,home,away
+6106234,2026-10-20T19:00:00.000Z,3,Champions League,Paris Saint-Germain,9847,Barcelona,8634,Tackles,17,9
+6106234,2026-10-20T19:00:00.000Z,3,Champions League,Paris Saint-Germain,9847,Barcelona,8634,Interceptions,12,12
+6106234,2026-10-20T19:00:00.000Z,3,Champions League,Paris Saint-Germain,9847,Barcelona,8634,Blocks,5,5
+6106234,2026-10-20T19:00:00.000Z,3,Champions League,Paris Saint-Germain,9847,Barcelona,8634,Clearances,9,14
+6106234,2026-10-20T19:00:00.000Z,3,Champions League,Paris Saint-Germain,9847,Barcelona,8634,Keeper saves,3,10
+6106237,2026-09-09T19:00:00.000Z,1,Champions League,Paris Saint-Germain,9847,Slovan Bratislava,6019,Tackles,15,21
+6106237,2026-09-09T19:00:00.000Z,1,Champions League,Paris Saint-Germain,9847,Slovan Bratislava,6019,Interceptions,7,8
+6106237,2026-09-09T19:00:00.000Z,1,Champions League,Paris Saint-Germain,9847,Slovan Bratislava,6019,Blocks,3,5
+6106237,2026-09-09T19:00:00.000Z,1,Champions League,Paris Saint-Germain,9847,Slovan Bratislava,6019,Clearances,5,25
+6106237,2026-09-09T19:00:00.000Z,1,Champions League,Paris Saint-Germain,9847,Slovan Bratislava,6019,Keeper saves,3,8
+6106238,2026-10-21T19:00:00.000Z,3,Champions League,Bayern München,9823,Arsenal,9825,Tackles,15,16
+6106238,2026-10-21T19:00:00.000Z,3,Champions League,Bayern München,9823,Arsenal,9825,Interceptions,2,12
+6106238,2026-10-21T19:00:00.000Z,3,Champions League,Bayern München,9823,Arsenal,9825,Blocks,5,4
+6106238,2026-10-21T19:00:00.000Z,3,Champions League,Bayern München,9823,Arsenal,9825,Clearances,21,16
+6106238,2026-10-21T19:00:00.000Z,3,Champions League,Bayern München,9823,Arsenal,9825,Keeper saves,3,3
+6106240,2026-09-10T19:00:00.000Z,1,Champions League,Bayern München,9823,Bodø/Glimt,8402,Tackles,13,21
+6106240,2026-09-10T19:00:00.000Z,1,Champions League,Bayern München,9823,Bodø/Glimt,8402,Interceptions,8,9
+6106240,2026-09-10T19:00:00.000Z,1,Champions League,Bayern München,9823,Bodø/Glimt,8402,Blocks,0,8
+6106240,2026-09-10T19:00:00.000Z,1,Champions League,Bayern München,9823,Bodø/Glimt,8402,Clearances,13,33
+6106240,2026-09-10T19:00:00.000Z,1,Champions League,Bayern München,9823,Bodø/Glimt,8402,Keeper saves,0,6
+6106242,2026-09-08T19:00:00.000Z,1,Champions League,Real Madrid,8633,Inter,8636,Tackles,15,11
+6106242,2026-09-08T19:00:00.000Z,1,Champions League,Real Madrid,8633,Inter,8636,Interceptions,6,7
+6106242,2026-09-08T19:00:00.000Z,1,Champions League,Real Madrid,8633,Inter,8636,Blocks,4,3
+6106242,2026-09-08T19:00:00.000Z,1,Champions League,Real Madrid,8633,Inter,8636,Clearances,33,16
+6106242,2026-09-08T19:00:00.000Z,1,Champions League,Real Madrid,8633,Inter,8636,Keeper saves,7,6
+6106244,2026-10-21T19:00:00.000Z,3,Champions League,Real Madrid,8633,RB Leipzig,178475,Tackles,14,13
+6106244,2026-10-21T19:00:00.000Z,3,Champions League,Real Madrid,8633,RB Leipzig,178475,Interceptions,11,11
+6106244,2026-10-21T19:00:00.000Z,3,Champions League,Real Madrid,8633,RB Leipzig,178475,Blocks,1,1
+6106244,2026-10-21T19:00:00.000Z,3,Champions League,Real Madrid,8633,RB Leipzig,178475,Clearances,12,26
+6106244,2026-10-21T19:00:00.000Z,3,Champions League,Real Madrid,8633,RB Leipzig,178475,Keeper saves,5,6
+6106246,2026-09-09T19:00:00.000Z,1,Champions League,Liverpool,8650,Atlético Madrid,9906,Tackles,14,21
+6106246,2026-09-09T19:00:00.000Z,1,Champions League,Liverpool,8650,Atlético Madrid,9906,Interceptions,9,8
+6106246,2026-09-09T19:00:00.000Z,1,Champions League,Liverpool,8650,Atlético Madrid,9906,Blocks,1,4
+6106246,2026-09-09T19:00:00.000Z,1,Champions League,Liverpool,8650,Atlético Madrid,9906,Clearances,16,21
+6106246,2026-09-09T19:00:00.000Z,1,Champions League,Liverpool,8650,Atlético Madrid,9906,Keeper saves,3,3
+6106248,2026-10-20T19:00:00.000Z,3,Champions League,Liverpool,8650,Villarreal,10205,Tackles,22,16
+6106248,2026-10-20T19:00:00.000Z,3,Champions League,Liverpool,8650,Villarreal,10205,Interceptions,13,14
+6106248,2026-10-20T19:00:00.000Z,3,Champions League,Liverpool,8650,Villarreal,10205,Blocks,7,7
+6106248,2026-10-20T19:00:00.000Z,3,Champions League,Liverpool,8650,Villarreal,10205,Clearances,8,26
+6106248,2026-10-20T19:00:00.000Z,3,Champions League,Liverpool,8650,Villarreal,10205,Keeper saves,2,4
+6106251,2026-10-13T19:00:00.000Z,League Stage - Round 2,UEFA Champions League,Inter,8636,Club Brugge,8342,Tackles,7,11
+6106251,2026-10-13T19:00:00.000Z,League Stage - Round 2,UEFA Champions League,Inter,8636,Club Brugge,8342,Interceptions,7,8
+6106251,2026-10-13T19:00:00.000Z,League Stage - Round 2,UEFA Champions League,Inter,8636,Club Brugge,8342,Blocks,4,8
+6106251,2026-10-13T19:00:00.000Z,League Stage - Round 2,UEFA Champions League,Inter,8636,Club Brugge,8342,Clearances,15,17
+6106251,2026-10-13T19:00:00.000Z,League Stage - Round 2,UEFA Champions League,Inter,8636,Club Brugge,8342,Keeper saves,4,9
+6106252,2026-10-21T19:00:00.000Z,3,Champions League,Inter,8636,Shakhtar Donetsk,9728,Tackles,21,18
+6106252,2026-10-21T19:00:00.000Z,3,Champions League,Inter,8636,Shakhtar Donetsk,9728,Interceptions,8,8
+6106252,2026-10-21T19:00:00.000Z,3,Champions League,Inter,8636,Shakhtar Donetsk,9728,Blocks,4,2
+6106252,2026-10-21T19:00:00.000Z,3,Champions League,Inter,8636,Shakhtar Donetsk,9728,Clearances,16,23
+6106252,2026-10-21T19:00:00.000Z,3,Champions League,Inter,8636,Shakhtar Donetsk,9728,Keeper saves,4,4
+6106254,2026-10-14T19:00:00.000Z,2,Champions League,Manchester City,8456,Paris Saint-Germain,9847,Tackles,23,22
+6106254,2026-10-14T19:00:00.000Z,2,Champions League,Manchester City,8456,Paris Saint-Germain,9847,Interceptions,10,13
+6106254,2026-10-14T19:00:00.000Z,2,Champions League,Manchester City,8456,Paris Saint-Germain,9847,Blocks,2,9
+6106254,2026-10-14T19:00:00.000Z,2,Champions League,Manchester City,8456,Paris Saint-Germain,9847,Clearances,5,29
+6106254,2026-10-14T19:00:00.000Z,2,Champions League,Manchester City,8456,Paris Saint-Germain,9847,Keeper saves,6,6
+6106257,2026-10-20T19:00:00.000Z,3,Champions League,Manchester City,8456,AEK Athens,8563,Tackles,11,22
+6106257,2026-10-20T19:00:00.000Z,3,Champions League,Manchester City,8456,AEK Athens,8563,Interceptions,10,9
+6106257,2026-10-20T19:00:00.000Z,3,Champions League,Manchester City,8456,AEK Athens,8563,Blocks,3,6
+6106257,2026-10-20T19:00:00.000Z,3,Champions League,Manchester City,8456,AEK Athens,8563,Clearances,10,20
+6106257,2026-10-20T19:00:00.000Z,3,Champions League,Manchester City,8456,AEK Athens,8563,Keeper saves,2,2
+6106260,2026-10-13T19:00:00.000Z,2,Champions League,Arsenal,9825,Lille,8639,Tackles,16,19
+6106260,2026-10-13T19:00:00.000Z,2,Champions League,Arsenal,9825,Lille,8639,Interceptions,6,8
+6106260,2026-10-13T19:00:00.000Z,2,Champions League,Arsenal,9825,Lille,8639,Blocks,3,5
+6106260,2026-10-13T19:00:00.000Z,2,Champions League,Arsenal,9825,Lille,8639,Clearances,8,37
+6106260,2026-10-13T19:00:00.000Z,2,Champions League,Arsenal,9825,Lille,8639,Keeper saves,0,5
+6106263,2026-11-03T20:00:00.000Z,4,Champions League,Barcelona,8634,Aston Villa,10252,Tackles,19,20
+6106263,2026-11-03T20:00:00.000Z,4,Champions League,Barcelona,8634,Aston Villa,10252,Interceptions,9,8
+6106263,2026-11-03T20:00:00.000Z,4,Champions League,Barcelona,8634,Aston Villa,10252,Blocks,2,2
+6106263,2026-11-03T20:00:00.000Z,4,Champions League,Barcelona,8634,Aston Villa,10252,Clearances,22,12
+6106263,2026-11-03T20:00:00.000Z,4,Champions League,Barcelona,8634,Aston Villa,10252,Keeper saves,1,5
+6106264,2026-09-09T16:45:00.000Z,1,Champions League,Barcelona,8634,Feyenoord,10235,Tackles,17,24
+6106264,2026-09-09T16:45:00.000Z,1,Champions League,Barcelona,8634,Feyenoord,10235,Interceptions,5,6
+6106264,2026-09-09T16:45:00.000Z,1,Champions League,Barcelona,8634,Feyenoord,10235,Blocks,1,5
+6106264,2026-09-09T16:45:00.000Z,1,Champions League,Barcelona,8634,Feyenoord,10235,Clearances,14,11
+6106264,2026-09-09T16:45:00.000Z,1,Champions League,Barcelona,8634,Feyenoord,10235,Keeper saves,1,4
+6106266,2026-11-03T20:00:00.000Z,4,Champions League,Atlético Madrid,9906,Bayern München,9823,Tackles,26,30
+6106266,2026-11-03T20:00:00.000Z,4,Champions League,Atlético Madrid,9906,Bayern München,9823,Interceptions,4,12
+6106266,2026-11-03T20:00:00.000Z,4,Champions League,Atlético Madrid,9906,Bayern München,9823,Blocks,4,1
+6106266,2026-11-03T20:00:00.000Z,4,Champions League,Atlético Madrid,9906,Bayern München,9823,Clearances,25,21
+6106266,2026-11-03T20:00:00.000Z,4,Champions League,Atlético Madrid,9906,Bayern München,9823,Keeper saves,3,3
+6106267,2026-10-13T19:00:00.000Z,League Stage - Round 2,UEFA Champions League,Atlético Madrid,9906,Manchester United,10260,Tackles,5,21
+6106267,2026-10-13T19:00:00.000Z,League Stage - Round 2,UEFA Champions League,Atlético Madrid,9906,Manchester United,10260,Interceptions,10,6
+6106267,2026-10-13T19:00:00.000Z,League Stage - Round 2,UEFA Champions League,Atlético Madrid,9906,Manchester United,10260,Blocks,1,1
+6106267,2026-10-13T19:00:00.000Z,League Stage - Round 2,UEFA Champions League,Atlético Madrid,9906,Manchester United,10260,Clearances,12,16
+6106267,2026-10-13T19:00:00.000Z,League Stage - Round 2,UEFA Champions League,Atlético Madrid,9906,Manchester United,10260,Keeper saves,4,3
+6106271,2026-11-04T20:00:00.000Z,4,Champions League,Borussia Dortmund,9789,Real Betis,8603,Tackles,24,14
+6106271,2026-11-04T20:00:00.000Z,4,Champions League,Borussia Dortmund,9789,Real Betis,8603,Interceptions,5,13
+6106271,2026-11-04T20:00:00.000Z,4,Champions League,Borussia Dortmund,9789,Real Betis,8603,Blocks,1,3
+6106271,2026-11-04T20:00:00.000Z,4,Champions League,Borussia Dortmund,9789,Real Betis,8603,Clearances,20,24
+6106271,2026-11-04T20:00:00.000Z,4,Champions League,Borussia Dortmund,9789,Real Betis,8603,Keeper saves,3,4
+6106272,2026-09-08T19:00:00.000Z,1,Champions League,Borussia Dortmund,9789,Villarreal,10205,Tackles,19,27
+6106272,2026-09-08T19:00:00.000Z,1,Champions League,Borussia Dortmund,9789,Villarreal,10205,Interceptions,12,9
+6106272,2026-09-08T19:00:00.000Z,1,Champions League,Borussia Dortmund,9789,Villarreal,10205,Blocks,3,7
+6106272,2026-09-08T19:00:00.000Z,1,Champions League,Borussia Dortmund,9789,Villarreal,10205,Clearances,13,18
+6106272,2026-09-08T19:00:00.000Z,1,Champions League,Borussia Dortmund,9789,Villarreal,10205,Keeper saves,5,4
+6106274,2026-10-14T19:00:00.000Z,2,Champions League,Roma,8686,Real Madrid,8633,Tackles,12,15
+6106274,2026-10-14T19:00:00.000Z,2,Champions League,Roma,8686,Real Madrid,8633,Interceptions,14,13
+6106274,2026-10-14T19:00:00.000Z,2,Champions League,Roma,8686,Real Madrid,8633,Blocks,0,3
+6106274,2026-10-14T19:00:00.000Z,2,Champions League,Roma,8686,Real Madrid,8633,Clearances,23,21
+6106274,2026-10-14T19:00:00.000Z,2,Champions League,Roma,8686,Real Madrid,8633,Keeper saves,4,4
+6106277,2026-10-20T19:00:00.000Z,3,Champions League,Roma,8686,Slovan Bratislava,6019,Tackles,12,13
+6106277,2026-10-20T19:00:00.000Z,3,Champions League,Roma,8686,Slovan Bratislava,6019,Interceptions,10,9
+6106277,2026-10-20T19:00:00.000Z,3,Champions League,Roma,8686,Slovan Bratislava,6019,Blocks,0,5
+6106277,2026-10-20T19:00:00.000Z,3,Champions League,Roma,8686,Slovan Bratislava,6019,Clearances,12,30
+6106277,2026-10-20T19:00:00.000Z,3,Champions League,Roma,8686,Slovan Bratislava,6019,Keeper saves,0,6
+6106280,2026-09-09T19:00:00.000Z,1,Champions League,Sporting CP,9768,Galatasaray,8637,Tackles,13,12
+6106280,2026-09-09T19:00:00.000Z,1,Champions League,Sporting CP,9768,Galatasaray,8637,Interceptions,12,12
+6106280,2026-09-09T19:00:00.000Z,1,Champions League,Sporting CP,9768,Galatasaray,8637,Blocks,1,2
+6106280,2026-09-09T19:00:00.000Z,1,Champions League,Sporting CP,9768,Galatasaray,8637,Clearances,25,8
+6106280,2026-09-09T19:00:00.000Z,1,Champions League,Sporting CP,9768,Galatasaray,8637,Keeper saves,3,2
+6106281,2026-10-21T19:00:00.000Z,3,Champions League,Sporting CP,9768,LASK,9977,Tackles,12,20
+6106281,2026-10-21T19:00:00.000Z,3,Champions League,Sporting CP,9768,LASK,9977,Interceptions,5,8
+6106281,2026-10-21T19:00:00.000Z,3,Champions League,Sporting CP,9768,LASK,9977,Blocks,2,4
+6106281,2026-10-21T19:00:00.000Z,3,Champions League,Sporting CP,9768,LASK,9977,Clearances,13,21
+6106281,2026-10-21T19:00:00.000Z,3,Champions League,Sporting CP,9768,LASK,9977,Keeper saves,4,2
+6106284,2026-10-14T19:00:00.000Z,League Stage - Round 2,UEFA Champions League,Aston Villa,10252,Fenerbahçe,8695,Tackles,17,12
+6106284,2026-10-14T19:00:00.000Z,League Stage - Round 2,UEFA Champions League,Aston Villa,10252,Fenerbahçe,8695,Interceptions,8,12
+6106284,2026-10-14T19:00:00.000Z,League Stage - Round 2,UEFA Champions League,Aston Villa,10252,Fenerbahçe,8695,Blocks,6,4
+6106284,2026-10-14T19:00:00.000Z,League Stage - Round 2,UEFA Champions League,Aston Villa,10252,Fenerbahçe,8695,Clearances,28,9
+6106284,2026-10-14T19:00:00.000Z,League Stage - Round 2,UEFA Champions League,Aston Villa,10252,Fenerbahçe,8695,Keeper saves,4,5
+6106285,2026-10-21T19:00:00.000Z,3,Champions League,Aston Villa,10252,Viking,8478,Tackles,7,15
+6106285,2026-10-21T19:00:00.000Z,3,Champions League,Aston Villa,10252,Viking,8478,Interceptions,4,7
+6106285,2026-10-21T19:00:00.000Z,3,Champions League,Aston Villa,10252,Viking,8478,Blocks,6,4
+6106285,2026-10-21T19:00:00.000Z,3,Champions League,Aston Villa,10252,Viking,8478,Clearances,24,15
+6106285,2026-10-21T19:00:00.000Z,3,Champions League,Aston Villa,10252,Viking,8478,Keeper saves,2,8
+6106286,2026-09-08T19:00:00.000Z,1,Champions League,FC Porto,9773,Manchester City,8456,Tackles,19,18
+6106286,2026-09-08T19:00:00.000Z,1,Champions League,FC Porto,9773,Manchester City,8456,Interceptions,3,8
+6106286,2026-09-08T19:00:00.000Z,1,Champions League,FC Porto,9773,Manchester City,8456,Blocks,4,1
+6106286,2026-09-08T19:00:00.000Z,1,Champions League,FC Porto,9773,Manchester City,8456,Clearances,17,14
+6106286,2026-09-08T19:00:00.000Z,1,Champions League,FC Porto,9773,Manchester City,8456,Keeper saves,8,0
+6106287,2026-10-20T19:00:00.000Z,3,Champions League,FC Porto,9773,PSV Eindhoven,8640,Tackles,8,13
+6106287,2026-10-20T19:00:00.000Z,3,Champions League,FC Porto,9773,PSV Eindhoven,8640,Interceptions,6,12
+6106287,2026-10-20T19:00:00.000Z,3,Champions League,FC Porto,9773,PSV Eindhoven,8640,Blocks,4,2
+6106287,2026-10-20T19:00:00.000Z,3,Champions League,FC Porto,9773,PSV Eindhoven,8640,Clearances,32,20
+6106287,2026-10-20T19:00:00.000Z,3,Champions League,FC Porto,9773,PSV Eindhoven,8640,Keeper saves,2,3
+6106288,2026-11-04T20:00:00.000Z,4,Champions League,FC Porto,9773,Napoli,9875,Tackles,15,13
+6106288,2026-11-04T20:00:00.000Z,4,Champions League,FC Porto,9773,Napoli,9875,Interceptions,12,9
+6106288,2026-11-04T20:00:00.000Z,4,Champions League,FC Porto,9773,Napoli,9875,Blocks,1,3
+6106288,2026-11-04T20:00:00.000Z,4,Champions League,FC Porto,9773,Napoli,9875,Clearances,22,15
+6106288,2026-11-04T20:00:00.000Z,4,Champions League,FC Porto,9773,Napoli,9875,Keeper saves,5,4
+6106291,2026-11-03T20:00:00.000Z,4,Champions League,Manchester United,10260,Roma,8686,Tackles,21,20
+6106291,2026-11-03T20:00:00.000Z,4,Champions League,Manchester United,10260,Roma,8686,Interceptions,13,18
+6106291,2026-11-03T20:00:00.000Z,4,Champions League,Manchester United,10260,Roma,8686,Blocks,0,5
+6106291,2026-11-03T20:00:00.000Z,4,Champions League,Manchester United,10260,Roma,8686,Clearances,15,25
+6106291,2026-11-03T20:00:00.000Z,4,Champions League,Manchester United,10260,Roma,8686,Keeper saves,2,2
+6106293,2026-09-10T19:00:00.000Z,1,Champions League,Manchester United,10260,Sabah FK,951893,Tackles,17,19
+6106293,2026-09-10T19:00:00.000Z,1,Champions League,Manchester United,10260,Sabah FK,951893,Interceptions,7,7
+6106293,2026-09-10T19:00:00.000Z,1,Champions League,Manchester United,10260,Sabah FK,951893,Blocks,6,7
+6106293,2026-09-10T19:00:00.000Z,1,Champions League,Manchester United,10260,Sabah FK,951893,Clearances,16,20
+6106293,2026-09-10T19:00:00.000Z,1,Champions League,Manchester United,10260,Sabah FK,951893,Keeper saves,0,5
+6106295,2026-09-08T16:45:00.000Z,1,Champions League,Club Brugge,8342,Aston Villa,10252,Tackles,17,23
+6106295,2026-09-08T16:45:00.000Z,1,Champions League,Club Brugge,8342,Aston Villa,10252,Interceptions,7,8
+6106295,2026-09-08T16:45:00.000Z,1,Champions League,Club Brugge,8342,Aston Villa,10252,Blocks,7,2
+6106295,2026-09-08T16:45:00.000Z,1,Champions League,Club Brugge,8342,Aston Villa,10252,Clearances,22,36
+6106295,2026-09-08T16:45:00.000Z,1,Champions League,Club Brugge,8342,Aston Villa,10252,Keeper saves,5,5
+6106297,2026-10-21T19:00:00.000Z,3,Champions League,Club Brugge,8342,Lens,8588,Tackles,22,28
+6106297,2026-10-21T19:00:00.000Z,3,Champions League,Club Brugge,8342,Lens,8588,Interceptions,10,13
+6106297,2026-10-21T19:00:00.000Z,3,Champions League,Club Brugge,8342,Lens,8588,Blocks,5,1
+6106297,2026-10-21T19:00:00.000Z,3,Champions League,Club Brugge,8342,Lens,8588,Clearances,23,12
+6106297,2026-10-21T19:00:00.000Z,3,Champions League,Club Brugge,8342,Lens,8588,Keeper saves,6,2
+6106299,2026-10-14T19:00:00.000Z,2,Champions League,Real Betis,8603,FC Porto,9773,Tackles,17,18
+6106299,2026-10-14T19:00:00.000Z,2,Champions League,Real Betis,8603,FC Porto,9773,Interceptions,10,12
+6106299,2026-10-14T19:00:00.000Z,2,Champions League,Real Betis,8603,FC Porto,9773,Blocks,2,2
+6106299,2026-10-14T19:00:00.000Z,2,Champions League,Real Betis,8603,FC Porto,9773,Clearances,20,19
+6106299,2026-10-14T19:00:00.000Z,2,Champions League,Real Betis,8603,FC Porto,9773,Keeper saves,3,4
+6106300,2026-10-21T19:00:00.000Z,3,Champions League,Real Betis,8603,Feyenoord,10235,Tackles,14,15
+6106300,2026-10-21T19:00:00.000Z,3,Champions League,Real Betis,8603,Feyenoord,10235,Interceptions,19,9
+6106300,2026-10-21T19:00:00.000Z,3,Champions League,Real Betis,8603,Feyenoord,10235,Blocks,5,9
+6106300,2026-10-21T19:00:00.000Z,3,Champions League,Real Betis,8603,Feyenoord,10235,Clearances,23,16
+6106300,2026-10-21T19:00:00.000Z,3,Champions League,Real Betis,8603,Feyenoord,10235,Keeper saves,2,9
+6106303,2026-11-04T20:00:00.000Z,4,Champions League,PSV Eindhoven,8640,Club Brugge,8342,Tackles,18,17
+6106303,2026-11-04T20:00:00.000Z,4,Champions League,PSV Eindhoven,8640,Club Brugge,8342,Interceptions,7,13
+6106303,2026-11-04T20:00:00.000Z,4,Champions League,PSV Eindhoven,8640,Club Brugge,8342,Blocks,5,9
+6106303,2026-11-04T20:00:00.000Z,4,Champions League,PSV Eindhoven,8640,Club Brugge,8342,Clearances,12,36
+6106303,2026-11-04T20:00:00.000Z,4,Champions League,PSV Eindhoven,8640,Club Brugge,8342,Keeper saves,1,7
+6106304,2026-09-10T16:45:00.000Z,1,Champions League,PSV Eindhoven,8640,Shakhtar Donetsk,9728,Tackles,24,20
+6106304,2026-09-10T16:45:00.000Z,1,Champions League,PSV Eindhoven,8640,Shakhtar Donetsk,9728,Interceptions,9,6
+6106304,2026-09-10T16:45:00.000Z,1,Champions League,PSV Eindhoven,8640,Shakhtar Donetsk,9728,Blocks,4,3
+6106304,2026-09-10T16:45:00.000Z,1,Champions League,PSV Eindhoven,8640,Shakhtar Donetsk,9728,Clearances,18,10
+6106304,2026-09-10T16:45:00.000Z,1,Champions League,PSV Eindhoven,8640,Shakhtar Donetsk,9728,Keeper saves,1,1
+6106306,2026-11-03T20:00:00.000Z,4,Champions League,Feyenoord,10235,Inter,8636,Tackles,15,14
+6106306,2026-11-03T20:00:00.000Z,4,Champions League,Feyenoord,10235,Inter,8636,Interceptions,8,15
+6106306,2026-11-03T20:00:00.000Z,4,Champions League,Feyenoord,10235,Inter,8636,Blocks,3,4
+6106306,2026-11-03T20:00:00.000Z,4,Champions League,Feyenoord,10235,Inter,8636,Clearances,22,29
+6106306,2026-11-03T20:00:00.000Z,4,Champions League,Feyenoord,10235,Inter,8636,Keeper saves,4,2
+6106309,2026-10-14T16:45:00.000Z,2,Champions League,Feyenoord,10235,Como,10171,Tackles,20,19
+6106309,2026-10-14T16:45:00.000Z,2,Champions League,Feyenoord,10235,Como,10171,Interceptions,9,10
+6106309,2026-10-14T16:45:00.000Z,2,Champions League,Feyenoord,10235,Como,10171,Blocks,2,4
+6106309,2026-10-14T16:45:00.000Z,2,Champions League,Feyenoord,10235,Como,10171,Clearances,12,22
+6106309,2026-10-14T16:45:00.000Z,2,Champions League,Feyenoord,10235,Como,10171,Keeper saves,3,3
+6106311,2026-09-08T19:00:00.000Z,1,Champions League,Lille,8639,Real Betis,8603,Tackles,17,9
+6106311,2026-09-08T19:00:00.000Z,1,Champions League,Lille,8639,Real Betis,8603,Interceptions,6,4
+6106311,2026-09-08T19:00:00.000Z,1,Champions League,Lille,8639,Real Betis,8603,Blocks,6,2
+6106311,2026-09-08T19:00:00.000Z,1,Champions League,Lille,8639,Real Betis,8603,Clearances,22,24
+6106311,2026-09-08T19:00:00.000Z,1,Champions League,Lille,8639,Real Betis,8603,Keeper saves,2,0
+6106312,2026-10-21T16:45:00.000Z,3,Champions League,Lille,8639,Galatasaray,8637,Tackles,19,19
+6106312,2026-10-21T16:45:00.000Z,3,Champions League,Lille,8639,Galatasaray,8637,Interceptions,11,11
+6106312,2026-10-21T16:45:00.000Z,3,Champions League,Lille,8639,Galatasaray,8637,Blocks,2,5
+6106312,2026-10-21T16:45:00.000Z,3,Champions League,Lille,8639,Galatasaray,8637,Clearances,20,23
+6106312,2026-10-21T16:45:00.000Z,3,Champions League,Lille,8639,Galatasaray,8637,Keeper saves,1,4
+6106315,2026-10-14T19:00:00.000Z,League Stage - Round 2,UEFA Champions League,Bodø/Glimt,8402,Borussia Dortmund,9789,Tackles,19,15
+6106315,2026-10-14T19:00:00.000Z,League Stage - Round 2,UEFA Champions League,Bodø/Glimt,8402,Borussia Dortmund,9789,Interceptions,8,10
+6106315,2026-10-14T19:00:00.000Z,League Stage - Round 2,UEFA Champions League,Bodø/Glimt,8402,Borussia Dortmund,9789,Blocks,2,3
+6106315,2026-10-14T19:00:00.000Z,League Stage - Round 2,UEFA Champions League,Bodø/Glimt,8402,Borussia Dortmund,9789,Clearances,33,16
+6106315,2026-10-14T19:00:00.000Z,League Stage - Round 2,UEFA Champions League,Bodø/Glimt,8402,Borussia Dortmund,9789,Keeper saves,4,2
+6106316,2026-11-03T20:00:00.000Z,4,Champions League,Bodø/Glimt,8402,Lille,8639,Tackles,11,22
+6106316,2026-11-03T20:00:00.000Z,4,Champions League,Bodø/Glimt,8402,Lille,8639,Interceptions,9,2
+6106316,2026-11-03T20:00:00.000Z,4,Champions League,Bodø/Glimt,8402,Lille,8639,Blocks,2,0
+6106316,2026-11-03T20:00:00.000Z,4,Champions League,Bodø/Glimt,8402,Lille,8639,Clearances,12,17
+6106316,2026-11-03T20:00:00.000Z,4,Champions League,Bodø/Glimt,8402,Lille,8639,Keeper saves,2,4
+6106318,2026-09-09T19:00:00.000Z,1,Champions League,Napoli,9875,Arsenal,9825,Tackles,14,9
+6106318,2026-09-09T19:00:00.000Z,1,Champions League,Napoli,9875,Arsenal,9825,Interceptions,4,6
+6106318,2026-09-09T19:00:00.000Z,1,Champions League,Napoli,9875,Arsenal,9825,Blocks,8,2
+6106318,2026-09-09T19:00:00.000Z,1,Champions League,Napoli,9875,Arsenal,9825,Clearances,17,8
+6106318,2026-09-09T19:00:00.000Z,1,Champions League,Napoli,9875,Arsenal,9825,Keeper saves,6,3
+6106320,2026-10-20T19:00:00.000Z,3,Champions League,Napoli,9875,Bodø/Glimt,8402,Tackles,15,8
+6106320,2026-10-20T19:00:00.000Z,3,Champions League,Napoli,9875,Bodø/Glimt,8402,Interceptions,6,4
+6106320,2026-10-20T19:00:00.000Z,3,Champions League,Napoli,9875,Bodø/Glimt,8402,Blocks,4,6
+6106320,2026-10-20T19:00:00.000Z,3,Champions League,Napoli,9875,Bodø/Glimt,8402,Clearances,24,14
+6106320,2026-10-20T19:00:00.000Z,3,Champions League,Napoli,9875,Bodø/Glimt,8402,Keeper saves,3,5
+6106322,2026-11-04T20:00:00.000Z,4,Champions League,RB Leipzig,178475,Manchester City,8456,Tackles,16,17
+6106322,2026-11-04T20:00:00.000Z,4,Champions League,RB Leipzig,178475,Manchester City,8456,Interceptions,11,10
+6106322,2026-11-04T20:00:00.000Z,4,Champions League,RB Leipzig,178475,Manchester City,8456,Blocks,1,3
+6106322,2026-11-04T20:00:00.000Z,4,Champions League,RB Leipzig,178475,Manchester City,8456,Clearances,15,18
+6106322,2026-11-04T20:00:00.000Z,4,Champions League,RB Leipzig,178475,Manchester City,8456,Keeper saves,3,4
+6106323,2026-10-13T19:00:00.000Z,2,Champions League,RB Leipzig,178475,PSV Eindhoven,8640,Tackles,9,19
+6106323,2026-10-13T19:00:00.000Z,2,Champions League,RB Leipzig,178475,PSV Eindhoven,8640,Interceptions,8,9
+6106323,2026-10-13T19:00:00.000Z,2,Champions League,RB Leipzig,178475,PSV Eindhoven,8640,Blocks,2,3
+6106323,2026-10-13T19:00:00.000Z,2,Champions League,RB Leipzig,178475,PSV Eindhoven,8640,Clearances,26,34
+6106323,2026-10-13T19:00:00.000Z,2,Champions League,RB Leipzig,178475,PSV Eindhoven,8640,Keeper saves,5,6
+6106326,2026-11-03T20:00:00.000Z,4,Champions League,Villarreal,10205,Paris Saint-Germain,9847,Tackles,16,13
+6106326,2026-11-03T20:00:00.000Z,4,Champions League,Villarreal,10205,Paris Saint-Germain,9847,Interceptions,14,5
+6106326,2026-11-03T20:00:00.000Z,4,Champions League,Villarreal,10205,Paris Saint-Germain,9847,Blocks,6,5
+6106326,2026-11-03T20:00:00.000Z,4,Champions League,Villarreal,10205,Paris Saint-Germain,9847,Clearances,16,13
+6106326,2026-11-03T20:00:00.000Z,4,Champions League,Villarreal,10205,Paris Saint-Germain,9847,Keeper saves,6,2
+6106328,2026-10-13T19:00:00.000Z,2,Champions League,Villarreal,10205,Napoli,9875,Tackles,17,13
+6106328,2026-10-13T19:00:00.000Z,2,Champions League,Villarreal,10205,Napoli,9875,Interceptions,9,5
+6106328,2026-10-13T19:00:00.000Z,2,Champions League,Villarreal,10205,Napoli,9875,Blocks,2,6
+6106328,2026-10-13T19:00:00.000Z,2,Champions League,Villarreal,10205,Napoli,9875,Clearances,29,20
+6106328,2026-10-13T19:00:00.000Z,2,Champions League,Villarreal,10205,Napoli,9875,Keeper saves,2,1
+6106330,2026-11-04T17:45:00.000Z,4,Champions League,Fenerbahçe,8695,Liverpool,8650,Tackles,16,7
+6106330,2026-11-04T17:45:00.000Z,4,Champions League,Fenerbahçe,8695,Liverpool,8650,Interceptions,12,10
+6106330,2026-11-04T17:45:00.000Z,4,Champions League,Fenerbahçe,8695,Liverpool,8650,Blocks,4,3
+6106330,2026-11-04T17:45:00.000Z,4,Champions League,Fenerbahçe,8695,Liverpool,8650,Clearances,33,13
+6106330,2026-11-04T17:45:00.000Z,4,Champions League,Fenerbahçe,8695,Liverpool,8650,Keeper saves,4,3
+6106331,2026-09-10T16:45:00.000Z,1,Champions League,Fenerbahçe,8695,Roma,8686,Tackles,17,12
+6106331,2026-09-10T16:45:00.000Z,1,Champions League,Fenerbahçe,8695,Roma,8686,Interceptions,14,14
+6106331,2026-09-10T16:45:00.000Z,1,Champions League,Fenerbahçe,8695,Roma,8686,Blocks,2,2
+6106331,2026-09-10T16:45:00.000Z,1,Champions League,Fenerbahçe,8695,Roma,8686,Clearances,14,6
+6106331,2026-09-10T16:45:00.000Z,1,Champions League,Fenerbahçe,8695,Roma,8686,Keeper saves,2,4
+6106333,2026-10-20T16:45:00.000Z,3,Champions League,Fenerbahçe,8695,Slavia Prague,7787,Tackles,24,16
+6106333,2026-10-20T16:45:00.000Z,3,Champions League,Fenerbahçe,8695,Slavia Prague,7787,Interceptions,21,14
+6106333,2026-10-20T16:45:00.000Z,3,Champions League,Fenerbahçe,8695,Slavia Prague,7787,Blocks,5,2
+6106333,2026-10-20T16:45:00.000Z,3,Champions League,Fenerbahçe,8695,Slavia Prague,7787,Clearances,20,20
+6106333,2026-10-20T16:45:00.000Z,3,Champions League,Fenerbahçe,8695,Slavia Prague,7787,Keeper saves,2,2
+6106335,2026-11-03T17:45:00.000Z,4,Champions League,Shakhtar Donetsk,9728,Sporting CP,9768,Tackles,19,23
+6106335,2026-11-03T17:45:00.000Z,4,Champions League,Shakhtar Donetsk,9728,Sporting CP,9768,Interceptions,12,8
+6106335,2026-11-03T17:45:00.000Z,4,Champions League,Shakhtar Donetsk,9728,Sporting CP,9768,Blocks,2,3
+6106335,2026-11-03T17:45:00.000Z,4,Champions League,Shakhtar Donetsk,9728,Sporting CP,9768,Clearances,7,24
+6106335,2026-11-03T17:45:00.000Z,4,Champions League,Shakhtar Donetsk,9728,Sporting CP,9768,Keeper saves,1,3
+6106337,2026-10-14T19:00:00.000Z,2,Champions League,Shakhtar Donetsk,9728,AEK Athens,8563,Tackles,20,19
+6106337,2026-10-14T19:00:00.000Z,2,Champions League,Shakhtar Donetsk,9728,AEK Athens,8563,Interceptions,12,6
+6106337,2026-10-14T19:00:00.000Z,2,Champions League,Shakhtar Donetsk,9728,AEK Athens,8563,Blocks,3,4
+6106337,2026-10-14T19:00:00.000Z,2,Champions League,Shakhtar Donetsk,9728,AEK Athens,8563,Clearances,10,8
+6106337,2026-10-14T19:00:00.000Z,2,Champions League,Shakhtar Donetsk,9728,AEK Athens,8563,Keeper saves,2,1
+6106338,2026-10-13T19:00:00.000Z,2,Champions League,Galatasaray,8637,Barcelona,8634,Tackles,16,13
+6106338,2026-10-13T19:00:00.000Z,2,Champions League,Galatasaray,8637,Barcelona,8634,Interceptions,11,9
+6106338,2026-10-13T19:00:00.000Z,2,Champions League,Galatasaray,8637,Barcelona,8634,Blocks,5,0
+6106338,2026-10-13T19:00:00.000Z,2,Champions League,Galatasaray,8637,Barcelona,8634,Clearances,20,15
+6106338,2026-10-13T19:00:00.000Z,2,Champions League,Galatasaray,8637,Barcelona,8634,Keeper saves,6,2
+6106341,2026-11-03T17:45:00.000Z,4,Champions League,Galatasaray,8637,VfB Stuttgart,10269,Tackles,16,12
+6106341,2026-11-03T17:45:00.000Z,4,Champions League,Galatasaray,8637,VfB Stuttgart,10269,Interceptions,11,15
+6106341,2026-11-03T17:45:00.000Z,4,Champions League,Galatasaray,8637,VfB Stuttgart,10269,Blocks,2,3
+6106341,2026-11-03T17:45:00.000Z,4,Champions League,Galatasaray,8637,VfB Stuttgart,10269,Clearances,26,25
+6106341,2026-11-03T17:45:00.000Z,4,Champions League,Galatasaray,8637,VfB Stuttgart,10269,Keeper saves,5,2
+6106389,2026-11-04T20:00:00.000Z,4,Champions League,Slavia Prague,7787,Arsenal,9825,Tackles,17,19
+6106389,2026-11-04T20:00:00.000Z,4,Champions League,Slavia Prague,7787,Arsenal,9825,Interceptions,19,6
+6106389,2026-11-04T20:00:00.000Z,4,Champions League,Slavia Prague,7787,Arsenal,9825,Blocks,3,7
+6106389,2026-11-04T20:00:00.000Z,4,Champions League,Slavia Prague,7787,Arsenal,9825,Clearances,15,25
+6106389,2026-11-04T20:00:00.000Z,4,Champions League,Slavia Prague,7787,Arsenal,9825,Keeper saves,3,4
+6106392,2026-09-10T19:00:00.000Z,1,Champions League,Slavia Prague,7787,Lens,8588,Tackles,16,16
+6106392,2026-09-10T19:00:00.000Z,1,Champions League,Slavia Prague,7787,Lens,8588,Interceptions,18,11
+6106392,2026-09-10T19:00:00.000Z,1,Champions League,Slavia Prague,7787,Lens,8588,Blocks,9,8
+6106392,2026-09-10T19:00:00.000Z,1,Champions League,Slavia Prague,7787,Lens,8588,Clearances,33,25
+6106392,2026-09-10T19:00:00.000Z,1,Champions League,Slavia Prague,7787,Lens,8588,Keeper saves,4,3
+6106396,2026-10-14T19:00:00.000Z,2,Champions League,Slovan Bratislava,6019,VfB Stuttgart,10269,Tackles,10,15
+6106396,2026-10-14T19:00:00.000Z,2,Champions League,Slovan Bratislava,6019,VfB Stuttgart,10269,Interceptions,13,6
+6106396,2026-10-14T19:00:00.000Z,2,Champions League,Slovan Bratislava,6019,VfB Stuttgart,10269,Blocks,2,6
+6106396,2026-10-14T19:00:00.000Z,2,Champions League,Slovan Bratislava,6019,VfB Stuttgart,10269,Clearances,26,24
+6106396,2026-10-14T19:00:00.000Z,2,Champions League,Slovan Bratislava,6019,VfB Stuttgart,10269,Keeper saves,6,1
+6106397,2026-10-20T19:00:00.000Z,3,Champions League,VfB Stuttgart,10269,Atlético Madrid,9906,Tackles,13,10
+6106397,2026-10-20T19:00:00.000Z,3,Champions League,VfB Stuttgart,10269,Atlético Madrid,9906,Interceptions,7,5
+6106397,2026-10-20T19:00:00.000Z,3,Champions League,VfB Stuttgart,10269,Atlético Madrid,9906,Blocks,3,4
+6106397,2026-10-20T19:00:00.000Z,3,Champions League,VfB Stuttgart,10269,Atlético Madrid,9906,Clearances,17,28
+6106397,2026-10-20T19:00:00.000Z,3,Champions League,VfB Stuttgart,10269,Atlético Madrid,9906,Keeper saves,2,4
+6106400,2026-09-09T16:45:00.000Z,1,Champions League,VfB Stuttgart,10269,Viking,8478,Tackles,7,19
+6106400,2026-09-09T16:45:00.000Z,1,Champions League,VfB Stuttgart,10269,Viking,8478,Interceptions,11,6
+6106400,2026-09-09T16:45:00.000Z,1,Champions League,VfB Stuttgart,10269,Viking,8478,Blocks,5,4
+6106400,2026-09-09T16:45:00.000Z,1,Champions League,VfB Stuttgart,10269,Viking,8478,Clearances,21,30
+6106400,2026-09-09T16:45:00.000Z,1,Champions League,VfB Stuttgart,10269,Viking,8478,Keeper saves,2,0
+6106401,2026-11-04T17:45:00.000Z,4,Champions League,AEK Athens,8563,Real Madrid,8633,Tackles,17,23
+6106401,2026-11-04T17:45:00.000Z,4,Champions League,AEK Athens,8563,Real Madrid,8633,Interceptions,10,5
+6106401,2026-11-04T17:45:00.000Z,4,Champions League,AEK Athens,8563,Real Madrid,8633,Blocks,7,2
+6106401,2026-11-04T17:45:00.000Z,4,Champions League,AEK Athens,8563,Real Madrid,8633,Clearances,34,11
+6106401,2026-11-04T17:45:00.000Z,4,Champions League,AEK Athens,8563,Real Madrid,8633,Keeper saves,5,3
+6106404,2026-09-08T16:45:00.000Z,1,Champions League,AEK Athens,8563,LASK,9977,Tackles,16,22
+6106404,2026-09-08T16:45:00.000Z,1,Champions League,AEK Athens,8563,LASK,9977,Interceptions,15,7
+6106404,2026-09-08T16:45:00.000Z,1,Champions League,AEK Athens,8563,LASK,9977,Blocks,2,10
+6106404,2026-09-08T16:45:00.000Z,1,Champions League,AEK Athens,8563,LASK,9977,Clearances,23,15
+6106404,2026-09-08T16:45:00.000Z,1,Champions League,AEK Athens,8563,LASK,9977,Keeper saves,3,2
+6106405,2026-10-14T16:45:00.000Z,2,Champions League,LASK,9977,Liverpool,8650,Tackles,17,5
+6106405,2026-10-14T16:45:00.000Z,2,Champions League,LASK,9977,Liverpool,8650,Interceptions,6,12
+6106405,2026-10-14T16:45:00.000Z,2,Champions League,LASK,9977,Liverpool,8650,Blocks,6,1
+6106405,2026-10-14T16:45:00.000Z,2,Champions League,LASK,9977,Liverpool,8650,Clearances,30,23
+6106405,2026-10-14T16:45:00.000Z,2,Champions League,LASK,9977,Liverpool,8650,Keeper saves,2,1
+6106408,2026-11-03T20:00:00.000Z,4,Champions League,LASK,9977,Slovan Bratislava,6019,Tackles,25,20
+6106408,2026-11-03T20:00:00.000Z,4,Champions League,LASK,9977,Slovan Bratislava,6019,Interceptions,15,13
+6106408,2026-11-03T20:00:00.000Z,4,Champions League,LASK,9977,Slovan Bratislava,6019,Blocks,0,9
+6106408,2026-11-03T20:00:00.000Z,4,Champions League,LASK,9977,Slovan Bratislava,6019,Clearances,7,31
+6106408,2026-11-03T20:00:00.000Z,4,Champions League,LASK,9977,Slovan Bratislava,6019,Keeper saves,5,5
+6106410,2026-10-21T16:45:00.000Z,3,Champions League,Como,10171,Manchester United,10260,Tackles,20,23
+6106410,2026-10-21T16:45:00.000Z,3,Champions League,Como,10171,Manchester United,10260,Interceptions,14,9
+6106410,2026-10-21T16:45:00.000Z,3,Champions League,Como,10171,Manchester United,10260,Blocks,3,0
+6106410,2026-10-21T16:45:00.000Z,3,Champions League,Como,10171,Manchester United,10260,Clearances,9,12
+6106410,2026-10-21T16:45:00.000Z,3,Champions League,Como,10171,Manchester United,10260,Keeper saves,3,4
+6106411,2026-09-10T19:00:00.000Z,1,Champions League,Como,10171,RB Leipzig,178475,Tackles,19,13
+6106411,2026-09-10T19:00:00.000Z,1,Champions League,Como,10171,RB Leipzig,178475,Interceptions,6,7
+6106411,2026-09-10T19:00:00.000Z,1,Champions League,Como,10171,RB Leipzig,178475,Blocks,2,2
+6106411,2026-09-10T19:00:00.000Z,1,Champions League,Como,10171,RB Leipzig,178475,Clearances,16,18
+6106411,2026-09-10T19:00:00.000Z,1,Champions League,Como,10171,RB Leipzig,178475,Keeper saves,3,2
+6106414,2026-10-13T16:45:00.000Z,2,Champions League,Lens,8588,Sporting CP,9768,Tackles,23,23
+6106414,2026-10-13T16:45:00.000Z,2,Champions League,Lens,8588,Sporting CP,9768,Interceptions,6,5
+6106414,2026-10-13T16:45:00.000Z,2,Champions League,Lens,8588,Sporting CP,9768,Blocks,3,5
+6106414,2026-10-13T16:45:00.000Z,2,Champions League,Lens,8588,Sporting CP,9768,Clearances,20,36
+6106414,2026-10-13T16:45:00.000Z,2,Champions League,Lens,8588,Sporting CP,9768,Keeper saves,3,6
+6106416,2026-11-04T20:00:00.000Z,4,Champions League,Lens,8588,Como,10171,Tackles,21,16
+6106416,2026-11-04T20:00:00.000Z,4,Champions League,Lens,8588,Como,10171,Interceptions,12,14
+6106416,2026-11-04T20:00:00.000Z,4,Champions League,Lens,8588,Como,10171,Blocks,2,2
+6106416,2026-11-04T20:00:00.000Z,4,Champions League,Lens,8588,Como,10171,Clearances,16,24
+6106416,2026-11-04T20:00:00.000Z,4,Champions League,Lens,8588,Como,10171,Keeper saves,2,2
+6106417,2026-10-13T19:00:00.000Z,2,Champions League,Viking,8478,Bayern München,9823,Tackles,27,9
+6106417,2026-10-13T19:00:00.000Z,2,Champions League,Viking,8478,Bayern München,9823,Interceptions,10,7
+6106417,2026-10-13T19:00:00.000Z,2,Champions League,Viking,8478,Bayern München,9823,Blocks,13,0
+6106417,2026-10-13T19:00:00.000Z,2,Champions League,Viking,8478,Bayern München,9823,Clearances,38,20
+6106417,2026-10-13T19:00:00.000Z,2,Champions League,Viking,8478,Bayern München,9823,Keeper saves,5,2
+6106420,2026-11-04T20:00:00.000Z,4,Champions League,Viking,8478,Sabah FK,951893,Tackles,17,9
+6106420,2026-11-04T20:00:00.000Z,4,Champions League,Viking,8478,Sabah FK,951893,Interceptions,19,12
+6106420,2026-11-04T20:00:00.000Z,4,Champions League,Viking,8478,Sabah FK,951893,Blocks,6,5
+6106420,2026-11-04T20:00:00.000Z,4,Champions League,Viking,8478,Sabah FK,951893,Clearances,11,27
+6106420,2026-11-04T20:00:00.000Z,4,Champions League,Viking,8478,Sabah FK,951893,Keeper saves,3,4
+6106422,2026-10-20T16:45:00.000Z,3,Champions League,Sabah FK,951893,Borussia Dortmund,9789,Tackles,10,12
+6106422,2026-10-20T16:45:00.000Z,3,Champions League,Sabah FK,951893,Borussia Dortmund,9789,Interceptions,9,13
+6106422,2026-10-20T16:45:00.000Z,3,Champions League,Sabah FK,951893,Borussia Dortmund,9789,Blocks,1,2
+6106422,2026-10-20T16:45:00.000Z,3,Champions League,Sabah FK,951893,Borussia Dortmund,9789,Clearances,25,21
+6106422,2026-10-20T16:45:00.000Z,3,Champions League,Sabah FK,951893,Borussia Dortmund,9789,Keeper saves,6,3
+6106424,2026-10-13T16:45:00.000Z,2,Champions League,Sabah FK,951893,Slavia Prague,7787,Tackles,18,13
+6106424,2026-10-13T16:45:00.000Z,2,Champions League,Sabah FK,951893,Slavia Prague,7787,Interceptions,9,4
+6106424,2026-10-13T16:45:00.000Z,2,Champions League,Sabah FK,951893,Slavia Prague,7787,Blocks,5,3
+6106424,2026-10-13T16:45:00.000Z,2,Champions League,Sabah FK,951893,Slavia Prague,7787,Clearances,28,21
+6106424,2026-10-13T16:45:00.000Z,2,Champions League,Sabah FK,951893,Slavia Prague,7787,Keeper saves,6,4

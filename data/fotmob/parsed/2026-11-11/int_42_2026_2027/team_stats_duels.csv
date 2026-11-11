@@ -1,0 +1,289 @@
+match_id,match_date,match_round,league_name,home_team,home_team_id,away_team,away_team_id,stat,home,away
+6106234,2026-10-20T19:00:00.000Z,3,Champions League,Paris Saint-Germain,9847,Barcelona,8634,Duels won,32,33
+6106234,2026-10-20T19:00:00.000Z,3,Champions League,Paris Saint-Germain,9847,Barcelona,8634,Ground duels won,29 (50%),29 (50%)
+6106234,2026-10-20T19:00:00.000Z,3,Champions League,Paris Saint-Germain,9847,Barcelona,8634,Aerial duels won,3 (43%),4 (57%)
+6106234,2026-10-20T19:00:00.000Z,3,Champions League,Paris Saint-Germain,9847,Barcelona,8634,Successful dribbles,3 (38%),9 (56%)
+6106237,2026-09-09T19:00:00.000Z,1,Champions League,Paris Saint-Germain,9847,Slovan Bratislava,6019,Duels won,36,44
+6106237,2026-09-09T19:00:00.000Z,1,Champions League,Paris Saint-Germain,9847,Slovan Bratislava,6019,Ground duels won,29 (44%),37 (56%)
+6106237,2026-09-09T19:00:00.000Z,1,Champions League,Paris Saint-Germain,9847,Slovan Bratislava,6019,Aerial duels won,7 (50%),7 (50%)
+6106237,2026-09-09T19:00:00.000Z,1,Champions League,Paris Saint-Germain,9847,Slovan Bratislava,6019,Successful dribbles,8 (44%),8 (47%)
+6106238,2026-10-21T19:00:00.000Z,3,Champions League,Bayern München,9823,Arsenal,9825,Duels won,31,55
+6106238,2026-10-21T19:00:00.000Z,3,Champions League,Bayern München,9823,Arsenal,9825,Ground duels won,26 (39%),40 (61%)
+6106238,2026-10-21T19:00:00.000Z,3,Champions League,Bayern München,9823,Arsenal,9825,Aerial duels won,5 (25%),15 (75%)
+6106238,2026-10-21T19:00:00.000Z,3,Champions League,Bayern München,9823,Arsenal,9825,Successful dribbles,6 (46%),10 (59%)
+6106240,2026-09-10T19:00:00.000Z,1,Champions League,Bayern München,9823,Bodø/Glimt,8402,Duels won,45,36
+6106240,2026-09-10T19:00:00.000Z,1,Champions League,Bayern München,9823,Bodø/Glimt,8402,Ground duels won,34 (54%),29 (46%)
+6106240,2026-09-10T19:00:00.000Z,1,Champions League,Bayern München,9823,Bodø/Glimt,8402,Aerial duels won,11 (61%),7 (39%)
+6106240,2026-09-10T19:00:00.000Z,1,Champions League,Bayern München,9823,Bodø/Glimt,8402,Successful dribbles,13 (50%),4 (57%)
+6106242,2026-09-08T19:00:00.000Z,1,Champions League,Real Madrid,8633,Inter,8636,Duels won,40,39
+6106242,2026-09-08T19:00:00.000Z,1,Champions League,Real Madrid,8633,Inter,8636,Ground duels won,32 (52%),30 (48%)
+6106242,2026-09-08T19:00:00.000Z,1,Champions League,Real Madrid,8633,Inter,8636,Aerial duels won,8 (47%),9 (53%)
+6106242,2026-09-08T19:00:00.000Z,1,Champions League,Real Madrid,8633,Inter,8636,Successful dribbles,7 (64%),9 (82%)
+6106244,2026-10-21T19:00:00.000Z,3,Champions League,Real Madrid,8633,RB Leipzig,178475,Duels won,40,37
+6106244,2026-10-21T19:00:00.000Z,3,Champions League,Real Madrid,8633,RB Leipzig,178475,Ground duels won,34 (51%),33 (49%)
+6106244,2026-10-21T19:00:00.000Z,3,Champions League,Real Madrid,8633,RB Leipzig,178475,Aerial duels won,6 (60%),4 (40%)
+6106244,2026-10-21T19:00:00.000Z,3,Champions League,Real Madrid,8633,RB Leipzig,178475,Successful dribbles,8 (53%),7 (78%)
+6106246,2026-09-09T19:00:00.000Z,1,Champions League,Liverpool,8650,Atlético Madrid,9906,Duels won,42,46
+6106246,2026-09-09T19:00:00.000Z,1,Champions League,Liverpool,8650,Atlético Madrid,9906,Ground duels won,31 (46%),37 (54%)
+6106246,2026-09-09T19:00:00.000Z,1,Champions League,Liverpool,8650,Atlético Madrid,9906,Aerial duels won,11 (55%),9 (45%)
+6106246,2026-09-09T19:00:00.000Z,1,Champions League,Liverpool,8650,Atlético Madrid,9906,Successful dribbles,8 (40%),7 (58%)
+6106248,2026-10-20T19:00:00.000Z,3,Champions League,Liverpool,8650,Villarreal,10205,Duels won,61,40
+6106248,2026-10-20T19:00:00.000Z,3,Champions League,Liverpool,8650,Villarreal,10205,Ground duels won,53 (62%),32 (38%)
+6106248,2026-10-20T19:00:00.000Z,3,Champions League,Liverpool,8650,Villarreal,10205,Aerial duels won,8 (50%),8 (50%)
+6106248,2026-10-20T19:00:00.000Z,3,Champions League,Liverpool,8650,Villarreal,10205,Successful dribbles,21 (75%),5 (33%)
+6106251,2026-10-13T19:00:00.000Z,League Stage - Round 2,UEFA Champions League,Inter,8636,Club Brugge,8342,Duels won,42,35
+6106251,2026-10-13T19:00:00.000Z,League Stage - Round 2,UEFA Champions League,Inter,8636,Club Brugge,8342,Ground duels won,34 (56%),27 (44%)
+6106251,2026-10-13T19:00:00.000Z,League Stage - Round 2,UEFA Champions League,Inter,8636,Club Brugge,8342,Aerial duels won,8 (50%),8 (50%)
+6106251,2026-10-13T19:00:00.000Z,League Stage - Round 2,UEFA Champions League,Inter,8636,Club Brugge,8342,Successful dribbles,14 (88%),10 (71%)
+6106252,2026-10-21T19:00:00.000Z,3,Champions League,Inter,8636,Shakhtar Donetsk,9728,Duels won,46,44
+6106252,2026-10-21T19:00:00.000Z,3,Champions League,Inter,8636,Shakhtar Donetsk,9728,Ground duels won,36 (49%),37 (51%)
+6106252,2026-10-21T19:00:00.000Z,3,Champions League,Inter,8636,Shakhtar Donetsk,9728,Aerial duels won,10 (59%),7 (41%)
+6106252,2026-10-21T19:00:00.000Z,3,Champions League,Inter,8636,Shakhtar Donetsk,9728,Successful dribbles,8 (47%),10 (50%)
+6106254,2026-10-14T19:00:00.000Z,2,Champions League,Manchester City,8456,Paris Saint-Germain,9847,Duels won,58,43
+6106254,2026-10-14T19:00:00.000Z,2,Champions League,Manchester City,8456,Paris Saint-Germain,9847,Ground duels won,47 (55%),39 (45%)
+6106254,2026-10-14T19:00:00.000Z,2,Champions League,Manchester City,8456,Paris Saint-Germain,9847,Aerial duels won,11 (73%),4 (27%)
+6106254,2026-10-14T19:00:00.000Z,2,Champions League,Manchester City,8456,Paris Saint-Germain,9847,Successful dribbles,13 (45%),8 (44%)
+6106257,2026-10-20T19:00:00.000Z,3,Champions League,Manchester City,8456,AEK Athens,8563,Duels won,34,39
+6106257,2026-10-20T19:00:00.000Z,3,Champions League,Manchester City,8456,AEK Athens,8563,Ground duels won,29 (45%),35 (55%)
+6106257,2026-10-20T19:00:00.000Z,3,Champions League,Manchester City,8456,AEK Athens,8563,Aerial duels won,5 (56%),4 (44%)
+6106257,2026-10-20T19:00:00.000Z,3,Champions League,Manchester City,8456,AEK Athens,8563,Successful dribbles,9 (41%),7 (78%)
+6106260,2026-10-13T19:00:00.000Z,2,Champions League,Arsenal,9825,Lille,8639,Duels won,46,48
+6106260,2026-10-13T19:00:00.000Z,2,Champions League,Arsenal,9825,Lille,8639,Ground duels won,35 (51%),34 (49%)
+6106260,2026-10-13T19:00:00.000Z,2,Champions League,Arsenal,9825,Lille,8639,Aerial duels won,11 (44%),14 (56%)
+6106260,2026-10-13T19:00:00.000Z,2,Champions League,Arsenal,9825,Lille,8639,Successful dribbles,10 (56%),3 (50%)
+6106263,2026-11-03T20:00:00.000Z,4,Champions League,Barcelona,8634,Aston Villa,10252,Duels won,49,51
+6106263,2026-11-03T20:00:00.000Z,4,Champions League,Barcelona,8634,Aston Villa,10252,Ground duels won,41 (47%),46 (53%)
+6106263,2026-11-03T20:00:00.000Z,4,Champions League,Barcelona,8634,Aston Villa,10252,Aerial duels won,8 (62%),5 (38%)
+6106263,2026-11-03T20:00:00.000Z,4,Champions League,Barcelona,8634,Aston Villa,10252,Successful dribbles,15 (58%),12 (71%)
+6106264,2026-09-09T16:45:00.000Z,1,Champions League,Barcelona,8634,Feyenoord,10235,Duels won,54,51
+6106264,2026-09-09T16:45:00.000Z,1,Champions League,Barcelona,8634,Feyenoord,10235,Ground duels won,46 (50%),46 (50%)
+6106264,2026-09-09T16:45:00.000Z,1,Champions League,Barcelona,8634,Feyenoord,10235,Aerial duels won,8 (62%),5 (38%)
+6106264,2026-09-09T16:45:00.000Z,1,Champions League,Barcelona,8634,Feyenoord,10235,Successful dribbles,17 (59%),12 (52%)
+6106266,2026-11-03T20:00:00.000Z,4,Champions League,Atlético Madrid,9906,Bayern München,9823,Duels won,48,61
+6106266,2026-11-03T20:00:00.000Z,4,Champions League,Atlético Madrid,9906,Bayern München,9823,Ground duels won,36 (40%),53 (60%)
+6106266,2026-11-03T20:00:00.000Z,4,Champions League,Atlético Madrid,9906,Bayern München,9823,Aerial duels won,12 (60%),8 (40%)
+6106266,2026-11-03T20:00:00.000Z,4,Champions League,Atlético Madrid,9906,Bayern München,9823,Successful dribbles,7 (35%),12 (44%)
+6106267,2026-10-13T19:00:00.000Z,League Stage - Round 2,UEFA Champions League,Atlético Madrid,9906,Manchester United,10260,Duels won,25,45
+6106267,2026-10-13T19:00:00.000Z,League Stage - Round 2,UEFA Champions League,Atlético Madrid,9906,Manchester United,10260,Ground duels won,21 (34%),40 (66%)
+6106267,2026-10-13T19:00:00.000Z,League Stage - Round 2,UEFA Champions League,Atlético Madrid,9906,Manchester United,10260,Aerial duels won,4 (44%),5 (56%)
+6106267,2026-10-13T19:00:00.000Z,League Stage - Round 2,UEFA Champions League,Atlético Madrid,9906,Manchester United,10260,Successful dribbles,3 (23%),9 (64%)
+6106271,2026-11-04T20:00:00.000Z,4,Champions League,Borussia Dortmund,9789,Real Betis,8603,Duels won,58,43
+6106271,2026-11-04T20:00:00.000Z,4,Champions League,Borussia Dortmund,9789,Real Betis,8603,Ground duels won,48 (60%),32 (40%)
+6106271,2026-11-04T20:00:00.000Z,4,Champions League,Borussia Dortmund,9789,Real Betis,8603,Aerial duels won,10 (48%),11 (52%)
+6106271,2026-11-04T20:00:00.000Z,4,Champions League,Borussia Dortmund,9789,Real Betis,8603,Successful dribbles,12 (63%),4 (33%)
+6106272,2026-09-08T19:00:00.000Z,1,Champions League,Borussia Dortmund,9789,Villarreal,10205,Duels won,43,61
+6106272,2026-09-08T19:00:00.000Z,1,Champions League,Borussia Dortmund,9789,Villarreal,10205,Ground duels won,37 (44%),47 (56%)
+6106272,2026-09-08T19:00:00.000Z,1,Champions League,Borussia Dortmund,9789,Villarreal,10205,Aerial duels won,6 (30%),14 (70%)
+6106272,2026-09-08T19:00:00.000Z,1,Champions League,Borussia Dortmund,9789,Villarreal,10205,Successful dribbles,8 (36%),6 (43%)
+6106274,2026-10-14T19:00:00.000Z,2,Champions League,Roma,8686,Real Madrid,8633,Duels won,35,49
+6106274,2026-10-14T19:00:00.000Z,2,Champions League,Roma,8686,Real Madrid,8633,Ground duels won,26 (38%),42 (62%)
+6106274,2026-10-14T19:00:00.000Z,2,Champions League,Roma,8686,Real Madrid,8633,Aerial duels won,9 (56%),7 (44%)
+6106274,2026-10-14T19:00:00.000Z,2,Champions League,Roma,8686,Real Madrid,8633,Successful dribbles,6 (46%),13 (62%)
+6106277,2026-10-20T19:00:00.000Z,3,Champions League,Roma,8686,Slovan Bratislava,6019,Duels won,43,38
+6106277,2026-10-20T19:00:00.000Z,3,Champions League,Roma,8686,Slovan Bratislava,6019,Ground duels won,30 (50%),30 (50%)
+6106277,2026-10-20T19:00:00.000Z,3,Champions League,Roma,8686,Slovan Bratislava,6019,Aerial duels won,13 (62%),8 (38%)
+6106277,2026-10-20T19:00:00.000Z,3,Champions League,Roma,8686,Slovan Bratislava,6019,Successful dribbles,9 (53%),7 (54%)
+6106280,2026-09-09T19:00:00.000Z,1,Champions League,Sporting CP,9768,Galatasaray,8637,Duels won,42,39
+6106280,2026-09-09T19:00:00.000Z,1,Champions League,Sporting CP,9768,Galatasaray,8637,Ground duels won,32 (48%),34 (52%)
+6106280,2026-09-09T19:00:00.000Z,1,Champions League,Sporting CP,9768,Galatasaray,8637,Aerial duels won,10 (67%),5 (33%)
+6106280,2026-09-09T19:00:00.000Z,1,Champions League,Sporting CP,9768,Galatasaray,8637,Successful dribbles,9 (60%),9 (56%)
+6106281,2026-10-21T19:00:00.000Z,3,Champions League,Sporting CP,9768,LASK,9977,Duels won,62,45
+6106281,2026-10-21T19:00:00.000Z,3,Champions League,Sporting CP,9768,LASK,9977,Ground duels won,49 (62%),30 (38%)
+6106281,2026-10-21T19:00:00.000Z,3,Champions League,Sporting CP,9768,LASK,9977,Aerial duels won,13 (46%),15 (54%)
+6106281,2026-10-21T19:00:00.000Z,3,Champions League,Sporting CP,9768,LASK,9977,Successful dribbles,15 (65%),0 (0%)
+6106284,2026-10-14T19:00:00.000Z,League Stage - Round 2,UEFA Champions League,Aston Villa,10252,Fenerbahçe,8695,Duels won,42,35
+6106284,2026-10-14T19:00:00.000Z,League Stage - Round 2,UEFA Champions League,Aston Villa,10252,Fenerbahçe,8695,Ground duels won,35 (56%),28 (44%)
+6106284,2026-10-14T19:00:00.000Z,League Stage - Round 2,UEFA Champions League,Aston Villa,10252,Fenerbahçe,8695,Aerial duels won,7 (50%),7 (50%)
+6106284,2026-10-14T19:00:00.000Z,League Stage - Round 2,UEFA Champions League,Aston Villa,10252,Fenerbahçe,8695,Successful dribbles,12 (67%),5 (38%)
+6106285,2026-10-21T19:00:00.000Z,3,Champions League,Aston Villa,10252,Viking,8478,Duels won,37,35
+6106285,2026-10-21T19:00:00.000Z,3,Champions League,Aston Villa,10252,Viking,8478,Ground duels won,29 (49%),30 (51%)
+6106285,2026-10-21T19:00:00.000Z,3,Champions League,Aston Villa,10252,Viking,8478,Aerial duels won,8 (62%),5 (38%)
+6106285,2026-10-21T19:00:00.000Z,3,Champions League,Aston Villa,10252,Viking,8478,Successful dribbles,9 (53%),8 (53%)
+6106286,2026-09-08T19:00:00.000Z,1,Champions League,FC Porto,9773,Manchester City,8456,Duels won,49,44
+6106286,2026-09-08T19:00:00.000Z,1,Champions League,FC Porto,9773,Manchester City,8456,Ground duels won,37 (54%),32 (46%)
+6106286,2026-09-08T19:00:00.000Z,1,Champions League,FC Porto,9773,Manchester City,8456,Aerial duels won,12 (50%),12 (50%)
+6106286,2026-09-08T19:00:00.000Z,1,Champions League,FC Porto,9773,Manchester City,8456,Successful dribbles,2 (15%),4 (36%)
+6106287,2026-10-20T19:00:00.000Z,3,Champions League,FC Porto,9773,PSV Eindhoven,8640,Duels won,36,41
+6106287,2026-10-20T19:00:00.000Z,3,Champions League,FC Porto,9773,PSV Eindhoven,8640,Ground duels won,25 (47%),28 (53%)
+6106287,2026-10-20T19:00:00.000Z,3,Champions League,FC Porto,9773,PSV Eindhoven,8640,Aerial duels won,11 (46%),13 (54%)
+6106287,2026-10-20T19:00:00.000Z,3,Champions League,FC Porto,9773,PSV Eindhoven,8640,Successful dribbles,8 (50%),9 (90%)
+6106288,2026-11-04T20:00:00.000Z,4,Champions League,FC Porto,9773,Napoli,9875,Duels won,46,37
+6106288,2026-11-04T20:00:00.000Z,4,Champions League,FC Porto,9773,Napoli,9875,Ground duels won,30 (55%),25 (45%)
+6106288,2026-11-04T20:00:00.000Z,4,Champions League,FC Porto,9773,Napoli,9875,Aerial duels won,16 (57%),12 (43%)
+6106288,2026-11-04T20:00:00.000Z,4,Champions League,FC Porto,9773,Napoli,9875,Successful dribbles,4 (40%),5 (56%)
+6106291,2026-11-03T20:00:00.000Z,4,Champions League,Manchester United,10260,Roma,8686,Duels won,69,45
+6106291,2026-11-03T20:00:00.000Z,4,Champions League,Manchester United,10260,Roma,8686,Ground duels won,51 (61%),33 (39%)
+6106291,2026-11-03T20:00:00.000Z,4,Champions League,Manchester United,10260,Roma,8686,Aerial duels won,18 (60%),12 (40%)
+6106291,2026-11-03T20:00:00.000Z,4,Champions League,Manchester United,10260,Roma,8686,Successful dribbles,17 (68%),4 (24%)
+6106293,2026-09-10T19:00:00.000Z,1,Champions League,Manchester United,10260,Sabah FK,951893,Duels won,50,45
+6106293,2026-09-10T19:00:00.000Z,1,Champions League,Manchester United,10260,Sabah FK,951893,Ground duels won,37 (51%),36 (49%)
+6106293,2026-09-10T19:00:00.000Z,1,Champions League,Manchester United,10260,Sabah FK,951893,Aerial duels won,13 (59%),9 (41%)
+6106293,2026-09-10T19:00:00.000Z,1,Champions League,Manchester United,10260,Sabah FK,951893,Successful dribbles,8 (38%),8 (42%)
+6106295,2026-09-08T16:45:00.000Z,1,Champions League,Club Brugge,8342,Aston Villa,10252,Duels won,53,51
+6106295,2026-09-08T16:45:00.000Z,1,Champions League,Club Brugge,8342,Aston Villa,10252,Ground duels won,39 (46%),46 (54%)
+6106295,2026-09-08T16:45:00.000Z,1,Champions League,Club Brugge,8342,Aston Villa,10252,Aerial duels won,14 (74%),5 (26%)
+6106295,2026-09-08T16:45:00.000Z,1,Champions League,Club Brugge,8342,Aston Villa,10252,Successful dribbles,10 (48%),8 (62%)
+6106297,2026-10-21T19:00:00.000Z,3,Champions League,Club Brugge,8342,Lens,8588,Duels won,52,46
+6106297,2026-10-21T19:00:00.000Z,3,Champions League,Club Brugge,8342,Lens,8588,Ground duels won,41 (50%),41 (50%)
+6106297,2026-10-21T19:00:00.000Z,3,Champions League,Club Brugge,8342,Lens,8588,Aerial duels won,11 (69%),5 (31%)
+6106297,2026-10-21T19:00:00.000Z,3,Champions League,Club Brugge,8342,Lens,8588,Successful dribbles,9 (36%),7 (35%)
+6106299,2026-10-14T19:00:00.000Z,2,Champions League,Real Betis,8603,FC Porto,9773,Duels won,54,48
+6106299,2026-10-14T19:00:00.000Z,2,Champions League,Real Betis,8603,FC Porto,9773,Ground duels won,40 (52%),37 (48%)
+6106299,2026-10-14T19:00:00.000Z,2,Champions League,Real Betis,8603,FC Porto,9773,Aerial duels won,14 (56%),11 (44%)
+6106299,2026-10-14T19:00:00.000Z,2,Champions League,Real Betis,8603,FC Porto,9773,Successful dribbles,10 (53%),5 (33%)
+6106300,2026-10-21T19:00:00.000Z,3,Champions League,Real Betis,8603,Feyenoord,10235,Duels won,42,45
+6106300,2026-10-21T19:00:00.000Z,3,Champions League,Real Betis,8603,Feyenoord,10235,Ground duels won,31 (48%),33 (52%)
+6106300,2026-10-21T19:00:00.000Z,3,Champions League,Real Betis,8603,Feyenoord,10235,Aerial duels won,11 (48%),12 (52%)
+6106300,2026-10-21T19:00:00.000Z,3,Champions League,Real Betis,8603,Feyenoord,10235,Successful dribbles,9 (90%),11 (61%)
+6106303,2026-11-04T20:00:00.000Z,4,Champions League,PSV Eindhoven,8640,Club Brugge,8342,Duels won,49,36
+6106303,2026-11-04T20:00:00.000Z,4,Champions League,PSV Eindhoven,8640,Club Brugge,8342,Ground duels won,35 (58%),25 (42%)
+6106303,2026-11-04T20:00:00.000Z,4,Champions League,PSV Eindhoven,8640,Club Brugge,8342,Aerial duels won,14 (56%),11 (44%)
+6106303,2026-11-04T20:00:00.000Z,4,Champions League,PSV Eindhoven,8640,Club Brugge,8342,Successful dribbles,7 (47%),2 (22%)
+6106304,2026-09-10T16:45:00.000Z,1,Champions League,PSV Eindhoven,8640,Shakhtar Donetsk,9728,Duels won,53,47
+6106304,2026-09-10T16:45:00.000Z,1,Champions League,PSV Eindhoven,8640,Shakhtar Donetsk,9728,Ground duels won,40 (49%),41 (51%)
+6106304,2026-09-10T16:45:00.000Z,1,Champions League,PSV Eindhoven,8640,Shakhtar Donetsk,9728,Aerial duels won,13 (68%),6 (32%)
+6106304,2026-09-10T16:45:00.000Z,1,Champions League,PSV Eindhoven,8640,Shakhtar Donetsk,9728,Successful dribbles,2 (22%),8 (53%)
+6106306,2026-11-03T20:00:00.000Z,4,Champions League,Feyenoord,10235,Inter,8636,Duels won,42,37
+6106306,2026-11-03T20:00:00.000Z,4,Champions League,Feyenoord,10235,Inter,8636,Ground duels won,38 (59%),26 (41%)
+6106306,2026-11-03T20:00:00.000Z,4,Champions League,Feyenoord,10235,Inter,8636,Aerial duels won,4 (27%),11 (73%)
+6106306,2026-11-03T20:00:00.000Z,4,Champions League,Feyenoord,10235,Inter,8636,Successful dribbles,10 (59%),7 (47%)
+6106309,2026-10-14T16:45:00.000Z,2,Champions League,Feyenoord,10235,Como,10171,Duels won,49,51
+6106309,2026-10-14T16:45:00.000Z,2,Champions League,Feyenoord,10235,Como,10171,Ground duels won,43 (48%),46 (52%)
+6106309,2026-10-14T16:45:00.000Z,2,Champions League,Feyenoord,10235,Como,10171,Aerial duels won,6 (55%),5 (45%)
+6106309,2026-10-14T16:45:00.000Z,2,Champions League,Feyenoord,10235,Como,10171,Successful dribbles,6 (35%),9 (50%)
+6106311,2026-09-08T19:00:00.000Z,1,Champions League,Lille,8639,Real Betis,8603,Duels won,47,40
+6106311,2026-09-08T19:00:00.000Z,1,Champions League,Lille,8639,Real Betis,8603,Ground duels won,37 (60%),25 (40%)
+6106311,2026-09-08T19:00:00.000Z,1,Champions League,Lille,8639,Real Betis,8603,Aerial duels won,10 (40%),15 (60%)
+6106311,2026-09-08T19:00:00.000Z,1,Champions League,Lille,8639,Real Betis,8603,Successful dribbles,8 (62%),6 (43%)
+6106312,2026-10-21T16:45:00.000Z,3,Champions League,Lille,8639,Galatasaray,8637,Duels won,49,57
+6106312,2026-10-21T16:45:00.000Z,3,Champions League,Lille,8639,Galatasaray,8637,Ground duels won,38 (52%),35 (48%)
+6106312,2026-10-21T16:45:00.000Z,3,Champions League,Lille,8639,Galatasaray,8637,Aerial duels won,11 (33%),22 (67%)
+6106312,2026-10-21T16:45:00.000Z,3,Champions League,Lille,8639,Galatasaray,8637,Successful dribbles,11 (50%),8 (42%)
+6106315,2026-10-14T19:00:00.000Z,League Stage - Round 2,UEFA Champions League,Bodø/Glimt,8402,Borussia Dortmund,9789,Duels won,57,40
+6106315,2026-10-14T19:00:00.000Z,League Stage - Round 2,UEFA Champions League,Bodø/Glimt,8402,Borussia Dortmund,9789,Ground duels won,37 (54%),31 (46%)
+6106315,2026-10-14T19:00:00.000Z,League Stage - Round 2,UEFA Champions League,Bodø/Glimt,8402,Borussia Dortmund,9789,Aerial duels won,20 (69%),9 (31%)
+6106315,2026-10-14T19:00:00.000Z,League Stage - Round 2,UEFA Champions League,Bodø/Glimt,8402,Borussia Dortmund,9789,Successful dribbles,10 (53%),9 (47%)
+6106316,2026-11-03T20:00:00.000Z,4,Champions League,Bodø/Glimt,8402,Lille,8639,Duels won,32,51
+6106316,2026-11-03T20:00:00.000Z,4,Champions League,Bodø/Glimt,8402,Lille,8639,Ground duels won,26 (37%),45 (63%)
+6106316,2026-11-03T20:00:00.000Z,4,Champions League,Bodø/Glimt,8402,Lille,8639,Aerial duels won,6 (50%),6 (50%)
+6106316,2026-11-03T20:00:00.000Z,4,Champions League,Bodø/Glimt,8402,Lille,8639,Successful dribbles,8 (42%),11 (85%)
+6106318,2026-09-09T19:00:00.000Z,1,Champions League,Napoli,9875,Arsenal,9825,Duels won,35,35
+6106318,2026-09-09T19:00:00.000Z,1,Champions League,Napoli,9875,Arsenal,9825,Ground duels won,26 (49%),27 (51%)
+6106318,2026-09-09T19:00:00.000Z,1,Champions League,Napoli,9875,Arsenal,9825,Aerial duels won,9 (53%),8 (47%)
+6106318,2026-09-09T19:00:00.000Z,1,Champions League,Napoli,9875,Arsenal,9825,Successful dribbles,2 (25%),6 (55%)
+6106320,2026-10-20T19:00:00.000Z,3,Champions League,Napoli,9875,Bodø/Glimt,8402,Duels won,40,29
+6106320,2026-10-20T19:00:00.000Z,3,Champions League,Napoli,9875,Bodø/Glimt,8402,Ground duels won,23 (52%),21 (48%)
+6106320,2026-10-20T19:00:00.000Z,3,Champions League,Napoli,9875,Bodø/Glimt,8402,Aerial duels won,17 (68%),8 (32%)
+6106320,2026-10-20T19:00:00.000Z,3,Champions League,Napoli,9875,Bodø/Glimt,8402,Successful dribbles,4 (44%),7 (50%)
+6106322,2026-11-04T20:00:00.000Z,4,Champions League,RB Leipzig,178475,Manchester City,8456,Duels won,33,55
+6106322,2026-11-04T20:00:00.000Z,4,Champions League,RB Leipzig,178475,Manchester City,8456,Ground duels won,29 (37%),49 (63%)
+6106322,2026-11-04T20:00:00.000Z,4,Champions League,RB Leipzig,178475,Manchester City,8456,Aerial duels won,4 (40%),6 (60%)
+6106322,2026-11-04T20:00:00.000Z,4,Champions League,RB Leipzig,178475,Manchester City,8456,Successful dribbles,6 (33%),12 (55%)
+6106323,2026-10-13T19:00:00.000Z,2,Champions League,RB Leipzig,178475,PSV Eindhoven,8640,Duels won,38,63
+6106323,2026-10-13T19:00:00.000Z,2,Champions League,RB Leipzig,178475,PSV Eindhoven,8640,Ground duels won,29 (42%),40 (58%)
+6106323,2026-10-13T19:00:00.000Z,2,Champions League,RB Leipzig,178475,PSV Eindhoven,8640,Aerial duels won,9 (28%),23 (72%)
+6106323,2026-10-13T19:00:00.000Z,2,Champions League,RB Leipzig,178475,PSV Eindhoven,8640,Successful dribbles,8 (40%),9 (64%)
+6106326,2026-11-03T20:00:00.000Z,4,Champions League,Villarreal,10205,Paris Saint-Germain,9847,Duels won,31,44
+6106326,2026-11-03T20:00:00.000Z,4,Champions League,Villarreal,10205,Paris Saint-Germain,9847,Ground duels won,23 (38%),37 (62%)
+6106326,2026-11-03T20:00:00.000Z,4,Champions League,Villarreal,10205,Paris Saint-Germain,9847,Aerial duels won,8 (53%),7 (47%)
+6106326,2026-11-03T20:00:00.000Z,4,Champions League,Villarreal,10205,Paris Saint-Germain,9847,Successful dribbles,3 (27%),6 (50%)
+6106328,2026-10-13T19:00:00.000Z,2,Champions League,Villarreal,10205,Napoli,9875,Duels won,43,38
+6106328,2026-10-13T19:00:00.000Z,2,Champions League,Villarreal,10205,Napoli,9875,Ground duels won,35 (55%),29 (45%)
+6106328,2026-10-13T19:00:00.000Z,2,Champions League,Villarreal,10205,Napoli,9875,Aerial duels won,8 (47%),9 (53%)
+6106328,2026-10-13T19:00:00.000Z,2,Champions League,Villarreal,10205,Napoli,9875,Successful dribbles,6 (55%),8 (35%)
+6106330,2026-11-04T17:45:00.000Z,4,Champions League,Fenerbahçe,8695,Liverpool,8650,Duels won,40,40
+6106330,2026-11-04T17:45:00.000Z,4,Champions League,Fenerbahçe,8695,Liverpool,8650,Ground duels won,30 (49%),31 (51%)
+6106330,2026-11-04T17:45:00.000Z,4,Champions League,Fenerbahçe,8695,Liverpool,8650,Aerial duels won,10 (53%),9 (47%)
+6106330,2026-11-04T17:45:00.000Z,4,Champions League,Fenerbahçe,8695,Liverpool,8650,Successful dribbles,2 (33%),11 (61%)
+6106331,2026-09-10T16:45:00.000Z,1,Champions League,Fenerbahçe,8695,Roma,8686,Duels won,51,37
+6106331,2026-09-10T16:45:00.000Z,1,Champions League,Fenerbahçe,8695,Roma,8686,Ground duels won,42 (58%),30 (42%)
+6106331,2026-09-10T16:45:00.000Z,1,Champions League,Fenerbahçe,8695,Roma,8686,Aerial duels won,9 (56%),7 (44%)
+6106331,2026-09-10T16:45:00.000Z,1,Champions League,Fenerbahçe,8695,Roma,8686,Successful dribbles,7 (47%),7 (39%)
+6106333,2026-10-20T16:45:00.000Z,3,Champions League,Fenerbahçe,8695,Slavia Prague,7787,Duels won,65,45
+6106333,2026-10-20T16:45:00.000Z,3,Champions League,Fenerbahçe,8695,Slavia Prague,7787,Ground duels won,52 (58%),37 (42%)
+6106333,2026-10-20T16:45:00.000Z,3,Champions League,Fenerbahçe,8695,Slavia Prague,7787,Aerial duels won,13 (62%),8 (38%)
+6106333,2026-10-20T16:45:00.000Z,3,Champions League,Fenerbahçe,8695,Slavia Prague,7787,Successful dribbles,14 (70%),10 (53%)
+6106335,2026-11-03T17:45:00.000Z,4,Champions League,Shakhtar Donetsk,9728,Sporting CP,9768,Duels won,57,52
+6106335,2026-11-03T17:45:00.000Z,4,Champions League,Shakhtar Donetsk,9728,Sporting CP,9768,Ground duels won,51 (54%),44 (46%)
+6106335,2026-11-03T17:45:00.000Z,4,Champions League,Shakhtar Donetsk,9728,Sporting CP,9768,Aerial duels won,6 (43%),8 (57%)
+6106335,2026-11-03T17:45:00.000Z,4,Champions League,Shakhtar Donetsk,9728,Sporting CP,9768,Successful dribbles,15 (50%),12 (52%)
+6106337,2026-10-14T19:00:00.000Z,2,Champions League,Shakhtar Donetsk,9728,AEK Athens,8563,Duels won,44,56
+6106337,2026-10-14T19:00:00.000Z,2,Champions League,Shakhtar Donetsk,9728,AEK Athens,8563,Ground duels won,40 (46%),47 (54%)
+6106337,2026-10-14T19:00:00.000Z,2,Champions League,Shakhtar Donetsk,9728,AEK Athens,8563,Aerial duels won,4 (31%),9 (69%)
+6106337,2026-10-14T19:00:00.000Z,2,Champions League,Shakhtar Donetsk,9728,AEK Athens,8563,Successful dribbles,5 (50%),12 (57%)
+6106338,2026-10-13T19:00:00.000Z,2,Champions League,Galatasaray,8637,Barcelona,8634,Duels won,36,47
+6106338,2026-10-13T19:00:00.000Z,2,Champions League,Galatasaray,8637,Barcelona,8634,Ground duels won,28 (44%),36 (56%)
+6106338,2026-10-13T19:00:00.000Z,2,Champions League,Galatasaray,8637,Barcelona,8634,Aerial duels won,8 (42%),11 (58%)
+6106338,2026-10-13T19:00:00.000Z,2,Champions League,Galatasaray,8637,Barcelona,8634,Successful dribbles,4 (36%),11 (44%)
+6106341,2026-11-03T17:45:00.000Z,4,Champions League,Galatasaray,8637,VfB Stuttgart,10269,Duels won,53,44
+6106341,2026-11-03T17:45:00.000Z,4,Champions League,Galatasaray,8637,VfB Stuttgart,10269,Ground duels won,39 (58%),28 (42%)
+6106341,2026-11-03T17:45:00.000Z,4,Champions League,Galatasaray,8637,VfB Stuttgart,10269,Aerial duels won,14 (47%),16 (53%)
+6106341,2026-11-03T17:45:00.000Z,4,Champions League,Galatasaray,8637,VfB Stuttgart,10269,Successful dribbles,7 (50%),5 (38%)
+6106389,2026-11-04T20:00:00.000Z,4,Champions League,Slavia Prague,7787,Arsenal,9825,Duels won,46,66
+6106389,2026-11-04T20:00:00.000Z,4,Champions League,Slavia Prague,7787,Arsenal,9825,Ground duels won,34 (44%),44 (56%)
+6106389,2026-11-04T20:00:00.000Z,4,Champions League,Slavia Prague,7787,Arsenal,9825,Aerial duels won,12 (35%),22 (65%)
+6106389,2026-11-04T20:00:00.000Z,4,Champions League,Slavia Prague,7787,Arsenal,9825,Successful dribbles,7 (44%),10 (48%)
+6106392,2026-09-10T19:00:00.000Z,1,Champions League,Slavia Prague,7787,Lens,8588,Duels won,39,49
+6106392,2026-09-10T19:00:00.000Z,1,Champions League,Slavia Prague,7787,Lens,8588,Ground duels won,26 (46%),30 (54%)
+6106392,2026-09-10T19:00:00.000Z,1,Champions League,Slavia Prague,7787,Lens,8588,Aerial duels won,13 (41%),19 (59%)
+6106392,2026-09-10T19:00:00.000Z,1,Champions League,Slavia Prague,7787,Lens,8588,Successful dribbles,2 (15%),7 (37%)
+6106396,2026-10-14T19:00:00.000Z,2,Champions League,Slovan Bratislava,6019,VfB Stuttgart,10269,Duels won,41,40
+6106396,2026-10-14T19:00:00.000Z,2,Champions League,Slovan Bratislava,6019,VfB Stuttgart,10269,Ground duels won,33 (53%),29 (47%)
+6106396,2026-10-14T19:00:00.000Z,2,Champions League,Slovan Bratislava,6019,VfB Stuttgart,10269,Aerial duels won,8 (42%),11 (58%)
+6106396,2026-10-14T19:00:00.000Z,2,Champions League,Slovan Bratislava,6019,VfB Stuttgart,10269,Successful dribbles,8 (53%),3 (50%)
+6106397,2026-10-20T19:00:00.000Z,3,Champions League,VfB Stuttgart,10269,Atlético Madrid,9906,Duels won,41,53
+6106397,2026-10-20T19:00:00.000Z,3,Champions League,VfB Stuttgart,10269,Atlético Madrid,9906,Ground duels won,24 (44%),31 (56%)
+6106397,2026-10-20T19:00:00.000Z,3,Champions League,VfB Stuttgart,10269,Atlético Madrid,9906,Aerial duels won,17 (44%),22 (56%)
+6106397,2026-10-20T19:00:00.000Z,3,Champions League,VfB Stuttgart,10269,Atlético Madrid,9906,Successful dribbles,5 (63%),7 (47%)
+6106400,2026-09-09T16:45:00.000Z,1,Champions League,VfB Stuttgart,10269,Viking,8478,Duels won,45,49
+6106400,2026-09-09T16:45:00.000Z,1,Champions League,VfB Stuttgart,10269,Viking,8478,Ground duels won,24 (42%),33 (58%)
+6106400,2026-09-09T16:45:00.000Z,1,Champions League,VfB Stuttgart,10269,Viking,8478,Aerial duels won,21 (57%),16 (43%)
+6106400,2026-09-09T16:45:00.000Z,1,Champions League,VfB Stuttgart,10269,Viking,8478,Successful dribbles,4 (31%),3 (38%)
+6106401,2026-11-04T17:45:00.000Z,4,Champions League,AEK Athens,8563,Real Madrid,8633,Duels won,55,53
+6106401,2026-11-04T17:45:00.000Z,4,Champions League,AEK Athens,8563,Real Madrid,8633,Ground duels won,43 (50%),43 (50%)
+6106401,2026-11-04T17:45:00.000Z,4,Champions League,AEK Athens,8563,Real Madrid,8633,Aerial duels won,12 (55%),10 (45%)
+6106401,2026-11-04T17:45:00.000Z,4,Champions League,AEK Athens,8563,Real Madrid,8633,Successful dribbles,10 (38%),11 (55%)
+6106404,2026-09-08T16:45:00.000Z,1,Champions League,AEK Athens,8563,LASK,9977,Duels won,64,40
+6106404,2026-09-08T16:45:00.000Z,1,Champions League,AEK Athens,8563,LASK,9977,Ground duels won,48 (61%),31 (39%)
+6106404,2026-09-08T16:45:00.000Z,1,Champions League,AEK Athens,8563,LASK,9977,Aerial duels won,16 (64%),9 (36%)
+6106404,2026-09-08T16:45:00.000Z,1,Champions League,AEK Athens,8563,LASK,9977,Successful dribbles,19 (56%),3 (27%)
+6106405,2026-10-14T16:45:00.000Z,2,Champions League,LASK,9977,Liverpool,8650,Duels won,30,37
+6106405,2026-10-14T16:45:00.000Z,2,Champions League,LASK,9977,Liverpool,8650,Ground duels won,25 (46%),29 (54%)
+6106405,2026-10-14T16:45:00.000Z,2,Champions League,LASK,9977,Liverpool,8650,Aerial duels won,5 (38%),8 (62%)
+6106405,2026-10-14T16:45:00.000Z,2,Champions League,LASK,9977,Liverpool,8650,Successful dribbles,4 (67%),17 (63%)
+6106408,2026-11-03T20:00:00.000Z,4,Champions League,LASK,9977,Slovan Bratislava,6019,Duels won,48,36
+6106408,2026-11-03T20:00:00.000Z,4,Champions League,LASK,9977,Slovan Bratislava,6019,Ground duels won,38 (54%),32 (46%)
+6106408,2026-11-03T20:00:00.000Z,4,Champions League,LASK,9977,Slovan Bratislava,6019,Aerial duels won,10 (71%),4 (29%)
+6106408,2026-11-03T20:00:00.000Z,4,Champions League,LASK,9977,Slovan Bratislava,6019,Successful dribbles,5 (29%),8 (44%)
+6106410,2026-10-21T16:45:00.000Z,3,Champions League,Como,10171,Manchester United,10260,Duels won,46,51
+6106410,2026-10-21T16:45:00.000Z,3,Champions League,Como,10171,Manchester United,10260,Ground duels won,40 (49%),41 (51%)
+6106410,2026-10-21T16:45:00.000Z,3,Champions League,Como,10171,Manchester United,10260,Aerial duels won,6 (38%),10 (63%)
+6106410,2026-10-21T16:45:00.000Z,3,Champions League,Como,10171,Manchester United,10260,Successful dribbles,9 (47%),9 (47%)
+6106411,2026-09-10T19:00:00.000Z,1,Champions League,Como,10171,RB Leipzig,178475,Duels won,53,38
+6106411,2026-09-10T19:00:00.000Z,1,Champions League,Como,10171,RB Leipzig,178475,Ground duels won,43 (59%),30 (41%)
+6106411,2026-09-10T19:00:00.000Z,1,Champions League,Como,10171,RB Leipzig,178475,Aerial duels won,10 (56%),8 (44%)
+6106411,2026-09-10T19:00:00.000Z,1,Champions League,Como,10171,RB Leipzig,178475,Successful dribbles,14 (70%),9 (45%)
+6106414,2026-10-13T16:45:00.000Z,2,Champions League,Lens,8588,Sporting CP,9768,Duels won,47,51
+6106414,2026-10-13T16:45:00.000Z,2,Champions League,Lens,8588,Sporting CP,9768,Ground duels won,43 (49%),45 (51%)
+6106414,2026-10-13T16:45:00.000Z,2,Champions League,Lens,8588,Sporting CP,9768,Aerial duels won,4 (40%),6 (60%)
+6106414,2026-10-13T16:45:00.000Z,2,Champions League,Lens,8588,Sporting CP,9768,Successful dribbles,8 (35%),14 (54%)
+6106416,2026-11-04T20:00:00.000Z,4,Champions League,Lens,8588,Como,10171,Duels won,45,51
+6106416,2026-11-04T20:00:00.000Z,4,Champions League,Lens,8588,Como,10171,Ground duels won,39 (48%),43 (52%)
+6106416,2026-11-04T20:00:00.000Z,4,Champions League,Lens,8588,Como,10171,Aerial duels won,6 (43%),8 (57%)
+6106416,2026-11-04T20:00:00.000Z,4,Champions League,Lens,8588,Como,10171,Successful dribbles,7 (44%),16 (53%)
+6106417,2026-10-13T19:00:00.000Z,2,Champions League,Viking,8478,Bayern München,9823,Duels won,49,39
+6106417,2026-10-13T19:00:00.000Z,2,Champions League,Viking,8478,Bayern München,9823,Ground duels won,41 (59%),28 (41%)
+6106417,2026-10-13T19:00:00.000Z,2,Champions League,Viking,8478,Bayern München,9823,Aerial duels won,8 (42%),11 (58%)
+6106417,2026-10-13T19:00:00.000Z,2,Champions League,Viking,8478,Bayern München,9823,Successful dribbles,6 (50%),7 (32%)
+6106420,2026-11-04T20:00:00.000Z,4,Champions League,Viking,8478,Sabah FK,951893,Duels won,40,35
+6106420,2026-11-04T20:00:00.000Z,4,Champions League,Viking,8478,Sabah FK,951893,Ground duels won,29 (55%),24 (45%)
+6106420,2026-11-04T20:00:00.000Z,4,Champions League,Viking,8478,Sabah FK,951893,Aerial duels won,11 (50%),11 (50%)
+6106420,2026-11-04T20:00:00.000Z,4,Champions League,Viking,8478,Sabah FK,951893,Successful dribbles,4 (57%),10 (48%)
+6106422,2026-10-20T16:45:00.000Z,3,Champions League,Sabah FK,951893,Borussia Dortmund,9789,Duels won,36,36
+6106422,2026-10-20T16:45:00.000Z,3,Champions League,Sabah FK,951893,Borussia Dortmund,9789,Ground duels won,27 (54%),23 (46%)
+6106422,2026-10-20T16:45:00.000Z,3,Champions League,Sabah FK,951893,Borussia Dortmund,9789,Aerial duels won,9 (41%),13 (59%)
+6106422,2026-10-20T16:45:00.000Z,3,Champions League,Sabah FK,951893,Borussia Dortmund,9789,Successful dribbles,6 (43%),3 (60%)
+6106424,2026-10-13T16:45:00.000Z,2,Champions League,Sabah FK,951893,Slavia Prague,7787,Duels won,53,52
+6106424,2026-10-13T16:45:00.000Z,2,Champions League,Sabah FK,951893,Slavia Prague,7787,Ground duels won,36 (53%),32 (47%)
+6106424,2026-10-13T16:45:00.000Z,2,Champions League,Sabah FK,951893,Slavia Prague,7787,Aerial duels won,17 (46%),20 (54%)
+6106424,2026-10-13T16:45:00.000Z,2,Champions League,Sabah FK,951893,Slavia Prague,7787,Successful dribbles,5 (42%),5 (31%)

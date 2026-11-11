@@ -1,0 +1,721 @@
+match_id,match_date,match_round,league_name,home_team,home_team_id,away_team,away_team_id,stat,home,away
+6112242,2026-11-05T20:00:00.000Z,4,Europa League,Bayer Leverkusen,8178,Marseille,8592,Ball possession,58,42
+6112242,2026-11-05T20:00:00.000Z,4,Europa League,Bayer Leverkusen,8178,Marseille,8592,Expected goals (xG),0.86,1.11
+6112242,2026-11-05T20:00:00.000Z,4,Europa League,Bayer Leverkusen,8178,Marseille,8592,Total shots,10,8
+6112242,2026-11-05T20:00:00.000Z,4,Europa League,Bayer Leverkusen,8178,Marseille,8592,Shots on target,3,2
+6112242,2026-11-05T20:00:00.000Z,4,Europa League,Bayer Leverkusen,8178,Marseille,8592,Touches in opposition box,27,15
+6112242,2026-11-05T20:00:00.000Z,4,Europa League,Bayer Leverkusen,8178,Marseille,8592,Big chances,1,1
+6112242,2026-11-05T20:00:00.000Z,4,Europa League,Bayer Leverkusen,8178,Marseille,8592,Big chances missed,1,1
+6112242,2026-11-05T20:00:00.000Z,4,Europa League,Bayer Leverkusen,8178,Marseille,8592,Accurate passes,626 (89%),458 (88%)
+6112242,2026-11-05T20:00:00.000Z,4,Europa League,Bayer Leverkusen,8178,Marseille,8592,Yellow cards,1,3
+6112242,2026-11-05T20:00:00.000Z,4,Europa League,Bayer Leverkusen,8178,Marseille,8592,Corners,6,2
+6112244,2026-09-16T19:00:00.000Z,1,Europa League,Bayer Leverkusen,8178,NK Celje,4622,Ball possession,56,44
+6112244,2026-09-16T19:00:00.000Z,1,Europa League,Bayer Leverkusen,8178,NK Celje,4622,Expected goals (xG),2.40,0.89
+6112244,2026-09-16T19:00:00.000Z,1,Europa League,Bayer Leverkusen,8178,NK Celje,4622,Total shots,17,5
+6112244,2026-09-16T19:00:00.000Z,1,Europa League,Bayer Leverkusen,8178,NK Celje,4622,Shots on target,8,3
+6112244,2026-09-16T19:00:00.000Z,1,Europa League,Bayer Leverkusen,8178,NK Celje,4622,Touches in opposition box,29,9
+6112244,2026-09-16T19:00:00.000Z,1,Europa League,Bayer Leverkusen,8178,NK Celje,4622,Big chances,5,3
+6112244,2026-09-16T19:00:00.000Z,1,Europa League,Bayer Leverkusen,8178,NK Celje,4622,Big chances missed,5,3
+6112244,2026-09-16T19:00:00.000Z,1,Europa League,Bayer Leverkusen,8178,NK Celje,4622,Accurate passes,545 (88%),440 (88%)
+6112244,2026-09-16T19:00:00.000Z,1,Europa League,Bayer Leverkusen,8178,NK Celje,4622,Yellow cards,0,0
+6112244,2026-09-16T19:00:00.000Z,1,Europa League,Bayer Leverkusen,8178,NK Celje,4622,Corners,6,2
+6112247,2026-10-15T19:00:00.000Z,2,Europa League,Benfica,9772,Celtic,9925,Ball possession,53,47
+6112247,2026-10-15T19:00:00.000Z,2,Europa League,Benfica,9772,Celtic,9925,Expected goals (xG),3.18,1.36
+6112247,2026-10-15T19:00:00.000Z,2,Europa League,Benfica,9772,Celtic,9925,Total shots,26,14
+6112247,2026-10-15T19:00:00.000Z,2,Europa League,Benfica,9772,Celtic,9925,Shots on target,7,7
+6112247,2026-10-15T19:00:00.000Z,2,Europa League,Benfica,9772,Celtic,9925,Touches in opposition box,46,16
+6112247,2026-10-15T19:00:00.000Z,2,Europa League,Benfica,9772,Celtic,9925,Big chances,4,2
+6112247,2026-10-15T19:00:00.000Z,2,Europa League,Benfica,9772,Celtic,9925,Big chances missed,2,1
+6112247,2026-10-15T19:00:00.000Z,2,Europa League,Benfica,9772,Celtic,9925,Accurate passes,526 (91%),455 (89%)
+6112247,2026-10-15T19:00:00.000Z,2,Europa League,Benfica,9772,Celtic,9925,Yellow cards,3,0
+6112247,2026-10-15T19:00:00.000Z,2,Europa League,Benfica,9772,Celtic,9925,Corners,8,6
+6112248,2026-11-05T20:00:00.000Z,4,Europa League,Benfica,9772,Lech Poznań,2182,Ball possession,56,44
+6112248,2026-11-05T20:00:00.000Z,4,Europa League,Benfica,9772,Lech Poznań,2182,Expected goals (xG),2.24,0.42
+6112248,2026-11-05T20:00:00.000Z,4,Europa League,Benfica,9772,Lech Poznań,2182,Total shots,24,6
+6112248,2026-11-05T20:00:00.000Z,4,Europa League,Benfica,9772,Lech Poznań,2182,Shots on target,12,5
+6112248,2026-11-05T20:00:00.000Z,4,Europa League,Benfica,9772,Lech Poznań,2182,Touches in opposition box,49,17
+6112248,2026-11-05T20:00:00.000Z,4,Europa League,Benfica,9772,Lech Poznań,2182,Big chances,5,1
+6112248,2026-11-05T20:00:00.000Z,4,Europa League,Benfica,9772,Lech Poznań,2182,Big chances missed,3,0
+6112248,2026-11-05T20:00:00.000Z,4,Europa League,Benfica,9772,Lech Poznań,2182,Accurate passes,456 (88%),320 (80%)
+6112248,2026-11-05T20:00:00.000Z,4,Europa League,Benfica,9772,Lech Poznań,2182,Yellow cards,2,1
+6112248,2026-11-05T20:00:00.000Z,4,Europa League,Benfica,9772,Lech Poznań,2182,Corners,6,3
+6112251,2026-10-22T16:45:00.000Z,3,Europa League,Juventus,9885,Rennes,9851,Ball possession,54,46
+6112251,2026-10-22T16:45:00.000Z,3,Europa League,Juventus,9885,Rennes,9851,Expected goals (xG),2.23,1.66
+6112251,2026-10-22T16:45:00.000Z,3,Europa League,Juventus,9885,Rennes,9851,Total shots,14,16
+6112251,2026-10-22T16:45:00.000Z,3,Europa League,Juventus,9885,Rennes,9851,Shots on target,4,5
+6112251,2026-10-22T16:45:00.000Z,3,Europa League,Juventus,9885,Rennes,9851,Touches in opposition box,30,23
+6112251,2026-10-22T16:45:00.000Z,3,Europa League,Juventus,9885,Rennes,9851,Big chances,4,3
+6112251,2026-10-22T16:45:00.000Z,3,Europa League,Juventus,9885,Rennes,9851,Big chances missed,2,1
+6112251,2026-10-22T16:45:00.000Z,3,Europa League,Juventus,9885,Rennes,9851,Accurate passes,442 (87%),380 (84%)
+6112251,2026-10-22T16:45:00.000Z,3,Europa League,Juventus,9885,Rennes,9851,Yellow cards,1,1
+6112251,2026-10-22T16:45:00.000Z,3,Europa League,Juventus,9885,Rennes,9851,Corners,7,5
+6112253,2026-09-17T19:00:00.000Z,1,Europa League,Juventus,9885,NEC Nijmegen,8464,Ball possession,48,52
+6112253,2026-09-17T19:00:00.000Z,1,Europa League,Juventus,9885,NEC Nijmegen,8464,Expected goals (xG),4.20,0.82
+6112253,2026-09-17T19:00:00.000Z,1,Europa League,Juventus,9885,NEC Nijmegen,8464,Total shots,11,11
+6112253,2026-09-17T19:00:00.000Z,1,Europa League,Juventus,9885,NEC Nijmegen,8464,Shots on target,7,3
+6112253,2026-09-17T19:00:00.000Z,1,Europa League,Juventus,9885,NEC Nijmegen,8464,Touches in opposition box,20,13
+6112253,2026-09-17T19:00:00.000Z,1,Europa League,Juventus,9885,NEC Nijmegen,8464,Big chances,5,0
+6112253,2026-09-17T19:00:00.000Z,1,Europa League,Juventus,9885,NEC Nijmegen,8464,Big chances missed,1,0
+6112253,2026-09-17T19:00:00.000Z,1,Europa League,Juventus,9885,NEC Nijmegen,8464,Accurate passes,446 (89%),495 (90%)
+6112253,2026-09-17T19:00:00.000Z,1,Europa League,Juventus,9885,NEC Nijmegen,8464,Yellow cards,1,1
+6112253,2026-09-17T19:00:00.000Z,1,Europa League,Juventus,9885,NEC Nijmegen,8464,Corners,0,1
+6112254,2026-09-16T19:00:00.000Z,1,Europa League,Milan,8564,Benfica,9772,Ball possession,60,40
+6112254,2026-09-16T19:00:00.000Z,1,Europa League,Milan,8564,Benfica,9772,Expected goals (xG),1.03,0.63
+6112254,2026-09-16T19:00:00.000Z,1,Europa League,Milan,8564,Benfica,9772,Total shots,17,11
+6112254,2026-09-16T19:00:00.000Z,1,Europa League,Milan,8564,Benfica,9772,Shots on target,4,4
+6112254,2026-09-16T19:00:00.000Z,1,Europa League,Milan,8564,Benfica,9772,Touches in opposition box,40,17
+6112254,2026-09-16T19:00:00.000Z,1,Europa League,Milan,8564,Benfica,9772,Big chances,0,1
+6112254,2026-09-16T19:00:00.000Z,1,Europa League,Milan,8564,Benfica,9772,Big chances missed,0,0
+6112254,2026-09-16T19:00:00.000Z,1,Europa League,Milan,8564,Benfica,9772,Accurate passes,521 (91%),324 (85%)
+6112254,2026-09-16T19:00:00.000Z,1,Europa League,Milan,8564,Benfica,9772,Yellow cards,1,5
+6112254,2026-09-16T19:00:00.000Z,1,Europa League,Milan,8564,Benfica,9772,Corners,10,1
+6112255,2026-11-05T17:45:00.000Z,4,Europa League,Milan,8564,Ferencváros,8222,Ball possession,70,30
+6112255,2026-11-05T17:45:00.000Z,4,Europa League,Milan,8564,Ferencváros,8222,Expected goals (xG),1.22,3.11
+6112255,2026-11-05T17:45:00.000Z,4,Europa League,Milan,8564,Ferencváros,8222,Total shots,15,12
+6112255,2026-11-05T17:45:00.000Z,4,Europa League,Milan,8564,Ferencváros,8222,Shots on target,2,8
+6112255,2026-11-05T17:45:00.000Z,4,Europa League,Milan,8564,Ferencváros,8222,Touches in opposition box,26,22
+6112255,2026-11-05T17:45:00.000Z,4,Europa League,Milan,8564,Ferencváros,8222,Big chances,2,5
+6112255,2026-11-05T17:45:00.000Z,4,Europa League,Milan,8564,Ferencváros,8222,Big chances missed,2,3
+6112255,2026-11-05T17:45:00.000Z,4,Europa League,Milan,8564,Ferencváros,8222,Accurate passes,591 (88%),205 (71%)
+6112255,2026-11-05T17:45:00.000Z,4,Europa League,Milan,8564,Ferencváros,8222,Yellow cards,2,1
+6112255,2026-11-05T17:45:00.000Z,4,Europa League,Milan,8564,Ferencváros,8222,Corners,2,4
+6112260,2026-10-15T16:45:00.000Z,2,Europa League,Lyon,9748,Crystal Palace,9826,Ball possession,50,50
+6112260,2026-10-15T16:45:00.000Z,2,Europa League,Lyon,9748,Crystal Palace,9826,Expected goals (xG),2.05,1.55
+6112260,2026-10-15T16:45:00.000Z,2,Europa League,Lyon,9748,Crystal Palace,9826,Total shots,11,12
+6112260,2026-10-15T16:45:00.000Z,2,Europa League,Lyon,9748,Crystal Palace,9826,Shots on target,4,4
+6112260,2026-10-15T16:45:00.000Z,2,Europa League,Lyon,9748,Crystal Palace,9826,Touches in opposition box,20,29
+6112260,2026-10-15T16:45:00.000Z,2,Europa League,Lyon,9748,Crystal Palace,9826,Big chances,4,4
+6112260,2026-10-15T16:45:00.000Z,2,Europa League,Lyon,9748,Crystal Palace,9826,Big chances missed,1,2
+6112260,2026-10-15T16:45:00.000Z,2,Europa League,Lyon,9748,Crystal Palace,9826,Accurate passes,425 (87%),416 (85%)
+6112260,2026-10-15T16:45:00.000Z,2,Europa League,Lyon,9748,Crystal Palace,9826,Yellow cards,1,3
+6112260,2026-10-15T16:45:00.000Z,2,Europa League,Lyon,9748,Crystal Palace,9826,Corners,5,3
+6112262,2026-11-05T20:00:00.000Z,4,Europa League,AZ Alkmaar,10229,Juventus,9885,Ball possession,56,44
+6112262,2026-11-05T20:00:00.000Z,4,Europa League,AZ Alkmaar,10229,Juventus,9885,Expected goals (xG),2.19,0.61
+6112262,2026-11-05T20:00:00.000Z,4,Europa League,AZ Alkmaar,10229,Juventus,9885,Total shots,18,9
+6112262,2026-11-05T20:00:00.000Z,4,Europa League,AZ Alkmaar,10229,Juventus,9885,Shots on target,3,3
+6112262,2026-11-05T20:00:00.000Z,4,Europa League,AZ Alkmaar,10229,Juventus,9885,Touches in opposition box,32,16
+6112262,2026-11-05T20:00:00.000Z,4,Europa League,AZ Alkmaar,10229,Juventus,9885,Big chances,1,0
+6112262,2026-11-05T20:00:00.000Z,4,Europa League,AZ Alkmaar,10229,Juventus,9885,Big chances missed,0,0
+6112262,2026-11-05T20:00:00.000Z,4,Europa League,AZ Alkmaar,10229,Juventus,9885,Accurate passes,523 (90%),378 (83%)
+6112262,2026-11-05T20:00:00.000Z,4,Europa League,AZ Alkmaar,10229,Juventus,9885,Yellow cards,1,3
+6112262,2026-11-05T20:00:00.000Z,4,Europa League,AZ Alkmaar,10229,Juventus,9885,Corners,4,2
+6112265,2026-10-15T16:45:00.000Z,2,Europa League,AZ Alkmaar,10229,Hapoel Beer Sheva,9754,Ball possession,59,41
+6112265,2026-10-15T16:45:00.000Z,2,Europa League,AZ Alkmaar,10229,Hapoel Beer Sheva,9754,Expected goals (xG),2.71,1.07
+6112265,2026-10-15T16:45:00.000Z,2,Europa League,AZ Alkmaar,10229,Hapoel Beer Sheva,9754,Total shots,15,6
+6112265,2026-10-15T16:45:00.000Z,2,Europa League,AZ Alkmaar,10229,Hapoel Beer Sheva,9754,Shots on target,7,4
+6112265,2026-10-15T16:45:00.000Z,2,Europa League,AZ Alkmaar,10229,Hapoel Beer Sheva,9754,Touches in opposition box,29,10
+6112265,2026-10-15T16:45:00.000Z,2,Europa League,AZ Alkmaar,10229,Hapoel Beer Sheva,9754,Big chances,4,1
+6112265,2026-10-15T16:45:00.000Z,2,Europa League,AZ Alkmaar,10229,Hapoel Beer Sheva,9754,Big chances missed,2,0
+6112265,2026-10-15T16:45:00.000Z,2,Europa League,AZ Alkmaar,10229,Hapoel Beer Sheva,9754,Accurate passes,499 (85%),311 (78%)
+6112265,2026-10-15T16:45:00.000Z,2,Europa League,AZ Alkmaar,10229,Hapoel Beer Sheva,9754,Yellow cards,4,4
+6112265,2026-10-15T16:45:00.000Z,2,Europa League,AZ Alkmaar,10229,Hapoel Beer Sheva,9754,Corners,5,1
+6112267,2026-10-22T19:00:00.000Z,3,Europa League,Olympiacos,8638,Sparta Prague,10247,Ball possession,60,40
+6112267,2026-10-22T19:00:00.000Z,3,Europa League,Olympiacos,8638,Sparta Prague,10247,Expected goals (xG),2.10,0.67
+6112267,2026-10-22T19:00:00.000Z,3,Europa League,Olympiacos,8638,Sparta Prague,10247,Total shots,23,14
+6112267,2026-10-22T19:00:00.000Z,3,Europa League,Olympiacos,8638,Sparta Prague,10247,Shots on target,2,1
+6112267,2026-10-22T19:00:00.000Z,3,Europa League,Olympiacos,8638,Sparta Prague,10247,Touches in opposition box,44,19
+6112267,2026-10-22T19:00:00.000Z,3,Europa League,Olympiacos,8638,Sparta Prague,10247,Big chances,3,0
+6112267,2026-10-22T19:00:00.000Z,3,Europa League,Olympiacos,8638,Sparta Prague,10247,Big chances missed,3,0
+6112267,2026-10-22T19:00:00.000Z,3,Europa League,Olympiacos,8638,Sparta Prague,10247,Accurate passes,400 (85%),263 (81%)
+6112267,2026-10-22T19:00:00.000Z,3,Europa League,Olympiacos,8638,Sparta Prague,10247,Yellow cards,2,4
+6112267,2026-10-22T19:00:00.000Z,3,Europa League,Olympiacos,8638,Sparta Prague,10247,Corners,14,3
+6112268,2026-09-16T19:00:00.000Z,1,Europa League,Olympiacos,8638,Jagiellonia Białystok,1957,Ball possession,58,42
+6112268,2026-09-16T19:00:00.000Z,1,Europa League,Olympiacos,8638,Jagiellonia Białystok,1957,Expected goals (xG),2.89,0.48
+6112268,2026-09-16T19:00:00.000Z,1,Europa League,Olympiacos,8638,Jagiellonia Białystok,1957,Total shots,26,4
+6112268,2026-09-16T19:00:00.000Z,1,Europa League,Olympiacos,8638,Jagiellonia Białystok,1957,Shots on target,6,3
+6112268,2026-09-16T19:00:00.000Z,1,Europa League,Olympiacos,8638,Jagiellonia Białystok,1957,Touches in opposition box,47,11
+6112268,2026-09-16T19:00:00.000Z,1,Europa League,Olympiacos,8638,Jagiellonia Białystok,1957,Big chances,7,1
+6112268,2026-09-16T19:00:00.000Z,1,Europa League,Olympiacos,8638,Jagiellonia Białystok,1957,Big chances missed,5,0
+6112268,2026-09-16T19:00:00.000Z,1,Europa League,Olympiacos,8638,Jagiellonia Białystok,1957,Accurate passes,383 (83%),263 (76%)
+6112268,2026-09-16T19:00:00.000Z,1,Europa League,Olympiacos,8638,Jagiellonia Białystok,1957,Yellow cards,2,3
+6112268,2026-09-16T19:00:00.000Z,1,Europa League,Olympiacos,8638,Jagiellonia Białystok,1957,Corners,13,0
+6112270,2026-11-05T17:45:00.000Z,4,Europa League,Real Sociedad,8560,Lyon,9748,Ball possession,47,53
+6112270,2026-11-05T17:45:00.000Z,4,Europa League,Real Sociedad,8560,Lyon,9748,Expected goals (xG),1.31,0.98
+6112270,2026-11-05T17:45:00.000Z,4,Europa League,Real Sociedad,8560,Lyon,9748,Total shots,11,12
+6112270,2026-11-05T17:45:00.000Z,4,Europa League,Real Sociedad,8560,Lyon,9748,Shots on target,4,4
+6112270,2026-11-05T17:45:00.000Z,4,Europa League,Real Sociedad,8560,Lyon,9748,Touches in opposition box,13,14
+6112270,2026-11-05T17:45:00.000Z,4,Europa League,Real Sociedad,8560,Lyon,9748,Big chances,1,2
+6112270,2026-11-05T17:45:00.000Z,4,Europa League,Real Sociedad,8560,Lyon,9748,Big chances missed,0,1
+6112270,2026-11-05T17:45:00.000Z,4,Europa League,Real Sociedad,8560,Lyon,9748,Accurate passes,369 (83%),436 (86%)
+6112270,2026-11-05T17:45:00.000Z,4,Europa League,Real Sociedad,8560,Lyon,9748,Yellow cards,3,4
+6112270,2026-11-05T17:45:00.000Z,4,Europa League,Real Sociedad,8560,Lyon,9748,Corners,5,6
+6112272,2026-09-17T19:00:00.000Z,1,Europa League,Real Sociedad,8560,AFC Bournemouth,8678,Ball possession,62,38
+6112272,2026-09-17T19:00:00.000Z,1,Europa League,Real Sociedad,8560,AFC Bournemouth,8678,Expected goals (xG),1.39,0.74
+6112272,2026-09-17T19:00:00.000Z,1,Europa League,Real Sociedad,8560,AFC Bournemouth,8678,Total shots,16,11
+6112272,2026-09-17T19:00:00.000Z,1,Europa League,Real Sociedad,8560,AFC Bournemouth,8678,Shots on target,5,3
+6112272,2026-09-17T19:00:00.000Z,1,Europa League,Real Sociedad,8560,AFC Bournemouth,8678,Touches in opposition box,24,21
+6112272,2026-09-17T19:00:00.000Z,1,Europa League,Real Sociedad,8560,AFC Bournemouth,8678,Big chances,3,3
+6112272,2026-09-17T19:00:00.000Z,1,Europa League,Real Sociedad,8560,AFC Bournemouth,8678,Big chances missed,3,1
+6112272,2026-09-17T19:00:00.000Z,1,Europa League,Real Sociedad,8560,AFC Bournemouth,8678,Accurate passes,493 (84%),282 (76%)
+6112272,2026-09-17T19:00:00.000Z,1,Europa League,Real Sociedad,8560,AFC Bournemouth,8678,Yellow cards,3,3
+6112272,2026-09-17T19:00:00.000Z,1,Europa League,Real Sociedad,8560,AFC Bournemouth,8678,Corners,10,3
+6112274,2026-10-15T19:00:00.000Z,2,Europa League,Marseille,8592,Olympiacos,8638,Ball possession,56,44
+6112274,2026-10-15T19:00:00.000Z,2,Europa League,Marseille,8592,Olympiacos,8638,Expected goals (xG),0.89,0.55
+6112274,2026-10-15T19:00:00.000Z,2,Europa League,Marseille,8592,Olympiacos,8638,Total shots,11,9
+6112274,2026-10-15T19:00:00.000Z,2,Europa League,Marseille,8592,Olympiacos,8638,Shots on target,5,4
+6112274,2026-10-15T19:00:00.000Z,2,Europa League,Marseille,8592,Olympiacos,8638,Touches in opposition box,33,10
+6112274,2026-10-15T19:00:00.000Z,2,Europa League,Marseille,8592,Olympiacos,8638,Big chances,2,1
+6112274,2026-10-15T19:00:00.000Z,2,Europa League,Marseille,8592,Olympiacos,8638,Big chances missed,2,0
+6112274,2026-10-15T19:00:00.000Z,2,Europa League,Marseille,8592,Olympiacos,8638,Accurate passes,458 (86%),348 (82%)
+6112274,2026-10-15T19:00:00.000Z,2,Europa League,Marseille,8592,Olympiacos,8638,Yellow cards,2,2
+6112274,2026-10-15T19:00:00.000Z,2,Europa League,Marseille,8592,Olympiacos,8638,Corners,9,1
+6112279,2026-10-15T19:00:00.000Z,2,Europa League,Ferencváros,8222,Viktoria Plzeň,6033,Ball possession,53,47
+6112279,2026-10-15T19:00:00.000Z,2,Europa League,Ferencváros,8222,Viktoria Plzeň,6033,Expected goals (xG),2.30,1.93
+6112279,2026-10-15T19:00:00.000Z,2,Europa League,Ferencváros,8222,Viktoria Plzeň,6033,Total shots,12,18
+6112279,2026-10-15T19:00:00.000Z,2,Europa League,Ferencváros,8222,Viktoria Plzeň,6033,Shots on target,6,7
+6112279,2026-10-15T19:00:00.000Z,2,Europa League,Ferencváros,8222,Viktoria Plzeň,6033,Touches in opposition box,28,19
+6112279,2026-10-15T19:00:00.000Z,2,Europa League,Ferencváros,8222,Viktoria Plzeň,6033,Big chances,3,3
+6112279,2026-10-15T19:00:00.000Z,2,Europa League,Ferencváros,8222,Viktoria Plzeň,6033,Big chances missed,1,2
+6112279,2026-10-15T19:00:00.000Z,2,Europa League,Ferencváros,8222,Viktoria Plzeň,6033,Accurate passes,352 (81%),305 (78%)
+6112279,2026-10-15T19:00:00.000Z,2,Europa League,Ferencváros,8222,Viktoria Plzeň,6033,Yellow cards,3,1
+6112279,2026-10-15T19:00:00.000Z,2,Europa League,Ferencváros,8222,Viktoria Plzeň,6033,Corners,7,3
+6112281,2026-10-22T16:45:00.000Z,3,Europa League,Ferencváros,8222,Torreense,212820,Ball possession,58,42
+6112281,2026-10-22T16:45:00.000Z,3,Europa League,Ferencváros,8222,Torreense,212820,Expected goals (xG),2.08,0.66
+6112281,2026-10-22T16:45:00.000Z,3,Europa League,Ferencváros,8222,Torreense,212820,Total shots,14,8
+6112281,2026-10-22T16:45:00.000Z,3,Europa League,Ferencváros,8222,Torreense,212820,Shots on target,5,4
+6112281,2026-10-22T16:45:00.000Z,3,Europa League,Ferencváros,8222,Torreense,212820,Touches in opposition box,47,15
+6112281,2026-10-22T16:45:00.000Z,3,Europa League,Ferencváros,8222,Torreense,212820,Big chances,5,1
+6112281,2026-10-22T16:45:00.000Z,3,Europa League,Ferencváros,8222,Torreense,212820,Big chances missed,3,0
+6112281,2026-10-22T16:45:00.000Z,3,Europa League,Ferencváros,8222,Torreense,212820,Accurate passes,354 (81%),236 (74%)
+6112281,2026-10-22T16:45:00.000Z,3,Europa League,Ferencváros,8222,Torreense,212820,Yellow cards,4,2
+6112281,2026-10-22T16:45:00.000Z,3,Europa League,Ferencváros,8222,Torreense,212820,Corners,7,4
+6112283,2026-09-17T19:00:00.000Z,1,Europa League,Viktoria Plzeň,6033,Union St.Gilloise,7978,Ball possession,49,51
+6112283,2026-09-17T19:00:00.000Z,1,Europa League,Viktoria Plzeň,6033,Union St.Gilloise,7978,Expected goals (xG),1.06,3.30
+6112283,2026-09-17T19:00:00.000Z,1,Europa League,Viktoria Plzeň,6033,Union St.Gilloise,7978,Total shots,14,22
+6112283,2026-09-17T19:00:00.000Z,1,Europa League,Viktoria Plzeň,6033,Union St.Gilloise,7978,Shots on target,5,13
+6112283,2026-09-17T19:00:00.000Z,1,Europa League,Viktoria Plzeň,6033,Union St.Gilloise,7978,Touches in opposition box,20,29
+6112283,2026-09-17T19:00:00.000Z,1,Europa League,Viktoria Plzeň,6033,Union St.Gilloise,7978,Big chances,2,7
+6112283,2026-09-17T19:00:00.000Z,1,Europa League,Viktoria Plzeň,6033,Union St.Gilloise,7978,Big chances missed,2,5
+6112283,2026-09-17T19:00:00.000Z,1,Europa League,Viktoria Plzeň,6033,Union St.Gilloise,7978,Accurate passes,374 (79%),446 (85%)
+6112283,2026-09-17T19:00:00.000Z,1,Europa League,Viktoria Plzeň,6033,Union St.Gilloise,7978,Yellow cards,2,2
+6112283,2026-09-17T19:00:00.000Z,1,Europa League,Viktoria Plzeň,6033,Union St.Gilloise,7978,Corners,5,1
+6112285,2026-10-22T19:00:00.000Z,3,Europa League,Viktoria Plzeň,6033,Levski Sofia,8632,Ball possession,50,50
+6112285,2026-10-22T19:00:00.000Z,3,Europa League,Viktoria Plzeň,6033,Levski Sofia,8632,Expected goals (xG),1.05,1.04
+6112285,2026-10-22T19:00:00.000Z,3,Europa League,Viktoria Plzeň,6033,Levski Sofia,8632,Total shots,13,6
+6112285,2026-10-22T19:00:00.000Z,3,Europa League,Viktoria Plzeň,6033,Levski Sofia,8632,Shots on target,2,3
+6112285,2026-10-22T19:00:00.000Z,3,Europa League,Viktoria Plzeň,6033,Levski Sofia,8632,Touches in opposition box,19,14
+6112285,2026-10-22T19:00:00.000Z,3,Europa League,Viktoria Plzeň,6033,Levski Sofia,8632,Big chances,1,2
+6112285,2026-10-22T19:00:00.000Z,3,Europa League,Viktoria Plzeň,6033,Levski Sofia,8632,Big chances missed,0,0
+6112285,2026-10-22T19:00:00.000Z,3,Europa League,Viktoria Plzeň,6033,Levski Sofia,8632,Accurate passes,397 (84%),404 (83%)
+6112285,2026-10-22T19:00:00.000Z,3,Europa League,Viktoria Plzeň,6033,Levski Sofia,8632,Yellow cards,1,1
+6112285,2026-10-22T19:00:00.000Z,3,Europa League,Viktoria Plzeň,6033,Levski Sofia,8632,Corners,4,1
+6112286,2026-10-15T16:45:00.000Z,2,Europa League,Union St.Gilloise,7978,Real Sociedad,8560,Ball possession,44,56
+6112286,2026-10-15T16:45:00.000Z,2,Europa League,Union St.Gilloise,7978,Real Sociedad,8560,Expected goals (xG),1.84,0.70
+6112286,2026-10-15T16:45:00.000Z,2,Europa League,Union St.Gilloise,7978,Real Sociedad,8560,Total shots,16,6
+6112286,2026-10-15T16:45:00.000Z,2,Europa League,Union St.Gilloise,7978,Real Sociedad,8560,Shots on target,5,1
+6112286,2026-10-15T16:45:00.000Z,2,Europa League,Union St.Gilloise,7978,Real Sociedad,8560,Touches in opposition box,20,16
+6112286,2026-10-15T16:45:00.000Z,2,Europa League,Union St.Gilloise,7978,Real Sociedad,8560,Big chances,1,2
+6112286,2026-10-15T16:45:00.000Z,2,Europa League,Union St.Gilloise,7978,Real Sociedad,8560,Big chances missed,0,1
+6112286,2026-10-15T16:45:00.000Z,2,Europa League,Union St.Gilloise,7978,Real Sociedad,8560,Accurate passes,340 (79%),455 (83%)
+6112286,2026-10-15T16:45:00.000Z,2,Europa League,Union St.Gilloise,7978,Real Sociedad,8560,Yellow cards,2,1
+6112286,2026-10-15T16:45:00.000Z,2,Europa League,Union St.Gilloise,7978,Real Sociedad,8560,Corners,4,2
+6112289,2026-10-22T16:45:00.000Z,3,Europa League,Union St.Gilloise,7978,Hapoel Beer Sheva,9754,Ball possession,51,49
+6112289,2026-10-22T16:45:00.000Z,3,Europa League,Union St.Gilloise,7978,Hapoel Beer Sheva,9754,Expected goals (xG),2.66,0.59
+6112289,2026-10-22T16:45:00.000Z,3,Europa League,Union St.Gilloise,7978,Hapoel Beer Sheva,9754,Total shots,29,6
+6112289,2026-10-22T16:45:00.000Z,3,Europa League,Union St.Gilloise,7978,Hapoel Beer Sheva,9754,Shots on target,15,4
+6112289,2026-10-22T16:45:00.000Z,3,Europa League,Union St.Gilloise,7978,Hapoel Beer Sheva,9754,Touches in opposition box,60,12
+6112289,2026-10-22T16:45:00.000Z,3,Europa League,Union St.Gilloise,7978,Hapoel Beer Sheva,9754,Big chances,1,2
+6112289,2026-10-22T16:45:00.000Z,3,Europa League,Union St.Gilloise,7978,Hapoel Beer Sheva,9754,Big chances missed,0,2
+6112289,2026-10-22T16:45:00.000Z,3,Europa League,Union St.Gilloise,7978,Hapoel Beer Sheva,9754,Accurate passes,394 (79%),407 (81%)
+6112289,2026-10-22T16:45:00.000Z,3,Europa League,Union St.Gilloise,7978,Hapoel Beer Sheva,9754,Yellow cards,2,3
+6112289,2026-10-22T16:45:00.000Z,3,Europa League,Union St.Gilloise,7978,Hapoel Beer Sheva,9754,Corners,4,0
+6112291,2026-10-15T19:00:00.000Z,2,Europa League,Dinamo Zagreb,10156,Anderlecht,8635,Ball possession,45,55
+6112291,2026-10-15T19:00:00.000Z,2,Europa League,Dinamo Zagreb,10156,Anderlecht,8635,Expected goals (xG),2.07,1.08
+6112291,2026-10-15T19:00:00.000Z,2,Europa League,Dinamo Zagreb,10156,Anderlecht,8635,Total shots,13,10
+6112291,2026-10-15T19:00:00.000Z,2,Europa League,Dinamo Zagreb,10156,Anderlecht,8635,Shots on target,3,6
+6112291,2026-10-15T19:00:00.000Z,2,Europa League,Dinamo Zagreb,10156,Anderlecht,8635,Touches in opposition box,34,18
+6112291,2026-10-15T19:00:00.000Z,2,Europa League,Dinamo Zagreb,10156,Anderlecht,8635,Big chances,3,2
+6112291,2026-10-15T19:00:00.000Z,2,Europa League,Dinamo Zagreb,10156,Anderlecht,8635,Big chances missed,2,2
+6112291,2026-10-15T19:00:00.000Z,2,Europa League,Dinamo Zagreb,10156,Anderlecht,8635,Accurate passes,416 (88%),516 (90%)
+6112291,2026-10-15T19:00:00.000Z,2,Europa League,Dinamo Zagreb,10156,Anderlecht,8635,Yellow cards,2,2
+6112291,2026-10-15T19:00:00.000Z,2,Europa League,Dinamo Zagreb,10156,Anderlecht,8635,Corners,6,2
+6112293,2026-10-22T16:45:00.000Z,3,Europa League,Dinamo Zagreb,10156,NEC Nijmegen,8464,Ball possession,58,42
+6112293,2026-10-22T16:45:00.000Z,3,Europa League,Dinamo Zagreb,10156,NEC Nijmegen,8464,Expected goals (xG),2.63,1.39
+6112293,2026-10-22T16:45:00.000Z,3,Europa League,Dinamo Zagreb,10156,NEC Nijmegen,8464,Total shots,16,15
+6112293,2026-10-22T16:45:00.000Z,3,Europa League,Dinamo Zagreb,10156,NEC Nijmegen,8464,Shots on target,10,5
+6112293,2026-10-22T16:45:00.000Z,3,Europa League,Dinamo Zagreb,10156,NEC Nijmegen,8464,Touches in opposition box,30,30
+6112293,2026-10-22T16:45:00.000Z,3,Europa League,Dinamo Zagreb,10156,NEC Nijmegen,8464,Big chances,7,3
+6112293,2026-10-22T16:45:00.000Z,3,Europa League,Dinamo Zagreb,10156,NEC Nijmegen,8464,Big chances missed,5,1
+6112293,2026-10-22T16:45:00.000Z,3,Europa League,Dinamo Zagreb,10156,NEC Nijmegen,8464,Accurate passes,436 (84%),285 (79%)
+6112293,2026-10-22T16:45:00.000Z,3,Europa League,Dinamo Zagreb,10156,NEC Nijmegen,8464,Yellow cards,1,2
+6112293,2026-10-22T16:45:00.000Z,3,Europa League,Dinamo Zagreb,10156,NEC Nijmegen,8464,Corners,5,2
+6112294,2026-10-15T16:45:00.000Z,2,Europa League,Salzburg,10013,Milan,8564,Ball possession,52,48
+6112294,2026-10-15T16:45:00.000Z,2,Europa League,Salzburg,10013,Milan,8564,Expected goals (xG),0.81,3.38
+6112294,2026-10-15T16:45:00.000Z,2,Europa League,Salzburg,10013,Milan,8564,Total shots,14,15
+6112294,2026-10-15T16:45:00.000Z,2,Europa League,Salzburg,10013,Milan,8564,Shots on target,2,10
+6112294,2026-10-15T16:45:00.000Z,2,Europa League,Salzburg,10013,Milan,8564,Touches in opposition box,23,28
+6112294,2026-10-15T16:45:00.000Z,2,Europa League,Salzburg,10013,Milan,8564,Big chances,2,7
+6112294,2026-10-15T16:45:00.000Z,2,Europa League,Salzburg,10013,Milan,8564,Big chances missed,2,3
+6112294,2026-10-15T16:45:00.000Z,2,Europa League,Salzburg,10013,Milan,8564,Accurate passes,462 (88%),429 (90%)
+6112294,2026-10-15T16:45:00.000Z,2,Europa League,Salzburg,10013,Milan,8564,Yellow cards,1,1
+6112294,2026-10-15T16:45:00.000Z,2,Europa League,Salzburg,10013,Milan,8564,Corners,3,2
+6112299,2026-09-17T19:00:00.000Z,1,Europa League,Celtic,9925,Ferencváros,8222,Ball possession,63,37
+6112299,2026-09-17T19:00:00.000Z,1,Europa League,Celtic,9925,Ferencváros,8222,Expected goals (xG),1.30,1.15
+6112299,2026-09-17T19:00:00.000Z,1,Europa League,Celtic,9925,Ferencváros,8222,Total shots,16,14
+6112299,2026-09-17T19:00:00.000Z,1,Europa League,Celtic,9925,Ferencváros,8222,Shots on target,4,6
+6112299,2026-09-17T19:00:00.000Z,1,Europa League,Celtic,9925,Ferencváros,8222,Touches in opposition box,38,16
+6112299,2026-09-17T19:00:00.000Z,1,Europa League,Celtic,9925,Ferencváros,8222,Big chances,4,1
+6112299,2026-09-17T19:00:00.000Z,1,Europa League,Celtic,9925,Ferencváros,8222,Big chances missed,3,1
+6112299,2026-09-17T19:00:00.000Z,1,Europa League,Celtic,9925,Ferencváros,8222,Accurate passes,533 (90%),288 (80%)
+6112299,2026-09-17T19:00:00.000Z,1,Europa League,Celtic,9925,Ferencváros,8222,Yellow cards,0,2
+6112299,2026-09-17T19:00:00.000Z,1,Europa League,Celtic,9925,Ferencváros,8222,Corners,11,3
+6112300,2026-10-22T19:00:00.000Z,3,Europa League,Celtic,9925,Celta Vigo,9910,Ball possession,44,56
+6112300,2026-10-22T19:00:00.000Z,3,Europa League,Celtic,9925,Celta Vigo,9910,Expected goals (xG),0.48,1.30
+6112300,2026-10-22T19:00:00.000Z,3,Europa League,Celtic,9925,Celta Vigo,9910,Total shots,8,22
+6112300,2026-10-22T19:00:00.000Z,3,Europa League,Celtic,9925,Celta Vigo,9910,Shots on target,4,4
+6112300,2026-10-22T19:00:00.000Z,3,Europa League,Celtic,9925,Celta Vigo,9910,Touches in opposition box,17,38
+6112300,2026-10-22T19:00:00.000Z,3,Europa League,Celtic,9925,Celta Vigo,9910,Big chances,2,2
+6112300,2026-10-22T19:00:00.000Z,3,Europa League,Celtic,9925,Celta Vigo,9910,Big chances missed,1,1
+6112300,2026-10-22T19:00:00.000Z,3,Europa League,Celtic,9925,Celta Vigo,9910,Accurate passes,436 (88%),579 (89%)
+6112300,2026-10-22T19:00:00.000Z,3,Europa League,Celtic,9925,Celta Vigo,9910,Yellow cards,4,0
+6112300,2026-10-22T19:00:00.000Z,3,Europa League,Celtic,9925,Celta Vigo,9910,Corners,2,6
+6112301,2026-11-05T20:00:00.000Z,4,Europa League,Celtic,9925,Beşiktaş,10188,Ball possession,39,61
+6112301,2026-11-05T20:00:00.000Z,4,Europa League,Celtic,9925,Beşiktaş,10188,Expected goals (xG),1.19,1.59
+6112301,2026-11-05T20:00:00.000Z,4,Europa League,Celtic,9925,Beşiktaş,10188,Total shots,10,15
+6112301,2026-11-05T20:00:00.000Z,4,Europa League,Celtic,9925,Beşiktaş,10188,Shots on target,6,4
+6112301,2026-11-05T20:00:00.000Z,4,Europa League,Celtic,9925,Beşiktaş,10188,Touches in opposition box,13,32
+6112301,2026-11-05T20:00:00.000Z,4,Europa League,Celtic,9925,Beşiktaş,10188,Big chances,2,3
+6112301,2026-11-05T20:00:00.000Z,4,Europa League,Celtic,9925,Beşiktaş,10188,Big chances missed,0,2
+6112301,2026-11-05T20:00:00.000Z,4,Europa League,Celtic,9925,Beşiktaş,10188,Accurate passes,280 (75%),512 (86%)
+6112301,2026-11-05T20:00:00.000Z,4,Europa League,Celtic,9925,Beşiktaş,10188,Yellow cards,1,2
+6112301,2026-11-05T20:00:00.000Z,4,Europa League,Celtic,9925,Beşiktaş,10188,Corners,5,7
+6112304,2026-11-05T17:45:00.000Z,4,Europa League,Sparta Prague,10247,AFC Bournemouth,8678,Ball possession,42,58
+6112304,2026-11-05T17:45:00.000Z,4,Europa League,Sparta Prague,10247,AFC Bournemouth,8678,Expected goals (xG),2.09,2.22
+6112304,2026-11-05T17:45:00.000Z,4,Europa League,Sparta Prague,10247,AFC Bournemouth,8678,Total shots,12,20
+6112304,2026-11-05T17:45:00.000Z,4,Europa League,Sparta Prague,10247,AFC Bournemouth,8678,Shots on target,3,9
+6112304,2026-11-05T17:45:00.000Z,4,Europa League,Sparta Prague,10247,AFC Bournemouth,8678,Touches in opposition box,22,34
+6112304,2026-11-05T17:45:00.000Z,4,Europa League,Sparta Prague,10247,AFC Bournemouth,8678,Big chances,4,3
+6112304,2026-11-05T17:45:00.000Z,4,Europa League,Sparta Prague,10247,AFC Bournemouth,8678,Big chances missed,3,3
+6112304,2026-11-05T17:45:00.000Z,4,Europa League,Sparta Prague,10247,AFC Bournemouth,8678,Accurate passes,314 (81%),467 (87%)
+6112304,2026-11-05T17:45:00.000Z,4,Europa League,Sparta Prague,10247,AFC Bournemouth,8678,Yellow cards,2,2
+6112304,2026-11-05T17:45:00.000Z,4,Europa League,Sparta Prague,10247,AFC Bournemouth,8678,Corners,3,10
+6112305,2026-10-15T16:45:00.000Z,2,Europa League,Sparta Prague,10247,Lillestrøm,8476,Ball possession,52,48
+6112305,2026-10-15T16:45:00.000Z,2,Europa League,Sparta Prague,10247,Lillestrøm,8476,Expected goals (xG),1.04,0.78
+6112305,2026-10-15T16:45:00.000Z,2,Europa League,Sparta Prague,10247,Lillestrøm,8476,Total shots,15,6
+6112305,2026-10-15T16:45:00.000Z,2,Europa League,Sparta Prague,10247,Lillestrøm,8476,Shots on target,8,2
+6112305,2026-10-15T16:45:00.000Z,2,Europa League,Sparta Prague,10247,Lillestrøm,8476,Touches in opposition box,16,16
+6112305,2026-10-15T16:45:00.000Z,2,Europa League,Sparta Prague,10247,Lillestrøm,8476,Big chances,2,1
+6112305,2026-10-15T16:45:00.000Z,2,Europa League,Sparta Prague,10247,Lillestrøm,8476,Big chances missed,1,0
+6112305,2026-10-15T16:45:00.000Z,2,Europa League,Sparta Prague,10247,Lillestrøm,8476,Accurate passes,343 (84%),303 (77%)
+6112305,2026-10-15T16:45:00.000Z,2,Europa League,Sparta Prague,10247,Lillestrøm,8476,Yellow cards,3,2
+6112305,2026-10-15T16:45:00.000Z,2,Europa League,Sparta Prague,10247,Lillestrøm,8476,Corners,6,1
+6112306,2026-11-04T15:30:00.000Z,4,Europa League,Rennes,9851,Olympiacos,8638,Ball possession,42,58
+6112306,2026-11-04T15:30:00.000Z,4,Europa League,Rennes,9851,Olympiacos,8638,Expected goals (xG),0.53,0.97
+6112306,2026-11-04T15:30:00.000Z,4,Europa League,Rennes,9851,Olympiacos,8638,Total shots,9,12
+6112306,2026-11-04T15:30:00.000Z,4,Europa League,Rennes,9851,Olympiacos,8638,Shots on target,4,3
+6112306,2026-11-04T15:30:00.000Z,4,Europa League,Rennes,9851,Olympiacos,8638,Touches in opposition box,25,22
+6112306,2026-11-04T15:30:00.000Z,4,Europa League,Rennes,9851,Olympiacos,8638,Big chances,0,3
+6112306,2026-11-04T15:30:00.000Z,4,Europa League,Rennes,9851,Olympiacos,8638,Big chances missed,0,3
+6112306,2026-11-04T15:30:00.000Z,4,Europa League,Rennes,9851,Olympiacos,8638,Accurate passes,344 (81%),503 (85%)
+6112306,2026-11-04T15:30:00.000Z,4,Europa League,Rennes,9851,Olympiacos,8638,Yellow cards,1,0
+6112306,2026-11-04T15:30:00.000Z,4,Europa League,Rennes,9851,Olympiacos,8638,Corners,3,3
+6112309,2026-10-15T19:00:00.000Z,2,Europa League,Rennes,9851,OFI Crete,7753,Ball possession,67,33
+6112309,2026-10-15T19:00:00.000Z,2,Europa League,Rennes,9851,OFI Crete,7753,Expected goals (xG),1.46,0.06
+6112309,2026-10-15T19:00:00.000Z,2,Europa League,Rennes,9851,OFI Crete,7753,Total shots,25,2
+6112309,2026-10-15T19:00:00.000Z,2,Europa League,Rennes,9851,OFI Crete,7753,Shots on target,9,1
+6112309,2026-10-15T19:00:00.000Z,2,Europa League,Rennes,9851,OFI Crete,7753,Touches in opposition box,36,6
+6112309,2026-10-15T19:00:00.000Z,2,Europa League,Rennes,9851,OFI Crete,7753,Big chances,2,0
+6112309,2026-10-15T19:00:00.000Z,2,Europa League,Rennes,9851,OFI Crete,7753,Big chances missed,1,0
+6112309,2026-10-15T19:00:00.000Z,2,Europa League,Rennes,9851,OFI Crete,7753,Accurate passes,476 (89%),179 (68%)
+6112309,2026-10-15T19:00:00.000Z,2,Europa League,Rennes,9851,OFI Crete,7753,Yellow cards,3,2
+6112309,2026-10-15T19:00:00.000Z,2,Europa League,Rennes,9851,OFI Crete,7753,Corners,13,3
+6112310,2026-09-16T19:00:00.000Z,1,Europa League,Anderlecht,8635,Lyon,9748,Ball possession,58,42
+6112310,2026-09-16T19:00:00.000Z,1,Europa League,Anderlecht,8635,Lyon,9748,Expected goals (xG),1.82,1.20
+6112310,2026-09-16T19:00:00.000Z,1,Europa League,Anderlecht,8635,Lyon,9748,Total shots,14,13
+6112310,2026-09-16T19:00:00.000Z,1,Europa League,Anderlecht,8635,Lyon,9748,Shots on target,5,10
+6112310,2026-09-16T19:00:00.000Z,1,Europa League,Anderlecht,8635,Lyon,9748,Touches in opposition box,26,22
+6112310,2026-09-16T19:00:00.000Z,1,Europa League,Anderlecht,8635,Lyon,9748,Big chances,5,2
+6112310,2026-09-16T19:00:00.000Z,1,Europa League,Anderlecht,8635,Lyon,9748,Big chances missed,4,2
+6112310,2026-09-16T19:00:00.000Z,1,Europa League,Anderlecht,8635,Lyon,9748,Accurate passes,395 (83%),273 (79%)
+6112310,2026-09-16T19:00:00.000Z,1,Europa League,Anderlecht,8635,Lyon,9748,Yellow cards,0,2
+6112310,2026-09-16T19:00:00.000Z,1,Europa League,Anderlecht,8635,Lyon,9748,Corners,6,4
+6112311,2026-11-05T17:45:00.000Z,4,Europa League,Anderlecht,8635,Salzburg,10013,Ball possession,44,56
+6112311,2026-11-05T17:45:00.000Z,4,Europa League,Anderlecht,8635,Salzburg,10013,Expected goals (xG),2.60,0.64
+6112311,2026-11-05T17:45:00.000Z,4,Europa League,Anderlecht,8635,Salzburg,10013,Total shots,12,8
+6112311,2026-11-05T17:45:00.000Z,4,Europa League,Anderlecht,8635,Salzburg,10013,Shots on target,7,3
+6112311,2026-11-05T17:45:00.000Z,4,Europa League,Anderlecht,8635,Salzburg,10013,Touches in opposition box,18,14
+6112311,2026-11-05T17:45:00.000Z,4,Europa League,Anderlecht,8635,Salzburg,10013,Big chances,4,1
+6112311,2026-11-05T17:45:00.000Z,4,Europa League,Anderlecht,8635,Salzburg,10013,Big chances missed,3,1
+6112311,2026-11-05T17:45:00.000Z,4,Europa League,Anderlecht,8635,Salzburg,10013,Accurate passes,348 (85%),449 (87%)
+6112311,2026-11-05T17:45:00.000Z,4,Europa League,Anderlecht,8635,Salzburg,10013,Yellow cards,4,3
+6112311,2026-11-05T17:45:00.000Z,4,Europa League,Anderlecht,8635,Salzburg,10013,Corners,5,4
+6112314,2026-10-22T16:45:00.000Z,3,Europa League,Sturm Graz,10014,Marseille,8592,Ball possession,28,72
+6112314,2026-10-22T16:45:00.000Z,3,Europa League,Sturm Graz,10014,Marseille,8592,Expected goals (xG),1.79,0.74
+6112314,2026-10-22T16:45:00.000Z,3,Europa League,Sturm Graz,10014,Marseille,8592,Total shots,13,14
+6112314,2026-10-22T16:45:00.000Z,3,Europa League,Sturm Graz,10014,Marseille,8592,Shots on target,5,1
+6112314,2026-10-22T16:45:00.000Z,3,Europa League,Sturm Graz,10014,Marseille,8592,Touches in opposition box,20,28
+6112314,2026-10-22T16:45:00.000Z,3,Europa League,Sturm Graz,10014,Marseille,8592,Big chances,4,1
+6112314,2026-10-22T16:45:00.000Z,3,Europa League,Sturm Graz,10014,Marseille,8592,Big chances missed,3,1
+6112314,2026-10-22T16:45:00.000Z,3,Europa League,Sturm Graz,10014,Marseille,8592,Accurate passes,181 (66%),595 (88%)
+6112314,2026-10-22T16:45:00.000Z,3,Europa League,Sturm Graz,10014,Marseille,8592,Yellow cards,3,3
+6112314,2026-10-22T16:45:00.000Z,3,Europa League,Sturm Graz,10014,Marseille,8592,Corners,2,4
+6112315,2026-09-16T19:00:00.000Z,1,Europa League,Sturm Graz,10014,Rennes,9851,Ball possession,38,62
+6112315,2026-09-16T19:00:00.000Z,1,Europa League,Sturm Graz,10014,Rennes,9851,Expected goals (xG),0.73,1.75
+6112315,2026-09-16T19:00:00.000Z,1,Europa League,Sturm Graz,10014,Rennes,9851,Total shots,11,23
+6112315,2026-09-16T19:00:00.000Z,1,Europa League,Sturm Graz,10014,Rennes,9851,Shots on target,4,5
+6112315,2026-09-16T19:00:00.000Z,1,Europa League,Sturm Graz,10014,Rennes,9851,Touches in opposition box,21,32
+6112315,2026-09-16T19:00:00.000Z,1,Europa League,Sturm Graz,10014,Rennes,9851,Big chances,0,2
+6112315,2026-09-16T19:00:00.000Z,1,Europa League,Sturm Graz,10014,Rennes,9851,Big chances missed,0,2
+6112315,2026-09-16T19:00:00.000Z,1,Europa League,Sturm Graz,10014,Rennes,9851,Accurate passes,186 (65%),385 (83%)
+6112315,2026-09-16T19:00:00.000Z,1,Europa League,Sturm Graz,10014,Rennes,9851,Yellow cards,2,0
+6112315,2026-09-16T19:00:00.000Z,1,Europa League,Sturm Graz,10014,Rennes,9851,Corners,5,4
+6112316,2026-11-05T20:00:00.000Z,4,Europa League,Sturm Graz,10014,NK Celje,4622,Ball possession,61,39
+6112316,2026-11-05T20:00:00.000Z,4,Europa League,Sturm Graz,10014,NK Celje,4622,Expected goals (xG),3.12,1.28
+6112316,2026-11-05T20:00:00.000Z,4,Europa League,Sturm Graz,10014,NK Celje,4622,Total shots,30,8
+6112316,2026-11-05T20:00:00.000Z,4,Europa League,Sturm Graz,10014,NK Celje,4622,Shots on target,7,7
+6112316,2026-11-05T20:00:00.000Z,4,Europa League,Sturm Graz,10014,NK Celje,4622,Touches in opposition box,43,12
+6112316,2026-11-05T20:00:00.000Z,4,Europa League,Sturm Graz,10014,NK Celje,4622,Big chances,4,2
+6112316,2026-11-05T20:00:00.000Z,4,Europa League,Sturm Graz,10014,NK Celje,4622,Big chances missed,3,0
+6112316,2026-11-05T20:00:00.000Z,4,Europa League,Sturm Graz,10014,NK Celje,4622,Accurate passes,404 (82%),245 (74%)
+6112316,2026-11-05T20:00:00.000Z,4,Europa League,Sturm Graz,10014,NK Celje,4622,Yellow cards,1,2
+6112316,2026-11-05T20:00:00.000Z,4,Europa League,Sturm Graz,10014,NK Celje,4622,Corners,12,2
+6112318,2026-10-15T16:45:00.000Z,2,Europa League,Lech Poznań,2182,Bayer Leverkusen,8178,Ball possession,39,61
+6112318,2026-10-15T16:45:00.000Z,2,Europa League,Lech Poznań,2182,Bayer Leverkusen,8178,Expected goals (xG),0.50,5.16
+6112318,2026-10-15T16:45:00.000Z,2,Europa League,Lech Poznań,2182,Bayer Leverkusen,8178,Total shots,10,22
+6112318,2026-10-15T16:45:00.000Z,2,Europa League,Lech Poznań,2182,Bayer Leverkusen,8178,Shots on target,3,10
+6112318,2026-10-15T16:45:00.000Z,2,Europa League,Lech Poznań,2182,Bayer Leverkusen,8178,Touches in opposition box,13,45
+6112318,2026-10-15T16:45:00.000Z,2,Europa League,Lech Poznań,2182,Bayer Leverkusen,8178,Big chances,0,8
+6112318,2026-10-15T16:45:00.000Z,2,Europa League,Lech Poznań,2182,Bayer Leverkusen,8178,Big chances missed,0,4
+6112318,2026-10-15T16:45:00.000Z,2,Europa League,Lech Poznań,2182,Bayer Leverkusen,8178,Accurate passes,295 (80%),534 (91%)
+6112318,2026-10-15T16:45:00.000Z,2,Europa League,Lech Poznań,2182,Bayer Leverkusen,8178,Yellow cards,1,2
+6112318,2026-10-15T16:45:00.000Z,2,Europa League,Lech Poznań,2182,Bayer Leverkusen,8178,Corners,4,5
+6112320,2026-10-22T16:45:00.000Z,3,Europa League,Lech Poznań,2182,Sunderland,8472,Ball possession,43,57
+6112320,2026-10-22T16:45:00.000Z,3,Europa League,Lech Poznań,2182,Sunderland,8472,Expected goals (xG),2.64,2.97
+6112320,2026-10-22T16:45:00.000Z,3,Europa League,Lech Poznań,2182,Sunderland,8472,Total shots,16,25
+6112320,2026-10-22T16:45:00.000Z,3,Europa League,Lech Poznań,2182,Sunderland,8472,Shots on target,6,11
+6112320,2026-10-22T16:45:00.000Z,3,Europa League,Lech Poznań,2182,Sunderland,8472,Touches in opposition box,24,40
+6112320,2026-10-22T16:45:00.000Z,3,Europa League,Lech Poznań,2182,Sunderland,8472,Big chances,5,2
+6112320,2026-10-22T16:45:00.000Z,3,Europa League,Lech Poznań,2182,Sunderland,8472,Big chances missed,5,1
+6112320,2026-10-22T16:45:00.000Z,3,Europa League,Lech Poznań,2182,Sunderland,8472,Accurate passes,311 (79%),442 (88%)
+6112320,2026-10-22T16:45:00.000Z,3,Europa League,Lech Poznań,2182,Sunderland,8472,Yellow cards,0,1
+6112320,2026-10-22T16:45:00.000Z,3,Europa League,Lech Poznań,2182,Sunderland,8472,Corners,3,6
+6112324,2026-09-17T19:00:00.000Z,1,Europa League,Crystal Palace,9826,Lech Poznań,2182,Ball possession,53,47
+6112324,2026-09-17T19:00:00.000Z,1,Europa League,Crystal Palace,9826,Lech Poznań,2182,Expected goals (xG),2.23,1.55
+6112324,2026-09-17T19:00:00.000Z,1,Europa League,Crystal Palace,9826,Lech Poznań,2182,Total shots,16,17
+6112324,2026-09-17T19:00:00.000Z,1,Europa League,Crystal Palace,9826,Lech Poznań,2182,Shots on target,6,6
+6112324,2026-09-17T19:00:00.000Z,1,Europa League,Crystal Palace,9826,Lech Poznań,2182,Touches in opposition box,26,26
+6112324,2026-09-17T19:00:00.000Z,1,Europa League,Crystal Palace,9826,Lech Poznań,2182,Big chances,3,4
+6112324,2026-09-17T19:00:00.000Z,1,Europa League,Crystal Palace,9826,Lech Poznań,2182,Big chances missed,1,4
+6112324,2026-09-17T19:00:00.000Z,1,Europa League,Crystal Palace,9826,Lech Poznań,2182,Accurate passes,478 (88%),410 (84%)
+6112324,2026-09-17T19:00:00.000Z,1,Europa League,Crystal Palace,9826,Lech Poznań,2182,Yellow cards,0,0
+6112324,2026-09-17T19:00:00.000Z,1,Europa League,Crystal Palace,9826,Lech Poznań,2182,Corners,6,5
+6112325,2026-11-05T17:45:00.000Z,4,Europa League,Crystal Palace,9826,Hoffenheim,8226,Ball possession,55,45
+6112325,2026-11-05T17:45:00.000Z,4,Europa League,Crystal Palace,9826,Hoffenheim,8226,Expected goals (xG),1.05,1.25
+6112325,2026-11-05T17:45:00.000Z,4,Europa League,Crystal Palace,9826,Hoffenheim,8226,Total shots,13,15
+6112325,2026-11-05T17:45:00.000Z,4,Europa League,Crystal Palace,9826,Hoffenheim,8226,Shots on target,5,5
+6112325,2026-11-05T17:45:00.000Z,4,Europa League,Crystal Palace,9826,Hoffenheim,8226,Touches in opposition box,21,32
+6112325,2026-11-05T17:45:00.000Z,4,Europa League,Crystal Palace,9826,Hoffenheim,8226,Big chances,2,2
+6112325,2026-11-05T17:45:00.000Z,4,Europa League,Crystal Palace,9826,Hoffenheim,8226,Big chances missed,2,2
+6112325,2026-11-05T17:45:00.000Z,4,Europa League,Crystal Palace,9826,Hoffenheim,8226,Accurate passes,421 (82%),335 (78%)
+6112325,2026-11-05T17:45:00.000Z,4,Europa League,Crystal Palace,9826,Hoffenheim,8226,Yellow cards,4,3
+6112325,2026-11-05T17:45:00.000Z,4,Europa League,Crystal Palace,9826,Hoffenheim,8226,Corners,5,5
+6112326,2026-10-22T19:00:00.000Z,3,Europa League,AFC Bournemouth,8678,Milan,8564,Ball possession,64,36
+6112326,2026-10-22T19:00:00.000Z,3,Europa League,AFC Bournemouth,8678,Milan,8564,Expected goals (xG),3.14,0.11
+6112326,2026-10-22T19:00:00.000Z,3,Europa League,AFC Bournemouth,8678,Milan,8564,Total shots,20,3
+6112326,2026-10-22T19:00:00.000Z,3,Europa League,AFC Bournemouth,8678,Milan,8564,Shots on target,7,0
+6112326,2026-10-22T19:00:00.000Z,3,Europa League,AFC Bournemouth,8678,Milan,8564,Touches in opposition box,33,9
+6112326,2026-10-22T19:00:00.000Z,3,Europa League,AFC Bournemouth,8678,Milan,8564,Big chances,4,0
+6112326,2026-10-22T19:00:00.000Z,3,Europa League,AFC Bournemouth,8678,Milan,8564,Big chances missed,2,0
+6112326,2026-10-22T19:00:00.000Z,3,Europa League,AFC Bournemouth,8678,Milan,8564,Accurate passes,452 (88%),226 (79%)
+6112326,2026-10-22T19:00:00.000Z,3,Europa League,AFC Bournemouth,8678,Milan,8564,Yellow cards,2,3
+6112326,2026-10-22T19:00:00.000Z,3,Europa League,AFC Bournemouth,8678,Milan,8564,Corners,6,4
+6112328,2026-10-15T19:00:00.000Z,2,Europa League,AFC Bournemouth,8678,Sturm Graz,10014,Ball possession,62,38
+6112328,2026-10-15T19:00:00.000Z,2,Europa League,AFC Bournemouth,8678,Sturm Graz,10014,Expected goals (xG),2.84,0.35
+6112328,2026-10-15T19:00:00.000Z,2,Europa League,AFC Bournemouth,8678,Sturm Graz,10014,Total shots,23,6
+6112328,2026-10-15T19:00:00.000Z,2,Europa League,AFC Bournemouth,8678,Sturm Graz,10014,Shots on target,7,1
+6112328,2026-10-15T19:00:00.000Z,2,Europa League,AFC Bournemouth,8678,Sturm Graz,10014,Touches in opposition box,32,13
+6112328,2026-10-15T19:00:00.000Z,2,Europa League,AFC Bournemouth,8678,Sturm Graz,10014,Big chances,5,0
+6112328,2026-10-15T19:00:00.000Z,2,Europa League,AFC Bournemouth,8678,Sturm Graz,10014,Big chances missed,4,0
+6112328,2026-10-15T19:00:00.000Z,2,Europa League,AFC Bournemouth,8678,Sturm Graz,10014,Accurate passes,380 (82%),203 (70%)
+6112328,2026-10-15T19:00:00.000Z,2,Europa League,AFC Bournemouth,8678,Sturm Graz,10014,Yellow cards,3,3
+6112328,2026-10-15T19:00:00.000Z,2,Europa League,AFC Bournemouth,8678,Sturm Graz,10014,Corners,7,3
+6112330,2026-09-16T19:00:00.000Z,1,Europa League,Sunderland,8472,AZ Alkmaar,10229,Ball possession,45,55
+6112330,2026-09-16T19:00:00.000Z,1,Europa League,Sunderland,8472,AZ Alkmaar,10229,Expected goals (xG),2.96,1.32
+6112330,2026-09-16T19:00:00.000Z,1,Europa League,Sunderland,8472,AZ Alkmaar,10229,Total shots,20,11
+6112330,2026-09-16T19:00:00.000Z,1,Europa League,Sunderland,8472,AZ Alkmaar,10229,Shots on target,5,2
+6112330,2026-09-16T19:00:00.000Z,1,Europa League,Sunderland,8472,AZ Alkmaar,10229,Touches in opposition box,33,28
+6112330,2026-09-16T19:00:00.000Z,1,Europa League,Sunderland,8472,AZ Alkmaar,10229,Big chances,3,3
+6112330,2026-09-16T19:00:00.000Z,1,Europa League,Sunderland,8472,AZ Alkmaar,10229,Big chances missed,2,3
+6112330,2026-09-16T19:00:00.000Z,1,Europa League,Sunderland,8472,AZ Alkmaar,10229,Accurate passes,300 (78%),404 (82%)
+6112330,2026-09-16T19:00:00.000Z,1,Europa League,Sunderland,8472,AZ Alkmaar,10229,Yellow cards,3,2
+6112330,2026-09-16T19:00:00.000Z,1,Europa League,Sunderland,8472,AZ Alkmaar,10229,Corners,12,5
+6112331,2026-11-05T20:00:00.000Z,4,Europa League,Sunderland,8472,Dinamo Zagreb,10156,Ball possession,62,38
+6112331,2026-11-05T20:00:00.000Z,4,Europa League,Sunderland,8472,Dinamo Zagreb,10156,Expected goals (xG),1.76,1.48
+6112331,2026-11-05T20:00:00.000Z,4,Europa League,Sunderland,8472,Dinamo Zagreb,10156,Total shots,17,9
+6112331,2026-11-05T20:00:00.000Z,4,Europa League,Sunderland,8472,Dinamo Zagreb,10156,Shots on target,7,4
+6112331,2026-11-05T20:00:00.000Z,4,Europa League,Sunderland,8472,Dinamo Zagreb,10156,Touches in opposition box,33,8
+6112331,2026-11-05T20:00:00.000Z,4,Europa League,Sunderland,8472,Dinamo Zagreb,10156,Big chances,3,2
+6112331,2026-11-05T20:00:00.000Z,4,Europa League,Sunderland,8472,Dinamo Zagreb,10156,Big chances missed,3,1
+6112331,2026-11-05T20:00:00.000Z,4,Europa League,Sunderland,8472,Dinamo Zagreb,10156,Accurate passes,382 (84%),194 (69%)
+6112331,2026-11-05T20:00:00.000Z,4,Europa League,Sunderland,8472,Dinamo Zagreb,10156,Yellow cards,3,2
+6112331,2026-11-05T20:00:00.000Z,4,Europa League,Sunderland,8472,Dinamo Zagreb,10156,Corners,5,3
+6112335,2026-10-22T19:00:00.000Z,3,Europa League,NK Celje,4622,Salzburg,10013,Ball possession,50,50
+6112335,2026-10-22T19:00:00.000Z,3,Europa League,NK Celje,4622,Salzburg,10013,Expected goals (xG),1.47,1.66
+6112335,2026-10-22T19:00:00.000Z,3,Europa League,NK Celje,4622,Salzburg,10013,Total shots,9,15
+6112335,2026-10-22T19:00:00.000Z,3,Europa League,NK Celje,4622,Salzburg,10013,Shots on target,3,4
+6112335,2026-10-22T19:00:00.000Z,3,Europa League,NK Celje,4622,Salzburg,10013,Touches in opposition box,32,34
+6112335,2026-10-22T19:00:00.000Z,3,Europa League,NK Celje,4622,Salzburg,10013,Big chances,4,2
+6112335,2026-10-22T19:00:00.000Z,3,Europa League,NK Celje,4622,Salzburg,10013,Big chances missed,2,1
+6112335,2026-10-22T19:00:00.000Z,3,Europa League,NK Celje,4622,Salzburg,10013,Accurate passes,439 (85%),437 (85%)
+6112335,2026-10-22T19:00:00.000Z,3,Europa League,NK Celje,4622,Salzburg,10013,Yellow cards,2,2
+6112335,2026-10-22T19:00:00.000Z,3,Europa League,NK Celje,4622,Salzburg,10013,Corners,2,3
+6112336,2026-10-15T16:45:00.000Z,2,Europa League,NK Celje,4622,Omonia Nicosia,8044,Ball possession,61,39
+6112336,2026-10-15T16:45:00.000Z,2,Europa League,NK Celje,4622,Omonia Nicosia,8044,Expected goals (xG),0.89,2.06
+6112336,2026-10-15T16:45:00.000Z,2,Europa League,NK Celje,4622,Omonia Nicosia,8044,Total shots,12,14
+6112336,2026-10-15T16:45:00.000Z,2,Europa League,NK Celje,4622,Omonia Nicosia,8044,Shots on target,2,6
+6112336,2026-10-15T16:45:00.000Z,2,Europa League,NK Celje,4622,Omonia Nicosia,8044,Touches in opposition box,28,25
+6112336,2026-10-15T16:45:00.000Z,2,Europa League,NK Celje,4622,Omonia Nicosia,8044,Big chances,1,5
+6112336,2026-10-15T16:45:00.000Z,2,Europa League,NK Celje,4622,Omonia Nicosia,8044,Big chances missed,1,3
+6112336,2026-10-15T16:45:00.000Z,2,Europa League,NK Celje,4622,Omonia Nicosia,8044,Accurate passes,594 (89%),351 (82%)
+6112336,2026-10-15T16:45:00.000Z,2,Europa League,NK Celje,4622,Omonia Nicosia,8044,Yellow cards,4,2
+6112336,2026-10-15T16:45:00.000Z,2,Europa League,NK Celje,4622,Omonia Nicosia,8044,Corners,3,5
+6112339,2026-10-22T19:00:00.000Z,3,Europa League,Jagiellonia Białystok,1957,Anderlecht,8635,Ball possession,41,59
+6112339,2026-10-22T19:00:00.000Z,3,Europa League,Jagiellonia Białystok,1957,Anderlecht,8635,Expected goals (xG),0.36,1.00
+6112339,2026-10-22T19:00:00.000Z,3,Europa League,Jagiellonia Białystok,1957,Anderlecht,8635,Total shots,6,15
+6112339,2026-10-22T19:00:00.000Z,3,Europa League,Jagiellonia Białystok,1957,Anderlecht,8635,Shots on target,1,8
+6112339,2026-10-22T19:00:00.000Z,3,Europa League,Jagiellonia Białystok,1957,Anderlecht,8635,Touches in opposition box,9,28
+6112339,2026-10-22T19:00:00.000Z,3,Europa League,Jagiellonia Białystok,1957,Anderlecht,8635,Big chances,0,1
+6112339,2026-10-22T19:00:00.000Z,3,Europa League,Jagiellonia Białystok,1957,Anderlecht,8635,Big chances missed,0,0
+6112339,2026-10-22T19:00:00.000Z,3,Europa League,Jagiellonia Białystok,1957,Anderlecht,8635,Accurate passes,287 (80%),437 (85%)
+6112339,2026-10-22T19:00:00.000Z,3,Europa League,Jagiellonia Białystok,1957,Anderlecht,8635,Yellow cards,3,3
+6112339,2026-10-22T19:00:00.000Z,3,Europa League,Jagiellonia Białystok,1957,Anderlecht,8635,Corners,4,4
+6112341,2026-10-15T19:00:00.000Z,2,Europa League,Jagiellonia Białystok,1957,Ararat Armenia,866109,Ball possession,42,58
+6112341,2026-10-15T19:00:00.000Z,2,Europa League,Jagiellonia Białystok,1957,Ararat Armenia,866109,Expected goals (xG),2.01,0.96
+6112341,2026-10-15T19:00:00.000Z,2,Europa League,Jagiellonia Białystok,1957,Ararat Armenia,866109,Total shots,13,15
+6112341,2026-10-15T19:00:00.000Z,2,Europa League,Jagiellonia Białystok,1957,Ararat Armenia,866109,Shots on target,5,4
+6112341,2026-10-15T19:00:00.000Z,2,Europa League,Jagiellonia Białystok,1957,Ararat Armenia,866109,Touches in opposition box,28,20
+6112341,2026-10-15T19:00:00.000Z,2,Europa League,Jagiellonia Białystok,1957,Ararat Armenia,866109,Big chances,3,1
+6112341,2026-10-15T19:00:00.000Z,2,Europa League,Jagiellonia Białystok,1957,Ararat Armenia,866109,Big chances missed,0,0
+6112341,2026-10-15T19:00:00.000Z,2,Europa League,Jagiellonia Białystok,1957,Ararat Armenia,866109,Accurate passes,328 (85%),465 (89%)
+6112341,2026-10-15T19:00:00.000Z,2,Europa League,Jagiellonia Białystok,1957,Ararat Armenia,866109,Yellow cards,3,2
+6112341,2026-10-15T19:00:00.000Z,2,Europa League,Jagiellonia Białystok,1957,Ararat Armenia,866109,Corners,2,3
+6112342,2026-10-22T19:00:00.000Z,3,Europa League,Omonia Nicosia,8044,Benfica,9772,Ball possession,36,64
+6112342,2026-10-22T19:00:00.000Z,3,Europa League,Omonia Nicosia,8044,Benfica,9772,Expected goals (xG),0.83,3.02
+6112342,2026-10-22T19:00:00.000Z,3,Europa League,Omonia Nicosia,8044,Benfica,9772,Total shots,7,23
+6112342,2026-10-22T19:00:00.000Z,3,Europa League,Omonia Nicosia,8044,Benfica,9772,Shots on target,5,10
+6112342,2026-10-22T19:00:00.000Z,3,Europa League,Omonia Nicosia,8044,Benfica,9772,Touches in opposition box,16,37
+6112342,2026-10-22T19:00:00.000Z,3,Europa League,Omonia Nicosia,8044,Benfica,9772,Big chances,1,4
+6112342,2026-10-22T19:00:00.000Z,3,Europa League,Omonia Nicosia,8044,Benfica,9772,Big chances missed,0,2
+6112342,2026-10-22T19:00:00.000Z,3,Europa League,Omonia Nicosia,8044,Benfica,9772,Accurate passes,323 (83%),625 (88%)
+6112342,2026-10-22T19:00:00.000Z,3,Europa League,Omonia Nicosia,8044,Benfica,9772,Yellow cards,1,4
+6112342,2026-10-22T19:00:00.000Z,3,Europa League,Omonia Nicosia,8044,Benfica,9772,Corners,4,5
+6112344,2026-09-16T16:45:00.000Z,1,Europa League,Omonia Nicosia,8044,Celta Vigo,9910,Ball possession,46,54
+6112344,2026-09-16T16:45:00.000Z,1,Europa League,Omonia Nicosia,8044,Celta Vigo,9910,Expected goals (xG),0.30,1.46
+6112344,2026-09-16T16:45:00.000Z,1,Europa League,Omonia Nicosia,8044,Celta Vigo,9910,Total shots,10,19
+6112344,2026-09-16T16:45:00.000Z,1,Europa League,Omonia Nicosia,8044,Celta Vigo,9910,Shots on target,4,5
+6112344,2026-09-16T16:45:00.000Z,1,Europa League,Omonia Nicosia,8044,Celta Vigo,9910,Touches in opposition box,6,34
+6112344,2026-09-16T16:45:00.000Z,1,Europa League,Omonia Nicosia,8044,Celta Vigo,9910,Big chances,0,1
+6112344,2026-09-16T16:45:00.000Z,1,Europa League,Omonia Nicosia,8044,Celta Vigo,9910,Big chances missed,0,1
+6112344,2026-09-16T16:45:00.000Z,1,Europa League,Omonia Nicosia,8044,Celta Vigo,9910,Accurate passes,421 (86%),505 (92%)
+6112344,2026-09-16T16:45:00.000Z,1,Europa League,Omonia Nicosia,8044,Celta Vigo,9910,Yellow cards,0,1
+6112344,2026-09-16T16:45:00.000Z,1,Europa League,Omonia Nicosia,8044,Celta Vigo,9910,Corners,3,11
+6112346,2026-10-15T19:00:00.000Z,2,Europa League,Celta Vigo,9910,Juventus,9885,Ball possession,47,53
+6112346,2026-10-15T19:00:00.000Z,2,Europa League,Celta Vigo,9910,Juventus,9885,Expected goals (xG),1.00,1.89
+6112346,2026-10-15T19:00:00.000Z,2,Europa League,Celta Vigo,9910,Juventus,9885,Total shots,9,22
+6112346,2026-10-15T19:00:00.000Z,2,Europa League,Celta Vigo,9910,Juventus,9885,Shots on target,2,6
+6112346,2026-10-15T19:00:00.000Z,2,Europa League,Celta Vigo,9910,Juventus,9885,Touches in opposition box,17,46
+6112346,2026-10-15T19:00:00.000Z,2,Europa League,Celta Vigo,9910,Juventus,9885,Big chances,2,4
+6112346,2026-10-15T19:00:00.000Z,2,Europa League,Celta Vigo,9910,Juventus,9885,Big chances missed,1,2
+6112346,2026-10-15T19:00:00.000Z,2,Europa League,Celta Vigo,9910,Juventus,9885,Accurate passes,428 (85%),482 (88%)
+6112346,2026-10-15T19:00:00.000Z,2,Europa League,Celta Vigo,9910,Juventus,9885,Yellow cards,2,2
+6112346,2026-10-15T19:00:00.000Z,2,Europa League,Celta Vigo,9910,Juventus,9885,Corners,2,7
+6112347,2026-11-05T20:00:00.000Z,4,Europa League,Celta Vigo,9910,Union St.Gilloise,7978,Ball possession,59,41
+6112347,2026-11-05T20:00:00.000Z,4,Europa League,Celta Vigo,9910,Union St.Gilloise,7978,Expected goals (xG),1.01,2.13
+6112347,2026-11-05T20:00:00.000Z,4,Europa League,Celta Vigo,9910,Union St.Gilloise,7978,Total shots,13,15
+6112347,2026-11-05T20:00:00.000Z,4,Europa League,Celta Vigo,9910,Union St.Gilloise,7978,Shots on target,4,3
+6112347,2026-11-05T20:00:00.000Z,4,Europa League,Celta Vigo,9910,Union St.Gilloise,7978,Touches in opposition box,27,26
+6112347,2026-11-05T20:00:00.000Z,4,Europa League,Celta Vigo,9910,Union St.Gilloise,7978,Big chances,1,2
+6112347,2026-11-05T20:00:00.000Z,4,Europa League,Celta Vigo,9910,Union St.Gilloise,7978,Big chances missed,0,1
+6112347,2026-11-05T20:00:00.000Z,4,Europa League,Celta Vigo,9910,Union St.Gilloise,7978,Accurate passes,527 (88%),346 (83%)
+6112347,2026-11-05T20:00:00.000Z,4,Europa League,Celta Vigo,9910,Union St.Gilloise,7978,Yellow cards,1,1
+6112347,2026-11-05T20:00:00.000Z,4,Europa League,Celta Vigo,9910,Union St.Gilloise,7978,Corners,11,1
+6112350,2026-10-22T19:00:00.000Z,3,Europa League,Hoffenheim,8226,Lyon,9748,Ball possession,43,57
+6112350,2026-10-22T19:00:00.000Z,3,Europa League,Hoffenheim,8226,Lyon,9748,Expected goals (xG),2.09,0.87
+6112350,2026-10-22T19:00:00.000Z,3,Europa League,Hoffenheim,8226,Lyon,9748,Total shots,21,8
+6112350,2026-10-22T19:00:00.000Z,3,Europa League,Hoffenheim,8226,Lyon,9748,Shots on target,8,2
+6112350,2026-10-22T19:00:00.000Z,3,Europa League,Hoffenheim,8226,Lyon,9748,Touches in opposition box,36,25
+6112350,2026-10-22T19:00:00.000Z,3,Europa League,Hoffenheim,8226,Lyon,9748,Big chances,3,1
+6112350,2026-10-22T19:00:00.000Z,3,Europa League,Hoffenheim,8226,Lyon,9748,Big chances missed,2,1
+6112350,2026-10-22T19:00:00.000Z,3,Europa League,Hoffenheim,8226,Lyon,9748,Accurate passes,316 (83%),424 (82%)
+6112350,2026-10-22T19:00:00.000Z,3,Europa League,Hoffenheim,8226,Lyon,9748,Yellow cards,3,1
+6112350,2026-10-22T19:00:00.000Z,3,Europa League,Hoffenheim,8226,Lyon,9748,Corners,11,9
+6112353,2026-10-15T19:00:00.000Z,2,Europa League,Hoffenheim,8226,Beşiktaş,10188,Ball possession,54,46
+6112353,2026-10-15T19:00:00.000Z,2,Europa League,Hoffenheim,8226,Beşiktaş,10188,Expected goals (xG),1.15,3.33
+6112353,2026-10-15T19:00:00.000Z,2,Europa League,Hoffenheim,8226,Beşiktaş,10188,Total shots,13,19
+6112353,2026-10-15T19:00:00.000Z,2,Europa League,Hoffenheim,8226,Beşiktaş,10188,Shots on target,3,5
+6112353,2026-10-15T19:00:00.000Z,2,Europa League,Hoffenheim,8226,Beşiktaş,10188,Touches in opposition box,24,36
+6112353,2026-10-15T19:00:00.000Z,2,Europa League,Hoffenheim,8226,Beşiktaş,10188,Big chances,3,6
+6112353,2026-10-15T19:00:00.000Z,2,Europa League,Hoffenheim,8226,Beşiktaş,10188,Big chances missed,3,3
+6112353,2026-10-15T19:00:00.000Z,2,Europa League,Hoffenheim,8226,Beşiktaş,10188,Accurate passes,383 (79%),332 (79%)
+6112353,2026-10-15T19:00:00.000Z,2,Europa League,Hoffenheim,8226,Beşiktaş,10188,Yellow cards,5,1
+6112353,2026-10-15T19:00:00.000Z,2,Europa League,Hoffenheim,8226,Beşiktaş,10188,Corners,7,5
+6112354,2026-09-17T19:00:00.000Z,1,Europa League,Beşiktaş,10188,Marseille,8592,Ball possession,55,45
+6112354,2026-09-17T19:00:00.000Z,1,Europa League,Beşiktaş,10188,Marseille,8592,Expected goals (xG),2.93,1.26
+6112354,2026-09-17T19:00:00.000Z,1,Europa League,Beşiktaş,10188,Marseille,8592,Total shots,18,14
+6112354,2026-09-17T19:00:00.000Z,1,Europa League,Beşiktaş,10188,Marseille,8592,Shots on target,7,3
+6112354,2026-09-17T19:00:00.000Z,1,Europa League,Beşiktaş,10188,Marseille,8592,Touches in opposition box,29,21
+6112354,2026-09-17T19:00:00.000Z,1,Europa League,Beşiktaş,10188,Marseille,8592,Big chances,3,1
+6112354,2026-09-17T19:00:00.000Z,1,Europa League,Beşiktaş,10188,Marseille,8592,Big chances missed,1,0
+6112354,2026-09-17T19:00:00.000Z,1,Europa League,Beşiktaş,10188,Marseille,8592,Accurate passes,493 (87%),395 (86%)
+6112354,2026-09-17T19:00:00.000Z,1,Europa League,Beşiktaş,10188,Marseille,8592,Yellow cards,2,1
+6112354,2026-09-17T19:00:00.000Z,1,Europa League,Beşiktaş,10188,Marseille,8592,Corners,3,3
+6112356,2026-10-22T19:00:00.000Z,3,Europa League,Beşiktaş,10188,Crystal Palace,9826,Ball possession,59,41
+6112356,2026-10-22T19:00:00.000Z,3,Europa League,Beşiktaş,10188,Crystal Palace,9826,Expected goals (xG),0.69,0.44
+6112356,2026-10-22T19:00:00.000Z,3,Europa League,Beşiktaş,10188,Crystal Palace,9826,Total shots,5,8
+6112356,2026-10-22T19:00:00.000Z,3,Europa League,Beşiktaş,10188,Crystal Palace,9826,Shots on target,2,3
+6112356,2026-10-22T19:00:00.000Z,3,Europa League,Beşiktaş,10188,Crystal Palace,9826,Touches in opposition box,10,24
+6112356,2026-10-22T19:00:00.000Z,3,Europa League,Beşiktaş,10188,Crystal Palace,9826,Big chances,2,1
+6112356,2026-10-22T19:00:00.000Z,3,Europa League,Beşiktaş,10188,Crystal Palace,9826,Big chances missed,1,1
+6112356,2026-10-22T19:00:00.000Z,3,Europa League,Beşiktaş,10188,Crystal Palace,9826,Accurate passes,428 (83%),261 (74%)
+6112356,2026-10-22T19:00:00.000Z,3,Europa League,Beşiktaş,10188,Crystal Palace,9826,Yellow cards,2,1
+6112356,2026-10-22T19:00:00.000Z,3,Europa League,Beşiktaş,10188,Crystal Palace,9826,Corners,1,3
+6112360,2026-10-15T16:45:00.000Z,2,Europa League,Torreense,212820,Sunderland,8472,Ball possession,39,61
+6112360,2026-10-15T16:45:00.000Z,2,Europa League,Torreense,212820,Sunderland,8472,Expected goals (xG),0.04,1.79
+6112360,2026-10-15T16:45:00.000Z,2,Europa League,Torreense,212820,Sunderland,8472,Total shots,3,22
+6112360,2026-10-15T16:45:00.000Z,2,Europa League,Torreense,212820,Sunderland,8472,Shots on target,1,5
+6112360,2026-10-15T16:45:00.000Z,2,Europa League,Torreense,212820,Sunderland,8472,Touches in opposition box,4,47
+6112360,2026-10-15T16:45:00.000Z,2,Europa League,Torreense,212820,Sunderland,8472,Big chances,0,4
+6112360,2026-10-15T16:45:00.000Z,2,Europa League,Torreense,212820,Sunderland,8472,Big chances missed,0,4
+6112360,2026-10-15T16:45:00.000Z,2,Europa League,Torreense,212820,Sunderland,8472,Accurate passes,213 (72%),363 (85%)
+6112360,2026-10-15T16:45:00.000Z,2,Europa League,Torreense,212820,Sunderland,8472,Yellow cards,1,3
+6112360,2026-10-15T16:45:00.000Z,2,Europa League,Torreense,212820,Sunderland,8472,Corners,2,9
+6112361,2026-11-05T20:00:00.000Z,4,Europa League,Torreense,212820,Ararat Armenia,866109,Ball possession,42,58
+6112361,2026-11-05T20:00:00.000Z,4,Europa League,Torreense,212820,Ararat Armenia,866109,Expected goals (xG),2.23,1.43
+6112361,2026-11-05T20:00:00.000Z,4,Europa League,Torreense,212820,Ararat Armenia,866109,Total shots,12,19
+6112361,2026-11-05T20:00:00.000Z,4,Europa League,Torreense,212820,Ararat Armenia,866109,Shots on target,5,8
+6112361,2026-11-05T20:00:00.000Z,4,Europa League,Torreense,212820,Ararat Armenia,866109,Touches in opposition box,19,33
+6112361,2026-11-05T20:00:00.000Z,4,Europa League,Torreense,212820,Ararat Armenia,866109,Big chances,5,4
+6112361,2026-11-05T20:00:00.000Z,4,Europa League,Torreense,212820,Ararat Armenia,866109,Big chances missed,2,4
+6112361,2026-11-05T20:00:00.000Z,4,Europa League,Torreense,212820,Ararat Armenia,866109,Accurate passes,274 (82%),421 (88%)
+6112361,2026-11-05T20:00:00.000Z,4,Europa League,Torreense,212820,Ararat Armenia,866109,Yellow cards,3,5
+6112361,2026-11-05T20:00:00.000Z,4,Europa League,Torreense,212820,Ararat Armenia,866109,Corners,4,6
+6112363,2026-09-16T19:00:00.000Z,1,Europa League,Hapoel Beer Sheva,9754,Dinamo Zagreb,10156,Ball possession,66,34
+6112363,2026-09-16T19:00:00.000Z,1,Europa League,Hapoel Beer Sheva,9754,Dinamo Zagreb,10156,Expected goals (xG),0.96,0.30
+6112363,2026-09-16T19:00:00.000Z,1,Europa League,Hapoel Beer Sheva,9754,Dinamo Zagreb,10156,Total shots,15,7
+6112363,2026-09-16T19:00:00.000Z,1,Europa League,Hapoel Beer Sheva,9754,Dinamo Zagreb,10156,Shots on target,2,1
+6112363,2026-09-16T19:00:00.000Z,1,Europa League,Hapoel Beer Sheva,9754,Dinamo Zagreb,10156,Touches in opposition box,28,11
+6112363,2026-09-16T19:00:00.000Z,1,Europa League,Hapoel Beer Sheva,9754,Dinamo Zagreb,10156,Big chances,1,0
+6112363,2026-09-16T19:00:00.000Z,1,Europa League,Hapoel Beer Sheva,9754,Dinamo Zagreb,10156,Big chances missed,1,0
+6112363,2026-09-16T19:00:00.000Z,1,Europa League,Hapoel Beer Sheva,9754,Dinamo Zagreb,10156,Accurate passes,620 (89%),263 (75%)
+6112363,2026-09-16T19:00:00.000Z,1,Europa League,Hapoel Beer Sheva,9754,Dinamo Zagreb,10156,Yellow cards,0,0
+6112363,2026-09-16T19:00:00.000Z,1,Europa League,Hapoel Beer Sheva,9754,Dinamo Zagreb,10156,Corners,6,2
+6112365,2026-11-05T20:00:00.000Z,4,Europa League,Hapoel Beer Sheva,9754,OFI Crete,7753,Ball possession,62,38
+6112365,2026-11-05T20:00:00.000Z,4,Europa League,Hapoel Beer Sheva,9754,OFI Crete,7753,Expected goals (xG),1.31,0.84
+6112365,2026-11-05T20:00:00.000Z,4,Europa League,Hapoel Beer Sheva,9754,OFI Crete,7753,Total shots,16,11
+6112365,2026-11-05T20:00:00.000Z,4,Europa League,Hapoel Beer Sheva,9754,OFI Crete,7753,Shots on target,4,3
+6112365,2026-11-05T20:00:00.000Z,4,Europa League,Hapoel Beer Sheva,9754,OFI Crete,7753,Touches in opposition box,30,20
+6112365,2026-11-05T20:00:00.000Z,4,Europa League,Hapoel Beer Sheva,9754,OFI Crete,7753,Big chances,2,2
+6112365,2026-11-05T20:00:00.000Z,4,Europa League,Hapoel Beer Sheva,9754,OFI Crete,7753,Big chances missed,2,1
+6112365,2026-11-05T20:00:00.000Z,4,Europa League,Hapoel Beer Sheva,9754,OFI Crete,7753,Accurate passes,503 (87%),258 (76%)
+6112365,2026-11-05T20:00:00.000Z,4,Europa League,Hapoel Beer Sheva,9754,OFI Crete,7753,Yellow cards,3,1
+6112365,2026-11-05T20:00:00.000Z,4,Europa League,Hapoel Beer Sheva,9754,OFI Crete,7753,Corners,4,2
+6112368,2026-11-05T17:45:00.000Z,4,Europa League,NEC Nijmegen,8464,Omonia Nicosia,8044,Ball possession,63,37
+6112368,2026-11-05T17:45:00.000Z,4,Europa League,NEC Nijmegen,8464,Omonia Nicosia,8044,Expected goals (xG),1.97,1.11
+6112368,2026-11-05T17:45:00.000Z,4,Europa League,NEC Nijmegen,8464,Omonia Nicosia,8044,Total shots,19,6
+6112368,2026-11-05T17:45:00.000Z,4,Europa League,NEC Nijmegen,8464,Omonia Nicosia,8044,Shots on target,9,3
+6112368,2026-11-05T17:45:00.000Z,4,Europa League,NEC Nijmegen,8464,Omonia Nicosia,8044,Touches in opposition box,31,13
+6112368,2026-11-05T17:45:00.000Z,4,Europa League,NEC Nijmegen,8464,Omonia Nicosia,8044,Big chances,2,2
+6112368,2026-11-05T17:45:00.000Z,4,Europa League,NEC Nijmegen,8464,Omonia Nicosia,8044,Big chances missed,0,2
+6112368,2026-11-05T17:45:00.000Z,4,Europa League,NEC Nijmegen,8464,Omonia Nicosia,8044,Accurate passes,527 (88%),254 (73%)
+6112368,2026-11-05T17:45:00.000Z,4,Europa League,NEC Nijmegen,8464,Omonia Nicosia,8044,Yellow cards,1,0
+6112368,2026-11-05T17:45:00.000Z,4,Europa League,NEC Nijmegen,8464,Omonia Nicosia,8044,Corners,5,2
+6112369,2026-10-15T19:00:00.000Z,2,Europa League,NEC Nijmegen,8464,Levski Sofia,8632,Ball possession,51,49
+6112369,2026-10-15T19:00:00.000Z,2,Europa League,NEC Nijmegen,8464,Levski Sofia,8632,Expected goals (xG),1.97,1.34
+6112369,2026-10-15T19:00:00.000Z,2,Europa League,NEC Nijmegen,8464,Levski Sofia,8632,Total shots,18,8
+6112369,2026-10-15T19:00:00.000Z,2,Europa League,NEC Nijmegen,8464,Levski Sofia,8632,Shots on target,9,2
+6112369,2026-10-15T19:00:00.000Z,2,Europa League,NEC Nijmegen,8464,Levski Sofia,8632,Touches in opposition box,51,15
+6112369,2026-10-15T19:00:00.000Z,2,Europa League,NEC Nijmegen,8464,Levski Sofia,8632,Big chances,5,4
+6112369,2026-10-15T19:00:00.000Z,2,Europa League,NEC Nijmegen,8464,Levski Sofia,8632,Big chances missed,4,3
+6112369,2026-10-15T19:00:00.000Z,2,Europa League,NEC Nijmegen,8464,Levski Sofia,8632,Accurate passes,355 (81%),363 (81%)
+6112369,2026-10-15T19:00:00.000Z,2,Europa League,NEC Nijmegen,8464,Levski Sofia,8632,Yellow cards,1,0
+6112369,2026-10-15T19:00:00.000Z,2,Europa League,NEC Nijmegen,8464,Levski Sofia,8632,Corners,6,1
+6112370,2026-10-22T16:45:00.000Z,3,Europa League,OFI Crete,7753,Bayer Leverkusen,8178,Ball possession,37,63
+6112370,2026-10-22T16:45:00.000Z,3,Europa League,OFI Crete,7753,Bayer Leverkusen,8178,Expected goals (xG),0.24,3.40
+6112370,2026-10-22T16:45:00.000Z,3,Europa League,OFI Crete,7753,Bayer Leverkusen,8178,Total shots,6,33
+6112370,2026-10-22T16:45:00.000Z,3,Europa League,OFI Crete,7753,Bayer Leverkusen,8178,Shots on target,2,15
+6112370,2026-10-22T16:45:00.000Z,3,Europa League,OFI Crete,7753,Bayer Leverkusen,8178,Touches in opposition box,8,42
+6112370,2026-10-22T16:45:00.000Z,3,Europa League,OFI Crete,7753,Bayer Leverkusen,8178,Big chances,0,4
+6112370,2026-10-22T16:45:00.000Z,3,Europa League,OFI Crete,7753,Bayer Leverkusen,8178,Big chances missed,0,3
+6112370,2026-10-22T16:45:00.000Z,3,Europa League,OFI Crete,7753,Bayer Leverkusen,8178,Accurate passes,330 (83%),626 (92%)
+6112370,2026-10-22T16:45:00.000Z,3,Europa League,OFI Crete,7753,Bayer Leverkusen,8178,Yellow cards,1,3
+6112370,2026-10-22T16:45:00.000Z,3,Europa League,OFI Crete,7753,Bayer Leverkusen,8178,Corners,5,10
+6112373,2026-09-17T16:45:00.000Z,1,Europa League,OFI Crete,7753,Hoffenheim,8226,Ball possession,33,67
+6112373,2026-09-17T16:45:00.000Z,1,Europa League,OFI Crete,7753,Hoffenheim,8226,Expected goals (xG),1.41,1.74
+6112373,2026-09-17T16:45:00.000Z,1,Europa League,OFI Crete,7753,Hoffenheim,8226,Total shots,9,21
+6112373,2026-09-17T16:45:00.000Z,1,Europa League,OFI Crete,7753,Hoffenheim,8226,Shots on target,3,5
+6112373,2026-09-17T16:45:00.000Z,1,Europa League,OFI Crete,7753,Hoffenheim,8226,Touches in opposition box,11,57
+6112373,2026-09-17T16:45:00.000Z,1,Europa League,OFI Crete,7753,Hoffenheim,8226,Big chances,3,2
+6112373,2026-09-17T16:45:00.000Z,1,Europa League,OFI Crete,7753,Hoffenheim,8226,Big chances missed,1,2
+6112373,2026-09-17T16:45:00.000Z,1,Europa League,OFI Crete,7753,Hoffenheim,8226,Accurate passes,166 (64%),450 (86%)
+6112373,2026-09-17T16:45:00.000Z,1,Europa League,OFI Crete,7753,Hoffenheim,8226,Yellow cards,2,3
+6112373,2026-09-17T16:45:00.000Z,1,Europa League,OFI Crete,7753,Hoffenheim,8226,Corners,4,8
+6112374,2026-10-22T19:00:00.000Z,3,Europa League,Lillestrøm,8476,Real Sociedad,8560,Ball possession,44,56
+6112374,2026-10-22T19:00:00.000Z,3,Europa League,Lillestrøm,8476,Real Sociedad,8560,Expected goals (xG),2.25,2.44
+6112374,2026-10-22T19:00:00.000Z,3,Europa League,Lillestrøm,8476,Real Sociedad,8560,Total shots,14,16
+6112374,2026-10-22T19:00:00.000Z,3,Europa League,Lillestrøm,8476,Real Sociedad,8560,Shots on target,2,8
+6112374,2026-10-22T19:00:00.000Z,3,Europa League,Lillestrøm,8476,Real Sociedad,8560,Touches in opposition box,31,36
+6112374,2026-10-22T19:00:00.000Z,3,Europa League,Lillestrøm,8476,Real Sociedad,8560,Big chances,3,6
+6112374,2026-10-22T19:00:00.000Z,3,Europa League,Lillestrøm,8476,Real Sociedad,8560,Big chances missed,3,2
+6112374,2026-10-22T19:00:00.000Z,3,Europa League,Lillestrøm,8476,Real Sociedad,8560,Accurate passes,423 (89%),558 (90%)
+6112374,2026-10-22T19:00:00.000Z,3,Europa League,Lillestrøm,8476,Real Sociedad,8560,Yellow cards,1,2
+6112374,2026-10-22T19:00:00.000Z,3,Europa League,Lillestrøm,8476,Real Sociedad,8560,Corners,3,3
+6112375,2026-11-05T17:45:00.000Z,4,Europa League,Lillestrøm,8476,Viktoria Plzeň,6033,Ball possession,64,36
+6112375,2026-11-05T17:45:00.000Z,4,Europa League,Lillestrøm,8476,Viktoria Plzeň,6033,Expected goals (xG),0.53,2.08
+6112375,2026-11-05T17:45:00.000Z,4,Europa League,Lillestrøm,8476,Viktoria Plzeň,6033,Total shots,14,17
+6112375,2026-11-05T17:45:00.000Z,4,Europa League,Lillestrøm,8476,Viktoria Plzeň,6033,Shots on target,4,11
+6112375,2026-11-05T17:45:00.000Z,4,Europa League,Lillestrøm,8476,Viktoria Plzeň,6033,Touches in opposition box,13,28
+6112375,2026-11-05T17:45:00.000Z,4,Europa League,Lillestrøm,8476,Viktoria Plzeň,6033,Big chances,0,2
+6112375,2026-11-05T17:45:00.000Z,4,Europa League,Lillestrøm,8476,Viktoria Plzeň,6033,Big chances missed,0,2
+6112375,2026-11-05T17:45:00.000Z,4,Europa League,Lillestrøm,8476,Viktoria Plzeň,6033,Accurate passes,541 (84%),276 (78%)
+6112375,2026-11-05T17:45:00.000Z,4,Europa League,Lillestrøm,8476,Viktoria Plzeň,6033,Yellow cards,2,4
+6112375,2026-11-05T17:45:00.000Z,4,Europa League,Lillestrøm,8476,Viktoria Plzeň,6033,Corners,3,6
+6112377,2026-09-17T19:00:00.000Z,1,Europa League,Lillestrøm,8476,Torreense,212820,Ball possession,67,33
+6112377,2026-09-17T19:00:00.000Z,1,Europa League,Lillestrøm,8476,Torreense,212820,Expected goals (xG),2.58,1.52
+6112377,2026-09-17T19:00:00.000Z,1,Europa League,Lillestrøm,8476,Torreense,212820,Total shots,25,11
+6112377,2026-09-17T19:00:00.000Z,1,Europa League,Lillestrøm,8476,Torreense,212820,Shots on target,6,3
+6112377,2026-09-17T19:00:00.000Z,1,Europa League,Lillestrøm,8476,Torreense,212820,Touches in opposition box,31,11
+6112377,2026-09-17T19:00:00.000Z,1,Europa League,Lillestrøm,8476,Torreense,212820,Big chances,3,3
+6112377,2026-09-17T19:00:00.000Z,1,Europa League,Lillestrøm,8476,Torreense,212820,Big chances missed,2,2
+6112377,2026-09-17T19:00:00.000Z,1,Europa League,Lillestrøm,8476,Torreense,212820,Accurate passes,486 (87%),211 (75%)
+6112377,2026-09-17T19:00:00.000Z,1,Europa League,Lillestrøm,8476,Torreense,212820,Yellow cards,1,3
+6112377,2026-09-17T19:00:00.000Z,1,Europa League,Lillestrøm,8476,Torreense,212820,Corners,11,2
+6112379,2026-09-17T16:45:00.000Z,1,Europa League,Levski Sofia,8632,Salzburg,10013,Ball possession,50,50
+6112379,2026-09-17T16:45:00.000Z,1,Europa League,Levski Sofia,8632,Salzburg,10013,Expected goals (xG),0.93,1.59
+6112379,2026-09-17T16:45:00.000Z,1,Europa League,Levski Sofia,8632,Salzburg,10013,Total shots,14,12
+6112379,2026-09-17T16:45:00.000Z,1,Europa League,Levski Sofia,8632,Salzburg,10013,Shots on target,0,7
+6112379,2026-09-17T16:45:00.000Z,1,Europa League,Levski Sofia,8632,Salzburg,10013,Touches in opposition box,14,22
+6112379,2026-09-17T16:45:00.000Z,1,Europa League,Levski Sofia,8632,Salzburg,10013,Big chances,2,4
+6112379,2026-09-17T16:45:00.000Z,1,Europa League,Levski Sofia,8632,Salzburg,10013,Big chances missed,2,3
+6112379,2026-09-17T16:45:00.000Z,1,Europa League,Levski Sofia,8632,Salzburg,10013,Accurate passes,401 (86%),404 (86%)
+6112379,2026-09-17T16:45:00.000Z,1,Europa League,Levski Sofia,8632,Salzburg,10013,Yellow cards,1,5
+6112379,2026-09-17T16:45:00.000Z,1,Europa League,Levski Sofia,8632,Salzburg,10013,Corners,5,4
+6112380,2026-11-05T17:45:00.000Z,4,Europa League,Levski Sofia,8632,Jagiellonia Białystok,1957,Ball possession,48,52
+6112380,2026-11-05T17:45:00.000Z,4,Europa League,Levski Sofia,8632,Jagiellonia Białystok,1957,Expected goals (xG),0.69,1.20
+6112380,2026-11-05T17:45:00.000Z,4,Europa League,Levski Sofia,8632,Jagiellonia Białystok,1957,Total shots,13,10
+6112380,2026-11-05T17:45:00.000Z,4,Europa League,Levski Sofia,8632,Jagiellonia Białystok,1957,Shots on target,5,2
+6112380,2026-11-05T17:45:00.000Z,4,Europa League,Levski Sofia,8632,Jagiellonia Białystok,1957,Touches in opposition box,19,26
+6112380,2026-11-05T17:45:00.000Z,4,Europa League,Levski Sofia,8632,Jagiellonia Białystok,1957,Big chances,0,1
+6112380,2026-11-05T17:45:00.000Z,4,Europa League,Levski Sofia,8632,Jagiellonia Białystok,1957,Big chances missed,0,1
+6112380,2026-11-05T17:45:00.000Z,4,Europa League,Levski Sofia,8632,Jagiellonia Białystok,1957,Accurate passes,383 (86%),405 (83%)
+6112380,2026-11-05T17:45:00.000Z,4,Europa League,Levski Sofia,8632,Jagiellonia Białystok,1957,Yellow cards,3,3
+6112380,2026-11-05T17:45:00.000Z,4,Europa League,Levski Sofia,8632,Jagiellonia Białystok,1957,Corners,4,5
+6112382,2026-10-22T16:45:00.000Z,3,Europa League,Ararat Armenia,866109,AZ Alkmaar,10229,Ball possession,39,61
+6112382,2026-10-22T16:45:00.000Z,3,Europa League,Ararat Armenia,866109,AZ Alkmaar,10229,Expected goals (xG),0.35,1.83
+6112382,2026-10-22T16:45:00.000Z,3,Europa League,Ararat Armenia,866109,AZ Alkmaar,10229,Total shots,9,17
+6112382,2026-10-22T16:45:00.000Z,3,Europa League,Ararat Armenia,866109,AZ Alkmaar,10229,Shots on target,4,9
+6112382,2026-10-22T16:45:00.000Z,3,Europa League,Ararat Armenia,866109,AZ Alkmaar,10229,Touches in opposition box,12,24
+6112382,2026-10-22T16:45:00.000Z,3,Europa League,Ararat Armenia,866109,AZ Alkmaar,10229,Big chances,0,2
+6112382,2026-10-22T16:45:00.000Z,3,Europa League,Ararat Armenia,866109,AZ Alkmaar,10229,Big chances missed,0,0
+6112382,2026-10-22T16:45:00.000Z,3,Europa League,Ararat Armenia,866109,AZ Alkmaar,10229,Accurate passes,276 (76%),491 (86%)
+6112382,2026-10-22T16:45:00.000Z,3,Europa League,Ararat Armenia,866109,AZ Alkmaar,10229,Yellow cards,2,0
+6112382,2026-10-22T16:45:00.000Z,3,Europa League,Ararat Armenia,866109,AZ Alkmaar,10229,Corners,5,6
+6112383,2026-09-16T16:45:00.000Z,1,Europa League,Ararat Armenia,866109,Sparta Prague,10247,Ball possession,41,59
+6112383,2026-09-16T16:45:00.000Z,1,Europa League,Ararat Armenia,866109,Sparta Prague,10247,Expected goals (xG),1.92,2.62
+6112383,2026-09-16T16:45:00.000Z,1,Europa League,Ararat Armenia,866109,Sparta Prague,10247,Total shots,13,23
+6112383,2026-09-16T16:45:00.000Z,1,Europa League,Ararat Armenia,866109,Sparta Prague,10247,Shots on target,2,8
+6112383,2026-09-16T16:45:00.000Z,1,Europa League,Ararat Armenia,866109,Sparta Prague,10247,Touches in opposition box,14,36
+6112383,2026-09-16T16:45:00.000Z,1,Europa League,Ararat Armenia,866109,Sparta Prague,10247,Big chances,3,5
+6112383,2026-09-16T16:45:00.000Z,1,Europa League,Ararat Armenia,866109,Sparta Prague,10247,Big chances missed,2,2
+6112383,2026-09-16T16:45:00.000Z,1,Europa League,Ararat Armenia,866109,Sparta Prague,10247,Accurate passes,295 (83%),424 (89%)
+6112383,2026-09-16T16:45:00.000Z,1,Europa League,Ararat Armenia,866109,Sparta Prague,10247,Yellow cards,3,0
+6112383,2026-09-16T16:45:00.000Z,1,Europa League,Ararat Armenia,866109,Sparta Prague,10247,Corners,2,13

@@ -1,0 +1,764 @@
+name,playerId,teamId,teamName,age,height,weight,positionText,season
+Désiré Doué,433183,304,Paris Saint-Germain,21,181,79,Forward,2026_27
+Nico Paz,448659,1290,Como,22,185,79,Midfielder,2026_27
+Lamine Yamal,480249,65,Barcelona,19,178,76,Forward,2026_27
+Michael Olise,371281,37,Bayern Munich,24,180,78,Midfielder,2026_27
+Patrick Dorgu,495260,32,Manchester United,22,185,68,Defender,2026_27
+Raphinha,300447,65,Barcelona,29,176,69,Forward,2026_27
+Eduardo Felicíssimo,549224,296,Sporting CP,19,187,76,Midfielder,2026_27
+Erling Haaland,315227,167,Manchester City,26,195,94,Forward,2026_27
+Lautaro Martínez,299344,75,Inter,29,174,70,Forward,2026_27
+Arda Güler,415181,52,Real Madrid,21,176,67,Midfielder,2026_27
+Harry Kane,83532,37,Bayern Munich,33,188,86,Forward,2026_27
+Fabián Ruiz,294193,304,Paris Saint-Germain,30,189,70,Midfielder,2026_27
+Rico Lewis,444791,167,Manchester City,21,170,64,Defender,2026_27
+Kylian Mbappé,300713,52,Real Madrid,27,178,75,Forward,2026_27
+Ousmane Dembélé,299513,304,Paris Saint-Germain,29,178,67,Forward,2026_27
+Jan Bednarek,136742,297,FC Porto,30,189,84,Defender,2026_27
+Tasos Douvikas,422873,1290,Como,27,186,76,Forward,2026_27
+Nicolò Tresoldi,432044,124,Club Brugge,22,183,77,Forward,2026_27
+Eduardo Camavinga,369109,52,Real Madrid,24,182,68,Midfielder,2026_27
+Nicolas Jackson,426050,24,Aston Villa,25,187,82,Forward,2026_27
+Benjamin Sesko,424191,32,Manchester United,23,195,85,Forward,2026_27
+Rio Ngumoha,548566,26,Liverpool,18,170,75,Forward,2026_27
+Joaquin Seys,483461,124,Club Brugge,21,178,71,Defender,2026_27
+João Neves,465388,304,Paris Saint-Germain,22,174,66,Midfielder,2026_27
+Marc Bartra,83686,54,Real Betis,35,184,70,Defender,2026_27
+Phil Foden,331254,167,Manchester City,26,171,63,Midfielder,2026_27
+Cucho Hernández,362501,54,Real Betis,27,176,79,Forward,2026_27
+Vitinha,384887,304,Paris Saint-Germain,26,172,64,Midfielder,2026_27
+Donyell Malen,351354,84,Roma,27,178,68,Forward,2026_27
+Assane Diao,502427,1290,Como,21,185,80,Forward,2026_27
+Luis Suárez,402887,296,Sporting CP,28,181,83,Forward,2026_27
+Carlos Forbs,468850,124,Club Brugge,22,169,62,Forward,2026_27
+Martin Baturina,407944,1290,Como,23,172,68,Midfielder,2026_27
+Maghnes Akliouche,426648,304,Paris Saint-Germain,24,183,72,Midfielder,2026_27
+Nuno Mendes,395221,304,Paris Saint-Germain,24,180,70,Defender,2026_27
+Zlatko Tripic,105042,447,Viking,33,182,74,Forward,2026_27
+Dro Fernández,572375,304,Paris Saint-Germain,18,182,68,Midfielder,2026_27
+Jeremie Frimpong,392644,26,Liverpool,25,171,63,Defender,2026_27
+João Cancelo,128967,65,Barcelona,32,182,74,Defender,2026_27
+Jamal Musiala,395252,37,Bayern Munich,23,186,75,Midfielder,2026_27
+Mattia Liberali,533537,1290,Como,19,169,67,Midfielder,2026_27
+Alphonso Davies,320040,37,Bayern Munich,26,185,77,Defender,2026_27
+Carlos Augusto,357897,75,Inter,27,184,78,Defender,2026_27
+Eberechi Eze,332403,13,Arsenal,28,178,73,Midfielder,2026_27
+Aleksey Batrakov,465918,294,Galatasaray,21,173,60,Midfielder,2026_27
+Ibrahim Mbaye,535536,24,Aston Villa,18,185,65,Forward,2026_27
+Jacobo Ramón,516374,1290,Como,21,195,80,Defender,2026_27
+Mile Svilar,331422,84,Roma,27,189,77,Goalkeeper,2026_27
+Yann Sommer,35758,124,Club Brugge,37,183,79,Goalkeeper,2026_27
+Ronald Araujo,384711,26,Liverpool,27,191,96,Defender,2026_27
+Federico Valverde,344644,52,Real Madrid,28,182,78,Midfielder,2026_27
+Abde Ezzalzouli,427283,54,Real Betis,24,177,73,Forward,2026_27
+Dominik Szoboszlai,369875,26,Liverpool,26,186,74,Midfielder,2026_27
+Angelo Stiller,407476,41,VfB Stuttgart,25,183,77,Midfielder,2026_27
+Johan Manzambi,532577,24,Aston Villa,21,183,76,Midfielder,2026_27
+Dayot Upamecano,327721,37,Bayern Munich,28,186,90,Defender,2026_27
+Joshua Kimmich,283323,37,Bayern Munich,31,177,75,Midfielder,2026_27
+Achraf Hakimi,320834,304,Paris Saint-Germain,28,181,73,Defender,2026_27
+Elliot Anderson,402596,167,Manchester City,24,179,69,Midfielder,2026_27
+Lucas da Cunha,379615,1290,Como,25,174,66,Midfielder,2026_27
+Scott McTominay,336915,276,Napoli,29,193,88,Midfielder,2026_27
+Isco,82989,54,Real Betis,34,176,79,Midfielder,2026_27
+Gabriel Jesus,279379,65,Barcelona,29,175,73,Forward,2026_27
+Enzo Fernández,369430,167,Manchester City,25,178,73,Midfielder,2026_27
+Daniele Ghilardi,486744,84,Roma,23,189,77,Defender,2026_27
+Florian Wirtz,394786,26,Liverpool,23,176,73,Midfielder,2026_27
+Kostas Tsimikas,301455,26,Liverpool,30,179,77,Defender,2026_27
+Xavi Espart,591617,65,Barcelona,19,175,0,Defender,2026_27
+Lovro Majer,369887,842,AEK Athens,28,178,76,Midfielder,2026_27
+Iliman Ndiaye,366116,167,Manchester City,26,180,78,Forward,2026_27
+Trey Nyoni,509423,26,Liverpool,19,180,75,Midfielder,2026_27
+Jeff Chabot,343317,41,VfB Stuttgart,28,195,95,Defender,2026_27
+Jude Bellingham,379868,52,Real Madrid,23,186,75,Midfielder,2026_27
+Bruno Fernandes,123761,32,Manchester United,32,183,64,Midfielder,2026_27
+Gabri Veiga,399953,297,FC Porto,24,184,76,Midfielder,2026_27
+Ross Barkley,92547,24,Aston Villa,32,189,76,Midfielder,2026_27
+John McGinn,318449,24,Aston Villa,32,178,68,Midfielder,2026_27
+Alexis Mac Allister,345319,26,Liverpool,27,176,75,Midfielder,2026_27
+Kobbie Mainoo,460260,32,Manchester United,21,184,72,Midfielder,2026_27
+Soriba Diaoune,553350,607,Lille,19,172,56,Forward,2026_27
+Matheus Cunha,362758,32,Manchester United,27,183,76,Forward,2026_27
+Nestory Irankunda,477369,296,Sporting CP,20,165,75,Forward,2026_27
+Alisson Santana,475166,1706,Shakhtar Donetsk,21,183,79,Midfielder,2026_27
+Cody Gakpo,352825,26,Liverpool,27,193,78,Forward,2026_27
+Declan Rice,332325,13,Arsenal,27,188,76,Midfielder,2026_27
+Bradley Barcola,425366,26,Liverpool,24,182,73,Forward,2026_27
+Dean Huijsen,468852,52,Real Madrid,21,195,87,Defender,2026_27
+Henrik Falchener,396782,447,Viking,23,194,82,Defender,2026_27
+Lisandro Martínez,340105,32,Manchester United,28,175,78,Defender,2026_27
+Eduardo Quaresma,394932,296,Sporting CP,24,185,82,Defender,2026_27
+Kodai Sano,497708,129,PSV Eindhoven,23,176,68,Midfielder,2026_27
+Hans Vanaken,243567,124,Club Brugge,34,195,86,Midfielder,2026_27
+David Boly,599927,304,Paris Saint-Germain,17,181,0,Defender,2026_27
+Kaique,429473,296,Sporting CP,23,193,86,Goalkeeper,2026_27
+Waldemar Anton,296768,44,Borussia Dortmund,30,189,86,Defender,2026_27
+Sondre Fet,321062,439,Bodoe/Glimt,29,178,74,Midfielder,2026_27
+Martin Ødegaard,247454,13,Arsenal,27,178,68,Midfielder,2026_27
+Boubacar Kamara,331790,24,Aston Villa,26,184,68,Midfielder,2026_27
+Deniz Undav,357091,41,VfB Stuttgart,30,179,86,Forward,2026_27
+Vinícius Tobias,428352,1706,Shakhtar Donetsk,22,177,67,Defender,2026_27
+Noni Madueke,389935,13,Arsenal,24,183,83,Forward,2026_27
+Bryan Cristante,109149,84,Roma,31,186,80,Midfielder,2026_27
+Sergi Altimira,489232,296,Sporting CP,25,188,80,Midfielder,2026_27
+Mario Hermoso,344156,84,Roma,31,184,75,Defender,2026_27
+Robert Ljubicic,399626,365,LASK,27,178,75,Midfielder,2026_27
+Konrad Laimer,248010,37,Bayern Munich,29,180,72,Midfielder,2026_27
+Emiliano Buendía,260592,24,Aston Villa,29,172,75,Midfielder,2026_27
+Manuel Akanji,297390,75,Inter,31,188,91,Defender,2026_27
+Matvey Safonov,329019,304,Paris Saint-Germain,27,192,82,Goalkeeper,2026_27
+Aboubakary Koïta,399710,842,AEK Athens,28,175,69,Forward,2026_27
+Geny Catamo,425093,296,Sporting CP,25,172,71,Midfielder,2026_27
+Pau Torres,344259,24,Aston Villa,29,192,81,Defender,2026_27
+Nikita Haikin,275011,439,Bodoe/Glimt,31,185,68,Goalkeeper,2026_27
+Thibaut Courtois,73798,52,Real Madrid,34,200,96,Goalkeeper,2026_27
+Mason Greenwood,367782,223,Fenerbahce,25,181,70,Forward,2026_27
+Archie Brown,497183,223,Fenerbahce,24,190,86,Defender,2026_27
+Serhou Guirassy,236506,44,Borussia Dortmund,30,187,82,Forward,2026_27
+Éder Militão,337879,52,Real Madrid,28,186,78,Defender,2026_27
+Matías Soulé,425079,84,Roma,23,182,74,Forward,2026_27
+Senny Mayulu,513665,304,Paris Saint-Germain,20,183,69,Midfielder,2026_27
+Florian Thauvin,99143,309,Lens,33,179,70,Forward,2026_27
+Diogo Costa,373842,297,FC Porto,27,188,86,Goalkeeper,2026_27
+Gabriel Magalhães,334087,13,Arsenal,28,190,92,Defender,2026_27
+Pablo Barrios,434138,63,Atletico Madrid,23,183,75,Midfielder,2026_27
+Yvan Dibango,528209,365,LASK,24,184,80,Defender,2026_27
+Antonio Nusa,416030,7614,RB Leipzig,21,183,77,Midfielder,2026_27
+Rayan Cherki,386153,167,Manchester City,23,180,71,Midfielder,2026_27
+Josko Gvardiol,402664,167,Manchester City,24,185,80,Defender,2026_27
+Fermín López,463838,65,Barcelona,23,176,73,Midfielder,2026_27
+Aleksandar Pavlovic,481079,37,Bayern Munich,22,188,78,Midfielder,2026_27
+Ermedin Demirovic,351339,41,VfB Stuttgart,28,185,84,Forward,2026_27
+Antony,364315,54,Real Betis,26,174,63,Forward,2026_27
+Matteo Papaccioli,584486,1290,Como,18,175,0,Midfielder,2026_27
+Tom Bischof,431282,37,Bayern Munich,21,176,66,Midfielder,2026_27
+Anthony Gordon,349669,65,Barcelona,25,183,72,Forward,2026_27
+Maximilian Mittelstädt,261020,41,VfB Stuttgart,29,180,71,Defender,2026_27
+Alemão,445423,365,LASK,24,194,87,Defender,2026_27
+Aaron Wan-Bissaka,331924,24,Aston Villa,28,183,72,Defender,2026_27
+Peter Christiansen,521276,447,Viking,26,175,72,Forward,2026_27
+Eric García,368091,65,Barcelona,25,180,77,Defender,2026_27
+Finn Jeltsch,507717,41,VfB Stuttgart,20,187,86,Defender,2026_27
+Maarten Vandevoordt,365332,7614,RB Leipzig,24,192,80,Goalkeeper,2026_27
+Kristoffer Askildsen,363898,447,Viking,25,190,75,Midfielder,2026_27
+Ferran Torres,349760,304,Paris Saint-Germain,26,182,80,Forward,2026_27
+Luis Milla,279320,1290,Como,32,175,67,Midfielder,2026_27
+Brian Fariñas,641046,65,Barcelona,20,180,0,Midfielder,2026_27
+Yan Diomande,557000,52,Real Madrid,19,181,76,Forward,2026_27
+Maxence Caqueret,368272,1290,Como,26,174,63,Midfielder,2026_27
+Wesley,429481,84,Roma,23,175,73,Defender,2026_27
+Joan García,422824,65,Barcelona,25,193,85,Goalkeeper,2026_27
+Yunus Akgün,361709,294,Galatasaray,26,173,72,Forward,2026_27
+Marcos Llorente,254582,63,Atletico Madrid,31,183,74,Midfielder,2026_27
+Nicolò Barella,148684,75,Inter,29,175,68,Midfielder,2026_27
+Pavel Kacor,615158,349,Slavia Prague,20,181,0,Midfielder,2026_27
+Sergiño Dest,379205,129,PSV Eindhoven,26,173,62,Defender,2026_27
+Alysson,520919,24,Aston Villa,20,184,79,Forward,2026_27
+Nico Schlotterbeck,371275,44,Borussia Dortmund,26,191,81,Defender,2026_27
+Aitor Ruibal,349494,54,Real Betis,30,176,74,Forward,2026_27
+Brahim Díaz,317541,52,Real Madrid,27,170,68,Midfielder,2026_27
+Oussama Targhalline,409892,256,Feyenoord,24,186,70,Midfielder,2026_27
+Kasper Jørgensen,403883,365,LASK,27,188,80,Defender,2026_27
+Joey Veerman,382556,44,Borussia Dortmund,27,185,81,Midfielder,2026_27
+Cristian Romero,323663,63,Atletico Madrid,28,185,78,Defender,2026_27
+Bukayo Saka,367185,13,Arsenal,25,178,65,Forward,2026_27
+Abdallah Sima,404201,309,Lens,25,188,79,Forward,2026_27
+Ivan Perisic,70524,129,PSV Eindhoven,37,186,80,Forward,2026_27
+Bruno Guimarães,338780,13,Arsenal,28,182,78,Midfielder,2026_27
+Stavros Pilios,493121,842,AEK Athens,25,0,0,Defender,2026_27
+Viktor Gyökeres,362815,13,Arsenal,28,189,90,Forward,2026_27
+Jonathan Tah,134946,37,Bayern Munich,30,195,94,Defender,2026_27
+Manuel Neuer,13754,37,Bayern Munich,40,193,93,Goalkeeper,2026_27
+Rui Silva,141833,296,Sporting CP,32,191,88,Goalkeeper,2026_27
+Brandon Mechele,129832,124,Club Brugge,33,190,78,Defender,2026_27
+Samuel Adeniran,419581,365,LASK,28,193,91,Forward,2026_27
+David Raya,276366,13,Arsenal,31,183,80,Goalkeeper,2026_27
+Georges Mikautadze,389020,839,Villarreal,26,176,71,Forward,2026_27
+Máximo Perrone,433972,1290,Como,23,177,72,Midfielder,2026_27
+Brajan Gruda,471784,7614,RB Leipzig,22,178,70,Forward,2026_27
+Pedri,402197,65,Barcelona,23,174,68,Midfielder,2026_27
+Rodrigo Zalazar,401251,296,Sporting CP,27,178,72,Midfielder,2026_27
+Nahuel Molina,303728,84,Roma,28,175,70,Defender,2026_27
+Silas Andersen,467757,296,Sporting CP,22,190,83,Midfielder,2026_27
+Razvan Marin,239013,842,AEK Athens,30,178,70,Midfielder,2026_27
+Andrija Bulatovic,538927,309,Lens,19,180,71,Midfielder,2026_27
+Francesco Pio Esposito,497222,75,Inter,21,190,80,Forward,2026_27
+Amad Diallo,386634,32,Manchester United,24,173,72,Forward,2026_27
+Bernardo Silva,136741,52,Real Madrid,32,173,63,Midfielder,2026_27
+Jostein Gundersen,320735,439,Bodoe/Glimt,30,186,82,Defender,2026_27
+Gonçalo Inácio,395992,296,Sporting CP,25,186,82,Defender,2026_27
+Alejandro Grimaldo,107252,63,Atletico Madrid,31,171,63,Defender,2026_27
+Álex Valle,454341,1290,Como,22,178,72,Defender,2026_27
+Zion Suzuki,447570,24,Aston Villa,24,190,84,Goalkeeper,2026_27
+Abdülkerim Bardakci,108073,294,Galatasaray,32,185,91,Defender,2026_27
+Bryan Mbeumo,353377,32,Manchester United,27,171,64,Forward,2026_27
+Yanik Spalt,606483,41,VfB Stuttgart,19,176,0,Defender,2026_27
+Krystof Danek,424308,365,LASK,23,182,68,Midfielder,2026_27
+Dani Olmo,261212,65,Barcelona,28,182,73,Midfielder,2026_27
+Karim Adeyemi,392646,65,Barcelona,24,180,75,Forward,2026_27
+Ryan McAidoo,584927,167,Manchester City,18,174,65,Forward,2026_27
+Pedro Henrique,425770,1706,Shakhtar Donetsk,24,177,65,Defender,2026_27
+Samu Aghehowa,497564,297,FC Porto,22,193,90,Forward,2026_27
+Allan,521094,167,Manchester City,22,175,70,Forward,2026_27
+Jorne Spileers,459085,124,Club Brugge,21,188,78,Defender,2026_27
+Sascha Horvath,124939,365,LASK,30,168,62,Midfielder,2026_27
+Jakub Kiwior,424462,297,FC Porto,26,189,75,Defender,2026_27
+Fran García,422957,54,Real Betis,27,169,63,Defender,2026_27
+Lucas Hernández,139186,304,Paris Saint-Germain,30,184,79,Defender,2026_27
+Tymoteusz Puchacz,401353,27893,Sabah FK,27,180,74,Defender,2026_27
+Antonio Rüdiger,104010,52,Real Madrid,33,190,85,Defender,2026_27
+Maxi Araújo,460758,296,Sporting CP,26,179,76,Midfielder,2026_27
+Erik Botheim,335766,447,Viking,26,180,70,Forward,2026_27
+Piotr Zielinski,118169,75,Inter,32,180,76,Midfielder,2026_27
+Illia Zabarnyi,399826,304,Paris Saint-Germain,24,189,80,Defender,2026_27
+Julián Alvarez,365409,63,Atletico Madrid,26,170,71,Forward,2026_27
+Armando Obispo,345333,129,PSV Eindhoven,27,185,79,Defender,2026_27
+Chris Führich,349888,41,VfB Stuttgart,28,181,73,Midfielder,2026_27
+Gleiker Mendoza,519673,1706,Shakhtar Donetsk,24,0,0,Midfielder,2026_27
+Julian Ryerson,320436,44,Borussia Dortmund,28,183,86,Defender,2026_27
+Alexsandro,438897,607,Lille,27,191,82,Defender,2026_27
+Esmir Bajraktarevic,445302,129,PSV Eindhoven,21,175,64,Forward,2026_27
+Ruben van Bommel,484652,129,PSV Eindhoven,22,186,83,Forward,2026_27
+N'Golo Kanté,114075,223,Fenerbahce,35,168,70,Midfielder,2026_27
+Ange N'Guessan,449348,349,Slavia Prague,23,188,0,Defender,2026_27
+Jurriën Timber,388650,13,Arsenal,25,179,79,Defender,2026_27
+Gerard Martín,512879,65,Barcelona,24,186,82,Defender,2026_27
+Moses Usor,485284,365,LASK,24,181,68,Forward,2026_27
+Ugurcan Çakir,258840,294,Galatasaray,30,191,85,Goalkeeper,2026_27
+Xavier Mbuyamba,425605,365,LASK,24,196,84,Defender,2026_27
+Anis Hadj Moussa,515829,256,Feyenoord,24,176,75,Forward,2026_27
+Ezri Konsa,301440,13,Arsenal,29,183,76,Defender,2026_27
+Hakan Çalhanoglu,110373,75,Inter,32,178,76,Midfielder,2026_27
+Martín Zubimendi,372424,13,Arsenal,27,181,74,Midfielder,2026_27
+Matej Kovár,388668,129,PSV Eindhoven,26,196,83,Goalkeeper,2026_27
+Pablo Fornals,297203,54,Real Betis,30,178,67,Midfielder,2026_27
+Jean Butez,256536,1290,Como,31,188,70,Goalkeeper,2026_27
+Rodrigo Mora,532725,84,Roma,19,168,56,Midfielder,2026_27
+Natan,402206,54,Real Betis,25,188,92,Defender,2026_27
+Lewis Koumas,492374,26,Liverpool,21,0,0,Forward,2026_27
+Ange-Yoan Bonny,447489,75,Inter,23,189,83,Forward,2026_27
+Piero Hincapié,404832,13,Arsenal,24,183,77,Defender,2026_27
+David Raum,330538,7614,RB Leipzig,28,180,75,Defender,2026_27
+Lee Han-Beom,531031,124,Club Brugge,24,190,72,Defender,2026_27
+Yan Couto,421975,1290,Como,24,168,60,Defender,2026_27
+Tajon Buchanan,371027,839,Villarreal,27,183,71,Forward,2026_27
+Josep Martínez,321236,75,Inter,28,191,78,Goalkeeper,2026_27
+Marcel Sabitzer,92051,44,Borussia Dortmund,32,178,77,Midfielder,2026_27
+Tobias Schützenauer,423288,365,LASK,29,183,79,Goalkeeper,2026_27
+Yarek Gasiorowski,504417,129,PSV Eindhoven,21,190,75,Defender,2026_27
+Victor Osimhen,298510,294,Galatasaray,27,185,78,Forward,2026_27
+Jobe Bellingham,422365,44,Borussia Dortmund,21,188,73,Midfielder,2026_27
+Sven Mijnans,383560,129,PSV Eindhoven,26,190,70,Midfielder,2026_27
+Jan Oblak,76662,63,Atletico Madrid,33,188,87,Goalkeeper,2026_27
+Willian Pacho,432378,304,Paris Saint-Germain,25,188,81,Defender,2026_27
+Haitam Aleesami,295248,439,Bodoe/Glimt,35,181,73,Defender,2026_27
+Antoine Semenyo,357073,167,Manchester City,26,185,74,Forward,2026_27
+Herman Haugen,395669,447,Viking,26,0,0,Defender,2026_27
+Sasa Kalajdzic,377271,365,LASK,29,200,90,Forward,2026_27
+Victor Lindelöf,100008,24,Aston Villa,32,187,82,Defender,2026_27
+Jens Petter Hauge,320977,439,Bodoe/Glimt,27,183,75,Midfielder,2026_27
+Ayase Ueda,377288,607,Lille,28,182,76,Forward,2026_27
+Pedrinho,337813,1706,Shakhtar Donetsk,28,172,65,Midfielder,2026_27
+Santiago Mouriño,448936,839,Villarreal,24,186,76,Defender,2026_27
+Ivan Lepinjica,349657,27893,Sabah FK,27,180,67,Midfielder,2026_27
+Youri Tielemans,136345,32,Manchester United,29,176,72,Midfielder,2026_27
+Kaiki,468000,1290,Como,23,173,73,Defender,2026_27
+Endrick,445649,52,Real Madrid,20,172,67,Forward,2026_27
+Marc Oliver Kempf,116465,1290,Como,31,186,87,Defender,2026_27
+Niccolò Pisilli,476440,84,Roma,22,181,73,Midfielder,2026_27
+Felix Nmecha,367783,44,Borussia Dortmund,26,190,73,Midfielder,2026_27
+Roland Sallai,243889,294,Galatasaray,29,183,75,Forward,2026_27
+Konstantinos Karetsas,471855,44,Borussia Dortmund,18,173,65,Midfielder,2026_27
+Ryan Gravenberch,363884,26,Liverpool,24,190,83,Midfielder,2026_27
+Khvicha Kvaratskhelia,370984,304,Paris Saint-Germain,25,183,76,Forward,2026_27
+Davinson Sánchez,322655,294,Galatasaray,30,187,82,Defender,2026_27
+Kai Havertz,326413,13,Arsenal,27,193,83,Forward,2026_27
+Tiago Santos,447025,607,Lille,24,174,67,Defender,2026_27
+Umarali Rakhmonaliev,485964,27893,Sabah FK,23,170,68,Midfielder,2026_27
+Nathan Saliba,445119,839,Villarreal,22,180,71,Midfielder,2026_27
+Samuel Isife,606182,349,Slavia Prague,22,0,0,Defender,2026_27
+Baris Alper Yilmaz,421779,294,Galatasaray,26,186,86,Forward,2026_27
+Lutsharel Geertruida,345441,129,PSV Eindhoven,26,184,69,Defender,2026_27
+Fábio Silva,380655,44,Borussia Dortmund,24,185,80,Forward,2026_27
+Issa Doumbia,531776,296,Sporting CP,23,187,84,Midfielder,2026_27
+Mauro Júnior,346767,129,PSV Eindhoven,27,171,62,Defender,2026_27
+Irfan Can Kahveci,113645,223,Fenerbahce,31,180,78,Midfielder,2026_27
+Pau Cubarsí,498386,65,Barcelona,19,183,79,Defender,2026_27
+Ramon Hendriks,422909,41,VfB Stuttgart,25,189,83,Defender,2026_27
+Myles Lewis-Skelly,467918,13,Arsenal,20,178,72,Defender,2026_27
+Patrick Berg,320986,439,Bodoe/Glimt,28,177,74,Midfielder,2026_27
+Calvin Verdonk,271086,607,Lille,29,174,69,Defender,2026_27
+Emmanuel Ayaosi,631474,349,Slavia Prague,22,0,0,Midfielder,2026_27
+Jamie Leweling,379252,41,VfB Stuttgart,25,185,86,Forward,2026_27
+Ben White,322036,13,Arsenal,29,186,76,Defender,2026_27
+Lukás Provod,383685,349,Slavia Prague,30,191,85,Midfielder,2026_27
+Mikel Merino,238916,13,Arsenal,30,189,83,Midfielder,2026_27
+Kevin De Bruyne,73084,276,Napoli,35,181,79,Midfielder,2026_27
+Amir Rrahmani,295358,276,Napoli,32,192,87,Defender,2026_27
+Marcus Thuram,296322,75,Inter,29,192,90,Forward,2026_27
+Marten de Roon,85070,84,Roma,35,186,76,Midfielder,2026_27
+Moise Kean,328990,1290,Como,26,183,67,Forward,2026_27
+Matteo Politano,122683,276,Napoli,33,171,67,Forward,2026_27
+Federico Dimarco,255929,75,Inter,29,175,75,Defender,2026_27
+Joy-Lance Mickels,566788,27893,Sabah FK,32,183,82,Forward,2026_27
+Jesús Rodríguez,539559,1290,Como,20,185,68,Forward,2026_27
+Marc Cucurella,363496,52,Real Madrid,28,174,66,Defender,2026_27
+Hugo Vetlesen,335698,124,Club Brugge,26,174,72,Midfielder,2026_27
+Florian Flecker,384322,365,LASK,31,173,70,Forward,2026_27
+Ángel Ortiz,545675,54,Real Betis,22,167,60,Defender,2026_27
+Luis Díaz,377168,37,Bayern Munich,29,180,70,Forward,2026_27
+Jérémy Doku,388098,167,Manchester City,24,173,82,Forward,2026_27
+Rayan Aït-Nouri,355401,167,Manchester City,25,180,80,Defender,2026_27
+Troy Parrott,384064,54,Real Betis,24,185,78,Forward,2026_27
+Danijel Sturm,443813,349,Slavia Prague,27,0,0,Forward,2026_27
+Oskar Kubiak,631472,349,Slavia Prague,20,0,0,Defender,2026_27
+Tomás Holes,110868,349,Slavia Prague,33,180,73,Defender,2026_27
+Dominik Takác,439530,698,Slovan Bratislava,27,195,82,Goalkeeper,2026_27
+Luka Jovic,315755,842,AEK Athens,28,181,78,Forward,2026_27
+Rodri,303139,65,Barcelona,30,190,90,Midfielder,2026_27
+Akim Zedadka,236489,27893,Sabah FK,31,174,73,Defender,2026_27
+Ayyoub Bouaddi,504830,167,Manchester City,19,185,75,Midfielder,2026_27
+Melayro Bogarde,389086,365,LASK,24,186,82,Defender,2026_27
+Lorenzo Pellegrini,148546,84,Roma,30,186,77,Midfielder,2026_27
+Santiago Giménez,445061,297,FC Porto,25,185,79,Forward,2026_27
+João Gomes,403693,24,Aston Villa,25,176,73,Midfielder,2026_27
+Freddie Potts,429534,124,Club Brugge,23,183,0,Midfielder,2026_27
+Floyd Samba,609335,167,Manchester City,17,183,0,Midfielder,2026_27
+Aden McCarthy,559781,27893,Sabah FK,22,0,0,Defender,2026_27
+David Moses,551510,349,Slavia Prague,22,0,0,Midfielder,2026_27
+Dávid Hancko,362779,63,Atletico Madrid,28,188,82,Defender,2026_27
+Marc Roca,323148,54,Real Betis,29,184,77,Midfielder,2026_27
+Lorenz Assignon,402874,41,VfB Stuttgart,26,181,77,Defender,2026_27
+Leny Yoro,437299,32,Manchester United,20,190,83,Defender,2026_27
+Luís Guilherme,478319,296,Sporting CP,20,175,68,Forward,2026_27
+Andreas Christensen,130331,65,Barcelona,30,189,84,Defender,2026_27
+Isaac Cossier,541108,607,Lille,19,193,78,Defender,2026_27
+Marquinhos,101949,304,Paris Saint-Germain,32,183,75,Defender,2026_27
+Gianni Stensness,423967,447,Viking,27,185,0,Defender,2026_27
+Dani Ceballos,144890,54,Real Betis,30,179,70,Midfielder,2026_27
+Mario Lemina,123481,294,Galatasaray,33,184,85,Midfielder,2026_27
+Diogo Dalot,353418,32,Manchester United,27,184,82,Defender,2026_27
+Leonardo Spinazzola,92329,276,Napoli,33,186,75,Defender,2026_27
+Michal Sadílek,361838,349,Slavia Prague,27,169,65,Midfielder,2026_27
+Tani Oluwaseyi,445292,839,Villarreal,26,187,80,Forward,2026_27
+Henrikh Mkhitaryan,28421,75,Inter,37,177,75,Midfielder,2026_27
+Fredrik Bjørkan,320971,439,Bodoe/Glimt,28,180,74,Defender,2026_27
+Alessandro Bastoni,329665,75,Inter,27,190,75,Defender,2026_27
+Guus Til,322148,129,PSV Eindhoven,28,188,78,Midfielder,2026_27
+Alex Meret,241022,276,Napoli,29,190,82,Goalkeeper,2026_27
+Lazaros Rota,391933,842,AEK Athens,29,177,67,Defender,2026_27
+Mert Müldür,363661,223,Fenerbahce,27,184,74,Defender,2026_27
+Jan Virgili,581683,124,Club Brugge,20,168,0,Forward,2026_27
+Florian Sotoca,274934,309,Lens,36,187,77,Forward,2026_27
+Stepán Chaloupek,499961,349,Slavia Prague,23,188,68,Defender,2026_27
+Fredrik Sjøvold,438195,439,Bodoe/Glimt,23,168,0,Defender,2026_27
+Ruben Aguilar,236546,309,Lens,33,172,70,Defender,2026_27
+Stas Pokatilov,135763,27893,Sabah FK,33,190,84,Goalkeeper,2026_27
+Milan Skriniar,302918,223,Fenerbahce,31,188,83,Defender,2026_27
+Gregor Kobel,336028,44,Borussia Dortmund,28,195,88,Goalkeeper,2026_27
+Héctor Bellerín,125211,54,Real Betis,31,178,74,Defender,2026_27
+Gonçalo Borges,424768,256,Feyenoord,25,184,72,Forward,2026_27
+David Jurásek,426258,349,Slavia Prague,26,183,77,Defender,2026_27
+Yehor Nazaryna,312812,1706,Shakhtar Donetsk,29,183,69,Midfielder,2026_27
+Kenan Bajric,113515,698,Slovan Bratislava,31,188,83,Defender,2026_27
+Luis Henrique,388567,75,Inter,24,181,85,Forward,2026_27
+Christos Tzolis,399296,13,Arsenal,24,179,70,Forward,2026_27
+Manu Koné,369570,84,Roma,25,185,80,Midfielder,2026_27
+Kristoffer Haugen,320438,447,Viking,32,188,77,Defender,2026_27
+Valentín Gómez,433286,54,Real Betis,23,180,76,Defender,2026_27
+Dmytro Riznyk,399834,1706,Shakhtar Donetsk,27,186,77,Goalkeeper,2026_27
+Mezian Mesloub,622003,309,Lens,17,180,0,Midfielder,2026_27
+Noa Lang,354283,276,Napoli,27,176,70,Forward,2026_27
+Isaque,521087,1706,Shakhtar Donetsk,19,0,0,Midfielder,2026_27
+Pape Gueye,399047,839,Villarreal,27,189,79,Midfielder,2026_27
+Gianluigi Donnarumma,262515,167,Manchester City,27,196,90,Goalkeeper,2026_27
+Leonardo Balerdi,362788,84,Roma,27,187,85,Defender,2026_27
+Ayoze Pérez,135366,839,Villarreal,33,178,66,Forward,2026_27
+Ismael Saibari,404776,37,Bayern Munich,25,185,81,Midfielder,2026_27
+Oguz Aydin,422929,223,Fenerbahce,26,183,76,Forward,2026_27
+Paulo Dybala,114863,84,Roma,32,177,75,Forward,2026_27
+Ademola Lookman,299451,63,Atletico Madrid,29,174,71,Forward,2026_27
+Jérémy Jacquet,468827,26,Liverpool,21,188,77,Defender,2026_27
+Marlon Gomes,468024,1706,Shakhtar Donetsk,22,182,70,Midfielder,2026_27
+Abdukodir Khusanov,493206,167,Manchester City,22,186,83,Defender,2026_27
+Paul Wanner,430703,129,PSV Eindhoven,20,185,75,Midfielder,2026_27
+Martim Fernandes,506630,297,FC Porto,20,181,69,Defender,2026_27
+Givairo Read,444719,256,Feyenoord,20,184,0,Defender,2026_27
+Luciano Valente,415927,256,Feyenoord,23,189,78,Midfielder,2026_27
+Rúben Dias,313171,167,Manchester City,29,187,86,Defender,2026_27
+Kojo Peprah Oppong,573388,223,Fenerbahce,22,185,77,Defender,2026_27
+Alexander Isak,299254,26,Liverpool,27,190,74,Forward,2026_27
+Marc Guéhi,374631,167,Manchester City,26,183,80,Defender,2026_27
+Zine,463353,842,AEK Athens,24,181,73,Forward,2026_27
+Orphé Mbina,470090,27893,Sabah FK,26,188,0,Forward,2026_27
+Milos Kerkez,424273,26,Liverpool,23,180,71,Defender,2026_27
+Joshua Zirkzee,383956,32,Manchester United,25,193,84,Forward,2026_27
+Sondre Auklend,395378,439,Bodoe/Glimt,23,0,0,Midfielder,2026_27
+Matty Cash,322043,24,Aston Villa,29,185,79,Defender,2026_27
+Iván Fresneda,444257,296,Sporting CP,22,181,77,Defender,2026_27
+Shea Lacey,563779,32,Manchester United,19,167,0,Forward,2026_27
+Djed Spence,362219,75,Inter,26,185,71,Defender,2026_27
+Josip Stanisic,413272,37,Bayern Munich,26,186,77,Defender,2026_27
+Riccardo Calafiori,386519,13,Arsenal,24,188,86,Defender,2026_27
+Marc Pubill,430148,63,Atletico Madrid,23,190,86,Defender,2026_27
+Wiktor Nowak,582333,349,Slavia Prague,22,187,71,Midfielder,2026_27
+Johnny Cardoso,379230,63,Atletico Madrid,25,186,78,Midfielder,2026_27
+Milán Vitális,499137,842,AEK Athens,24,0,0,Midfielder,2026_27
+Christoph Baumgartner,369979,7614,RB Leipzig,27,180,73,Midfielder,2026_27
+Gaoussou Diarra,568706,256,Feyenoord,23,183,70,Forward,2026_27
+Harold Moukoudi,279169,842,AEK Athens,28,191,96,Defender,2026_27
+Matheus Nunes,394933,167,Manchester City,28,183,78,Midfielder,2026_27
+Andrija Maksimovic,502775,7614,RB Leipzig,19,182,70,Midfielder,2026_27
+Henrik Bjørdal,128998,447,Viking,29,188,86,Midfielder,2026_27
+Ismail Jakobs,349699,294,Galatasaray,27,184,75,Defender,2026_27
+Lennart Karl,557706,37,Bayern Munich,18,168,67,Midfielder,2026_27
+Rasmus Højlund,439584,276,Napoli,23,191,86,Forward,2026_27
+Vedat Muriqi,254352,223,Fenerbahce,32,194,92,Forward,2026_27
+Alberto Costa,447233,297,FC Porto,23,186,78,Defender,2026_27
+Devyne Rensch,400165,84,Roma,23,181,75,Defender,2026_27
+Harry Maguire,99487,32,Manchester United,33,194,90,Defender,2026_27
+Max Finkgräfe,497562,7614,RB Leipzig,22,183,77,Defender,2026_27
+Pierluigi Gollini,240990,84,Roma,31,194,94,Goalkeeper,2026_27
+Senne Lammens,402184,32,Manchester United,24,193,88,Goalkeeper,2026_27
+Steve Solvet,453628,27893,Sabah FK,30,191,73,Defender,2026_27
+Pepê,338791,297,FC Porto,29,175,69,Forward,2026_27
+Petar Sucic,439534,75,Inter,23,183,68,Midfielder,2026_27
+George Bello,361402,365,LASK,24,173,75,Defender,2026_27
+John Stones,101374,75,Inter,32,188,80,Defender,2026_27
+Giuliano Simeone,422918,63,Atletico Madrid,23,173,75,Forward,2026_27
+Bilal El Khannouss,433572,41,VfB Stuttgart,22,180,70,Midfielder,2026_27
+Hákon Haraldsson,424252,607,Lille,23,178,73,Midfielder,2026_27
+Maurits Kjærgaard,424805,607,Lille,23,192,77,Midfielder,2026_27
+Georgios Vagiannidis,439734,296,Sporting CP,25,183,73,Defender,2026_27
+Junior Firpo,351252,54,Real Betis,30,184,78,Defender,2026_27
+Lucas Digne,89925,304,Paris Saint-Germain,33,178,74,Defender,2026_27
+Ridle Baku,356183,7614,RB Leipzig,28,176,72,Defender,2026_27
+Valerii Bondar,370248,1706,Shakhtar Donetsk,27,185,77,Defender,2026_27
+Andreas Helmersen,261339,439,Bodoe/Glimt,28,190,82,Forward,2026_27
+Assan Ouédraogo,487063,7614,RB Leipzig,20,191,84,Midfielder,2026_27
+Castello Lukeba,415172,7614,RB Leipzig,23,184,73,Defender,2026_27
+Josha Vagnoman,354241,41,VfB Stuttgart,25,190,90,Defender,2026_27
+Álex Baena,395242,63,Atletico Madrid,25,175,70,Midfielder,2026_27
+Gjivai Zechiël,489979,256,Feyenoord,22,171,67,Midfielder,2026_27
+Mathías Olivera,347178,276,Napoli,29,174,78,Defender,2026_27
+Nico O'Reilly,468847,167,Manchester City,21,193,77,Defender,2026_27
+Ramy Bensebaini,288892,44,Borussia Dortmund,31,187,82,Defender,2026_27
+Christoph Lang,423286,365,LASK,24,183,71,Forward,2026_27
+Pablo Rosario,329647,297,FC Porto,29,188,73,Midfielder,2026_27
+Tomás Vlcek,365943,349,Slavia Prague,25,182,73,Defender,2026_27
+Arild Østbø,38878,447,Viking,35,183,75,Goalkeeper,2026_27
+Flávio Gonçalves,597806,296,Sporting CP,19,176,69,Forward,2026_27
+Jean-Clair Todibo,361710,309,Lens,26,192,88,Defender,2026_27
+Yann Bisseck,349126,75,Inter,25,196,83,Defender,2026_27
+David Zima,404203,349,Slavia Prague,26,190,80,Defender,2026_27
+Lucas Torreira,248109,294,Galatasaray,30,166,65,Midfielder,2026_27
+Michal Skóras,401354,309,Lens,26,172,64,Forward,2026_27
+Mika Godts,462099,304,Paris Saint-Germain,21,176,70,Forward,2026_27
+Luiz Júnior,400826,839,Villarreal,25,192,87,Goalkeeper,2026_27
+Nazar Domchak,586627,349,Slavia Prague,19,0,0,Goalkeeper,2026_27
+Lukas Jungwirth,485281,365,LASK,22,193,0,Goalkeeper,2026_27
+Rafa Marín,430301,276,Napoli,24,191,83,Defender,2026_27
+Victor Froholdt,504208,297,FC Porto,20,187,73,Midfielder,2026_27
+Simen Kvia-Egeskog,418220,447,Viking,23,0,0,Midfielder,2026_27
+Tjark Ernst,432438,256,Feyenoord,23,193,87,Goalkeeper,2026_27
+Carlos Espí,516341,52,Real Madrid,21,194,90,Forward,2026_27
+Filipe Relvas,422207,842,AEK Athens,27,192,78,Defender,2026_27
+Álvaro Carreras,437583,52,Real Madrid,23,186,78,Defender,2026_27
+Curtis Jones,355354,75,Inter,25,185,78,Midfielder,2026_27
+Mubarak Suleiman,607572,349,Slavia Prague,19,0,0,Midfielder,2026_27
+Tyrone Mings,123167,24,Aston Villa,33,196,77,Defender,2026_27
+Félix Lemaréchal,426647,124,Club Brugge,23,180,73,Midfielder,2026_27
+Ibrahima Konaté,345957,52,Real Madrid,27,194,95,Defender,2026_27
+Javi López,395234,256,Feyenoord,24,184,80,Defender,2026_27
+Daniel Svensson,418584,44,Borussia Dortmund,24,183,72,Defender,2026_27
+Carlos Romero,468931,839,Villarreal,25,174,73,Defender,2026_27
+Nehuén Pérez,349178,297,FC Porto,26,185,75,Defender,2026_27
+Samuel Kozlovsky,452198,698,Slovan Bratislava,26,182,76,Defender,2026_27
+Hwang In-Beom,371030,297,FC Porto,30,177,70,Midfielder,2026_27
+Carney Chukwuemeka,410639,44,Borussia Dortmund,23,187,77,Midfielder,2026_27
+Andy Diouf,415415,75,Inter,23,187,82,Midfielder,2026_27
+Billy Gilmour,381255,276,Napoli,25,170,60,Midfielder,2026_27
+Sergi Cardona,448209,839,Villarreal,27,186,77,Defender,2026_27
+Andrés Andrade,397267,365,LASK,28,187,78,Defender,2026_27
+Kauã Elias,478297,1706,Shakhtar Donetsk,20,180,71,Forward,2026_27
+Benjamin André,43415,607,Lille,36,180,76,Midfielder,2026_27
+Odsonne Édouard,317504,309,Lens,28,187,83,Forward,2026_27
+Rafael Leão,349207,294,Galatasaray,27,188,80,Forward,2026_27
+Mateo Kovacic,93894,167,Manchester City,32,177,78,Midfielder,2026_27
+Fotis Ioannidis,418176,296,Sporting CP,26,187,83,Forward,2026_27
+Kyllian Antonio,541331,309,Lens,18,183,75,Defender,2026_27
+Tidiam Gomis,511411,7614,RB Leipzig,20,182,71,Forward,2026_27
+Joshua Kitolano,349199,439,Bodoe/Glimt,25,170,71,Midfielder,2026_27
+Rômulo,428330,7614,RB Leipzig,24,193,79,Forward,2026_27
+Joane Gadou,513664,44,Borussia Dortmund,19,194,75,Defender,2026_27
+Ngal'ayel Mukau,468938,607,Lille,22,186,79,Midfielder,2026_27
+Kaheem Parris,455761,27893,Sabah FK,26,177,69,Midfielder,2026_27
+Nabil Bentaleb,137521,607,Lille,31,187,76,Midfielder,2026_27
+Mason Mount,343346,32,Manchester United,27,181,76,Midfielder,2026_27
+Vitor Reis,478314,167,Manchester City,20,186,67,Defender,2026_27
+Zaidu Sanusi,381717,297,FC Porto,29,182,76,Defender,2026_27
+Alberto Brignoli,294165,842,AEK Athens,35,188,79,Goalkeeper,2026_27
+Cristhian Mosquera,425591,13,Arsenal,22,191,78,Defender,2026_27
+Thorgan Hazard,101537,309,Lens,33,175,71,Midfielder,2026_27
+Christian Nwachukwu,530841,27893,Sabah FK,20,0,0,Forward,2026_27
+Álvaro Valles,448208,54,Real Betis,29,190,78,Goalkeeper,2026_27
+Amadou Haidara,298837,309,Lens,28,175,72,Midfielder,2026_27
+Thijs Kraaijeveld,513345,256,Feyenoord,19,0,0,Midfielder,2026_27
+Grischa Prömel,278125,41,VfB Stuttgart,31,180,75,Midfielder,2026_27
+Andrey Santos,451236,32,Manchester United,22,180,75,Midfielder,2026_27
+Kervin Arriaga,433488,842,AEK Athens,28,191,77,Midfielder,2026_27
+Christopher Nkunku,300945,7614,RB Leipzig,28,177,75,Forward,2026_27
+Dorgeles Nene,444758,223,Fenerbahce,23,174,62,Forward,2026_27
+Suleiman Camara,448149,698,Slovan Bratislava,24,179,71,Forward,2026_27
+Tanguy Nianzou,382492,607,Lille,24,191,83,Defender,2026_27
+Denzel Dumfries,322153,52,Real Madrid,30,188,80,Defender,2026_27
+Trent Alexander-Arnold,318871,52,Real Madrid,28,175,67,Defender,2026_27
+Ezechiel Banzuzi,485929,7614,RB Leipzig,21,191,80,Midfielder,2026_27
+Hugo Siquet,405314,124,Club Brugge,24,180,70,Defender,2026_27
+Ian Maatsen,384134,24,Aston Villa,24,178,57,Defender,2026_27
+Alisson Santos,557549,276,Napoli,24,177,82,Forward,2026_27
+Lamare Bogarde,408946,24,Aston Villa,22,185,75,Midfielder,2026_27
+Niklas Fuglestad,532369,447,Viking,20,172,73,Forward,2026_27
+Santi Comesaña,362735,839,Villarreal,30,188,75,Midfielder,2026_27
+Joe Bell,395377,447,Viking,27,182,82,Midfielder,2026_27
+Joe Gomez,136451,26,Liverpool,29,188,80,Defender,2026_27
+Dennis Seimen,481953,41,VfB Stuttgart,20,190,89,Goalkeeper,2026_27
+Souza,549079,297,FC Porto,20,178,67,Defender,2026_27
+Rodrigo Riquelme,382631,54,Real Betis,26,173,66,Midfielder,2026_27
+Trevoh Chalobah,353292,1290,Como,27,190,75,Defender,2026_27
+Sem Steijn,361794,256,Feyenoord,24,173,61,Midfielder,2026_27
+Filip Kostic,105995,129,PSV Eindhoven,34,184,81,Midfielder,2026_27
+Giovanni Di Lorenzo,122469,276,Napoli,33,183,83,Defender,2026_27
+Oleh Ocheretko,427997,1706,Shakhtar Donetsk,23,181,75,Midfielder,2026_27
+Marc Bernal,534796,65,Barcelona,19,193,87,Midfielder,2026_27
+Ethan Nwaneri,456771,44,Borussia Dortmund,19,176,70,Midfielder,2026_27
+Vinícius Júnior,337782,52,Real Madrid,26,176,77,Forward,2026_27
+Vetle Auklend,510599,447,Viking,21,180,59,Defender,2026_27
+Mykola Matviienko,284817,1706,Shakhtar Donetsk,30,182,74,Defender,2026_27
+Romelu Lukaku,78498,223,Fenerbahce,33,190,103,Forward,2026_27
+Ricardo Pepi,377466,129,PSV Eindhoven,23,185,73,Forward,2026_27
+Dennis Man,329769,129,PSV Eindhoven,28,183,82,Forward,2026_27
+George Hemmings,576066,24,Aston Villa,19,182,0,Midfielder,2026_27
+Nathan Ngoy,414495,607,Lille,23,184,78,Defender,2026_27
+Romeo Vermant,476732,124,Club Brugge,22,181,74,Forward,2026_27
+Serge Gnabry,119501,37,Bayern Munich,31,176,77,Forward,2026_27
+Berke Özer,361843,607,Lille,26,191,73,Goalkeeper,2026_27
+Dilane Bakwa,402130,607,Lille,24,180,75,Forward,2026_27
+João Simões,540227,296,Sporting CP,19,176,73,Midfielder,2026_27
+Aleksandar Stankovic,459075,75,Inter,21,187,82,Midfielder,2026_27
+Kauã Prates,551822,44,Borussia Dortmund,18,183,77,Defender,2026_27
+Mamadou Diakhon,482831,124,Club Brugge,21,180,75,Forward,2026_27
+Gerard Moreno,97659,839,Villarreal,34,174,73,Forward,2026_27
+Kerem Aktürkoglu,402880,223,Fenerbahce,28,173,68,Forward,2026_27
+Nelson Deossa,432475,54,Real Betis,26,185,71,Midfielder,2026_27
+Tsuyoshi Watanabe,431258,256,Feyenoord,29,184,76,Defender,2026_27
+Leon Goretzka,115519,24,Aston Villa,31,189,82,Midfielder,2026_27
+Costantino Favasuli,446934,276,Napoli,22,178,0,Defender,2026_27
+Júnior Almeida,482526,27893,Sabah FK,26,189,77,Defender,2026_27
+Pedro Lima,445650,296,Sporting CP,23,184,76,Midfielder,2026_27
+Ryan Flamingo,444737,129,PSV Eindhoven,23,186,75,Defender,2026_27
+Ederson,121774,223,Fenerbahce,33,188,90,Goalkeeper,2026_27
+Mijat Gacinovic,300318,842,AEK Athens,31,175,67,Midfielder,2026_27
+Mojmír Chytil,464771,349,Slavia Prague,27,187,82,Forward,2026_27
+Giovani Lo Celso,303908,54,Real Betis,30,177,68,Midfielder,2026_27
+Tammy Abraham,317506,24,Aston Villa,29,194,80,Forward,2026_27
+Willi Orbán,104917,7614,RB Leipzig,34,186,87,Defender,2026_27
+Ulrik Saltnes,320981,439,Bodoe/Glimt,34,187,78,Midfielder,2026_27
+Barnabás Varga,476796,842,AEK Athens,32,181,74,Forward,2026_27
+Benjamin Pavard,259648,75,Inter,30,186,76,Defender,2026_27
+Ismail Yüksek,409291,223,Fenerbahce,27,183,75,Midfielder,2026_27
+Víctor Muñoz,548106,26,Liverpool,23,173,70,Forward,2026_27
+Tobias Moi,527104,447,Viking,20,165,69,Midfielder,2026_27
+Kyriani Sabbe,459256,124,Club Brugge,21,176,68,Defender,2026_27
+Nélson Semedo,296363,223,Fenerbahce,32,179,66,Defender,2026_27
+Alexander Sørloth,302497,63,Atletico Madrid,30,195,94,Forward,2026_27
+Carlos Baleba,436048,32,Manchester United,22,179,73,Midfielder,2026_27
+Levent Mercan,381621,223,Fenerbahce,25,176,69,Defender,2026_27
+André Silva,299460,297,FC Porto,31,185,84,Forward,2026_27
+Franjo Ivanovic,499993,309,Lens,23,185,88,Forward,2026_27
+Lesley Ugochukwu,404616,294,Galatasaray,22,190,72,Midfielder,2026_27
+Nathaniel Brown,445354,37,Bayern Munich,23,176,67,Defender,2026_27
+Matthieu Udol,286443,309,Lens,30,178,79,Defender,2026_27
+Samuele Ricci,372509,1290,Como,25,181,72,Midfielder,2026_27
+Jesse Derry,609224,296,Sporting CP,19,188,80,Forward,2026_27
+Facundo Bernal,512611,54,Real Betis,23,189,80,Midfielder,2026_27
+Saud Abdulhamid,457103,309,Lens,27,172,74,Defender,2026_27
+Evan Ndicka,323450,84,Roma,27,192,85,Defender,2026_27
+Yacine Titraoui,457785,309,Lens,23,170,70,Midfielder,2026_27
+Pau Navarro,537235,839,Villarreal,21,185,72,Defender,2026_27
+Alex Freeman,440159,839,Villarreal,22,188,78,Defender,2026_27
+Amin Cosic,615559,447,Viking,21,0,0,Forward,2026_27
+Harry Amass,470680,32,Manchester United,19,181,71,Defender,2026_27
+Jakob Hansen,532959,447,Viking,21,175,62,Midfielder,2026_27
+Jesper Daland,395417,447,Viking,26,175,71,Defender,2026_27
+Noah Fernandez,532301,129,PSV Eindhoven,18,169,0,Midfielder,2026_27
+Viljar Vevatne,321076,447,Viking,31,183,73,Defender,2026_27
+Du Queiroz,418966,27893,Sabah FK,26,171,74,Midfielder,2026_27
+Nacho Ferri,486738,256,Feyenoord,22,192,80,Forward,2026_27
+Nathan Aké,122945,223,Fenerbahce,31,180,84,Defender,2026_27
+Aleksandar Popovic,444325,698,Slovan Bratislava,27,190,0,Goalkeeper,2026_27
+Ayoni Santos,566827,129,PSV Eindhoven,21,166,65,Midfielder,2026_27
+Gabriel Sara,349218,294,Galatasaray,27,176,76,Midfielder,2026_27
+Henrik Heggheim,395742,447,Viking,25,189,77,Defender,2026_27
+Ivan Schranz,399384,349,Slavia Prague,33,185,75,Forward,2026_27
+Renato Nhaga,558471,294,Galatasaray,19,176,66,Midfielder,2026_27
+Beraldo,440085,304,Paris Saint-Germain,22,186,78,Defender,2026_27
+Ivan Smolcic,531127,1290,Como,26,181,78,Defender,2026_27
+Charles Vanhoutte,400142,256,Feyenoord,28,182,76,Midfielder,2026_27
+Jules Koundé,301019,65,Barcelona,27,181,84,Defender,2026_27
+Leo Hofstädter,639793,698,Slovan Bratislava,17,0,0,Midfielder,2026_27
+Warren Zaïre-Emery,444679,304,Paris Saint-Germain,20,178,68,Midfielder,2026_27
+Ole Didrik Blomberg,402884,439,Bodoe/Glimt,26,177,71,Midfielder,2026_27
+Virgil van Dijk,95408,26,Liverpool,35,195,92,Defender,2026_27
+Ismaëlo Ganiou,456795,309,Lens,21,191,80,Defender,2026_27
+Neil El Aynaoui,486734,7614,RB Leipzig,25,185,80,Midfielder,2026_27
+Alisson Becker,114147,26,Liverpool,34,193,91,Goalkeeper,2026_27
+Rodrigo Mendoza,463938,63,Atletico Madrid,21,182,72,Midfielder,2026_27
+Fabian Bredlow,142529,41,VfB Stuttgart,31,190,87,Goalkeeper,2026_27
+Leo Sauer,468119,41,VfB Stuttgart,20,184,74,Forward,2026_27
+Abdulla Xaybulayev,435062,27893,Sabah FK,25,174,0,Midfielder,2026_27
+David Neres,326505,276,Napoli,29,176,66,Forward,2026_27
+Noussair Mazraoui,349932,32,Manchester United,28,183,79,Defender,2026_27
+Frenkie de Jong,279423,65,Barcelona,29,181,74,Midfielder,2026_27
+Koke,80764,63,Atletico Madrid,34,176,77,Midfielder,2026_27
+Maximilian Beier,387125,44,Borussia Dortmund,24,183,72,Forward,2026_27
+Frank Anguissa,349561,276,Napoli,30,184,78,Midfielder,2026_27
+Diego Llorente,123232,54,Real Betis,33,186,75,Defender,2026_27
+Quentin Ndjantou,560493,304,Paris Saint-Germain,19,182,84,Forward,2026_27
+Wilfried Singo,371063,294,Galatasaray,25,190,80,Defender,2026_27
+Ayden Heaven,517341,32,Manchester United,20,189,77,Defender,2026_27
+Oskar Pietuszewski,533583,297,FC Porto,18,179,60,Forward,2026_27
+Bartug Elmaz,408437,223,Fenerbahce,23,179,72,Midfielder,2026_27
+Max Dowman,571994,13,Arsenal,16,183,73,Forward,2026_27
+Kevin Wimmer,101550,698,Slovan Bratislava,33,187,85,Defender,2026_27
+Ameen Al-Dakhil,419917,41,VfB Stuttgart,24,188,81,Defender,2026_27
+Dzenan Pejcinovic,444298,41,VfB Stuttgart,21,188,78,Forward,2026_27
+Lee Kang-In,367780,63,Atletico Madrid,25,173,66,Midfielder,2026_27
+Daniel Elfadli,442403,365,LASK,29,188,78,Midfielder,2026_27
+Newerton,478838,1706,Shakhtar Donetsk,21,167,59,Midfielder,2026_27
+Ola Brynhildsen,335699,439,Bodoe/Glimt,27,175,70,Forward,2026_27
+Alejandro Garnacho,437022,24,Aston Villa,22,180,73,Forward,2026_27
+Amir Bouhamdi,631386,129,PSV Eindhoven,18,0,0,Forward,2026_27
+Mika Mármol,430511,256,Feyenoord,25,181,70,Defender,2026_27
+Nikolas Nartey,349125,41,VfB Stuttgart,26,187,82,Midfielder,2026_27
+Renato Veiga,434077,839,Villarreal,23,188,88,Defender,2026_27
+Gaëtan Perrin,301326,607,Lille,30,169,63,Forward,2026_27
+Hiroki Ito,422717,37,Bayern Munich,27,188,84,Defender,2026_27
+Seko Fofana,254562,297,FC Porto,31,185,83,Midfielder,2026_27
+Peter Pokorny,424529,698,Slovan Bratislava,25,183,74,Midfielder,2026_27
+Kim Min-Jae,370912,37,Bayern Munich,29,190,81,Defender,2026_27
+Aurélien Tchouaméni,353423,52,Real Madrid,26,187,81,Midfielder,2026_27
+Basar Önal,532237,607,Lille,22,173,0,Forward,2026_27
+Obed Vargas,419580,63,Atletico Madrid,21,175,68,Midfielder,2026_27
+Xander Severina,411954,27893,Sabah FK,25,185,77,Midfielder,2026_27
+Eren Elmali,373036,294,Galatasaray,26,181,77,Defender,2026_27
+Juan Foyth,335107,839,Villarreal,28,187,83,Defender,2026_27
+Gavi,422937,65,Barcelona,22,174,69,Midfielder,2026_27
+Toumani Diakité,631473,349,Slavia Prague,20,0,0,Midfielder,2026_27
+Alasana Yirajang,567964,698,Slovan Bratislava,21,0,0,Midfielder,2026_27
+Jeremiah St. Juste,259929,256,Feyenoord,30,186,76,Defender,2026_27
+Alberto Moleiro,448211,839,Villarreal,23,171,67,Midfielder,2026_27
+Veljko Simic,132038,27893,Sabah FK,31,180,70,Forward,2026_27
+Lukas Klostermann,143600,7614,RB Leipzig,30,187,88,Defender,2026_27
+Tigran Barseghyan,203838,698,Slovan Bratislava,33,179,0,Midfielder,2026_27
+Leroy Sané,144711,294,Galatasaray,30,183,80,Forward,2026_27
+Osame Sahraoui,366886,607,Lille,25,171,65,Forward,2026_27
+Emanuele Lulli,578592,84,Roma,19,184,0,Defender,2026_27
+Gianluca Mancini,244804,84,Roma,30,190,77,Defender,2026_27
+Giovane,436627,276,Napoli,22,183,84,Forward,2026_27
+Roman Cerepkai,444188,698,Slovan Bratislava,24,0,0,Forward,2026_27
+Olivier Giroud,24444,607,Lille,40,193,91,Forward,2026_27
+Lassina Traoré,373291,1706,Shakhtar Donetsk,25,182,90,Forward,2026_27
+Jerayno Schaken,604803,256,Feyenoord,17,0,0,Midfielder,2026_27
+Alen Mustafic,421777,698,Slovan Bratislava,27,185,78,Midfielder,2026_27
+Álvaro Fidalgo,452407,54,Real Betis,29,174,68,Midfielder,2026_27
+Jonas Urbig,423491,37,Bayern Munich,23,189,83,Goalkeeper,2026_27
+Salvador Blopa,597804,296,Sporting CP,19,185,69,Defender,2026_27
+Nicolas Seiwald,418587,7614,RB Leipzig,25,180,80,Midfielder,2026_27
+Nicolas Pepe,239872,839,Villarreal,31,183,73,Forward,2026_27
+Romain Perraud,331466,607,Lille,29,173,68,Defender,2026_27
+Mattéo Guendouzi,328983,223,Fenerbahce,27,185,68,Midfielder,2026_27
+Alberto Dossena,343496,1290,Como,28,195,85,Defender,2026_27
+Benoît Badiashile,365406,276,Napoli,25,194,75,Defender,2026_27
+Kaden Braithwaite,540462,167,Manchester City,18,194,75,Defender,2026_27
+Mats Deijl,422633,256,Feyenoord,29,181,72,Defender,2026_27
+Sacha Boey,372280,37,Bayern Munich,26,178,70,Defender,2026_27
+Aleksey Isayev,376859,27893,Sabah FK,31,177,62,Midfielder,2026_27
+Junior Kadile,432217,309,Lens,23,183,82,Forward,2026_27
+Alan Varela,406347,297,FC Porto,25,177,73,Midfielder,2026_27
+Jonathan David,383855,63,Atletico Madrid,26,178,81,Forward,2026_27
+Lorenzo Lucca,424819,276,Napoli,26,201,80,Forward,2026_27
+Villads Nielsen,521876,439,Bodoe/Glimt,21,0,0,Defender,2026_27
+Isak Määttä,395826,439,Bodoe/Glimt,25,188,72,Defender,2026_27
+Borja Sainz,381714,297,FC Porto,25,178,75,Forward,2026_27
+Antonio Vergara,429529,276,Napoli,23,182,70,Midfielder,2026_27
+Bara Sapoko Ndiaye,605422,37,Bayern Munich,18,180,78,Midfielder,2026_27
+Essien Bassey,491387,447,Viking,20,0,0,Defender,2026_27
+Zeno Debast,410633,296,Sporting CP,23,191,75,Defender,2026_27
+Ilkay Gündogan,77464,294,Galatasaray,36,180,80,Midfielder,2026_27
+Jakub Markovic,383684,349,Slavia Prague,25,187,79,Goalkeeper,2026_27
+Oleksandr Zubkov,284560,842,AEK Athens,30,182,78,Midfielder,2026_27
+Cheveyo Tsawa,556477,124,Club Brugge,19,183,75,Midfielder,2026_27
+James McConnell,492375,26,Liverpool,22,175,65,Midfielder,2026_27
+William Gomes,509471,297,FC Porto,20,172,64,Forward,2026_27
+Morten Hjulmand,403647,63,Atletico Madrid,27,185,77,Midfielder,2026_27
+Lucas Ferreira,521271,1706,Shakhtar Donetsk,20,180,74,Midfielder,2026_27
+Deniz Gül,528450,294,Galatasaray,22,190,82,Forward,2026_27
+Luca Meirelles,549084,1706,Shakhtar Donetsk,19,0,0,Forward,2026_27
+Bruninho,605469,1706,Shakhtar Donetsk,18,0,0,Midfielder,2026_27
+Joel Mvuka,422923,439,Bodoe/Glimt,23,176,66,Midfielder,2026_27
+João Mário,125476,842,AEK Athens,33,179,73,Midfielder,2026_27
+Mikkel Hansen,551858,129,PSV Eindhoven,17,0,0,Forward,2026_27
+Sam Beukema,422739,276,Napoli,27,188,77,Defender,2026_27
+Alexej Maros,544998,698,Slovan Bratislava,21,0,0,Midfielder,2026_27
+Milan Robberechts,436591,124,Club Brugge,22,172,60,Forward,2026_27
+Shaqueel van Persie,601837,256,Feyenoord,19,0,0,Forward,2026_27
+Tiago Tomás,395850,41,VfB Stuttgart,24,180,69,Forward,2026_27
+Alejandro Balde,422938,65,Barcelona,23,177,76,Defender,2026_27
+Alessandro Schöpf,146634,365,LASK,32,178,74,Midfielder,2026_27
+Luke Chambers,444539,26,Liverpool,22,181,0,Defender,2026_27
+Vanja Milinkovic-Savic,149474,276,Napoli,29,202,96,Goalkeeper,2026_27
+Nael Kane,641658,365,LASK,20,189,0,Midfielder,2026_27
+Xayal Aliyev,505204,27893,Sabah FK,22,0,0,Midfielder,2026_27
+Maxima Goffi,575106,607,Lille,18,184,0,Defender,2026_27
+Stanislav Lobotka,111892,276,Napoli,31,168,68,Midfielder,2026_27
+Konstantinos Koulierakis,457282,84,Roma,22,188,78,Defender,2026_27
+Rocco Reitz,401014,7614,RB Leipzig,24,176,75,Midfielder,2026_27
+Kaan Kairinen,202261,842,AEK Athens,27,186,70,Midfielder,2026_27
+Andraz Sporar,114947,698,Slovan Bratislava,32,186,82,Forward,2026_27
+Tobias van den Elshout,552274,256,Feyenoord,19,188,0,Midfielder,2026_27
+Ethan Mbappé,468859,607,Lille,19,180,70,Midfielder,2026_27
+Souleymane Sagnan,554952,309,Lens,21,187,77,Defender,2026_27
+Svetozar Markovic,353208,698,Slovan Bratislava,26,0,0,Defender,2026_27
+Benjamin Henrichs,296769,7614,RB Leipzig,29,183,79,Defender,2026_27
+Péter Gulácsi,67369,839,Villarreal,36,193,86,Goalkeeper,2026_27
+Cristian Martínez,318250,698,Slovan Bratislava,29,170,72,Midfielder,2026_27
+Atakan Karazor,347884,41,VfB Stuttgart,30,191,76,Midfielder,2026_27
+Michaël Cuisance,344198,309,Lens,27,181,74,Midfielder,2026_27
+Santiago Castro,421081,84,Roma,22,178,86,Forward,2026_27
+Sahmkou Camara,469722,698,Slovan Bratislava,23,193,81,Defender,2026_27
+Artur Gajdos,484636,698,Slovan Bratislava,22,178,0,Midfielder,2026_27
+Dmytro Kryskiv,424607,1706,Shakhtar Donetsk,26,180,67,Midfielder,2026_27
+Marc Guiu,483208,7614,RB Leipzig,20,187,82,Forward,2026_27
+Robin Le Normand,367008,63,Atletico Madrid,30,187,80,Defender,2026_27
+Sandro Cruz,437686,698,Slovan Bratislava,25,182,77,Defender,2026_27
+José Antonio Morante,584515,54,Real Betis,19,0,0,Forward,2026_27
+Mikulás Konecny,485298,349,Slavia Prague,20,0,0,Defender,2026_27
+Alassane Diatta,546651,839,Villarreal,21,190,80,Midfielder,2026_27
+Nino Marcelli,485514,698,Slovan Bratislava,21,178,0,Midfielder,2026_27
+Rahman Dasdamirov,564937,27893,Sabah FK,27,0,0,Defender,2026_27
+Matthijs de Ligt,320374,32,Manchester United,27,187,89,Defender,2026_27
+César Blackman,401721,698,Slovan Bratislava,28,174,77,Defender,2026_27
+Odin Bjørtuft,354608,439,Bodoe/Glimt,27,0,0,Defender,2026_27
+Carlos Maciá,603190,839,Villarreal,18,194,78,Midfielder,2026_27
+Samson Baidoo,454321,309,Lens,22,190,86,Defender,2026_27
+Francisco Moura,401060,297,FC Porto,27,181,76,Defender,2026_27
+Marcus Rashford,300299,32,Manchester United,29,188,80,Forward,2026_27
+Robert Sánchez,362151,1290,Como,28,197,90,Goalkeeper,2026_27
+Julian Faye Lund,321084,439,Bodoe/Glimt,27,186,80,Goalkeeper,2026_27
+Rahim Ibrahim,553365,698,Slovan Bratislava,25,186,0,Midfielder,2026_27
+Tomás Chory,339647,349,Slavia Prague,31,199,100,Forward,2026_27
+Robin Risser,444597,309,Lens,21,193,84,Goalkeeper,2026_27
+Devis Vásquez,445732,84,Roma,28,195,93,Goalkeeper,2026_27
+Samuele Inácio,565461,44,Borussia Dortmund,18,180,64,Forward,2026_27
