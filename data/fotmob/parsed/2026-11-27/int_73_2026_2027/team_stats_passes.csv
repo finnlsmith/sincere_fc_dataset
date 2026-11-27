@@ -1,0 +1,811 @@
+match_id,match_date,match_round,league_name,home_team,home_team_id,away_team,away_team_id,stat,home,away
+6112242,2026-11-05T20:00:00.000Z,4,Europa League,Bayer Leverkusen,8178,Marseille,8592,Passes,702,522
+6112242,2026-11-05T20:00:00.000Z,4,Europa League,Bayer Leverkusen,8178,Marseille,8592,Accurate passes,626 (89%),458 (88%)
+6112242,2026-11-05T20:00:00.000Z,4,Europa League,Bayer Leverkusen,8178,Marseille,8592,Own half,296,295
+6112242,2026-11-05T20:00:00.000Z,4,Europa League,Bayer Leverkusen,8178,Marseille,8592,Opposition half,330,163
+6112242,2026-11-05T20:00:00.000Z,4,Europa League,Bayer Leverkusen,8178,Marseille,8592,Accurate long balls,24 (52%),19 (37%)
+6112242,2026-11-05T20:00:00.000Z,4,Europa League,Bayer Leverkusen,8178,Marseille,8592,Accurate crosses,7 (26%),1 (25%)
+6112242,2026-11-05T20:00:00.000Z,4,Europa League,Bayer Leverkusen,8178,Marseille,8592,Throws,18,13
+6112242,2026-11-05T20:00:00.000Z,4,Europa League,Bayer Leverkusen,8178,Marseille,8592,Touches in opposition box,27,15
+6112242,2026-11-05T20:00:00.000Z,4,Europa League,Bayer Leverkusen,8178,Marseille,8592,Offsides,0,0
+6112244,2026-09-16T19:00:00.000Z,1,Europa League,Bayer Leverkusen,8178,NK Celje,4622,Passes,621,499
+6112244,2026-09-16T19:00:00.000Z,1,Europa League,Bayer Leverkusen,8178,NK Celje,4622,Accurate passes,545 (88%),440 (88%)
+6112244,2026-09-16T19:00:00.000Z,1,Europa League,Bayer Leverkusen,8178,NK Celje,4622,Own half,272,259
+6112244,2026-09-16T19:00:00.000Z,1,Europa League,Bayer Leverkusen,8178,NK Celje,4622,Opposition half,273,181
+6112244,2026-09-16T19:00:00.000Z,1,Europa League,Bayer Leverkusen,8178,NK Celje,4622,Accurate long balls,25 (54%),27 (60%)
+6112244,2026-09-16T19:00:00.000Z,1,Europa League,Bayer Leverkusen,8178,NK Celje,4622,Accurate crosses,8 (32%),2 (20%)
+6112244,2026-09-16T19:00:00.000Z,1,Europa League,Bayer Leverkusen,8178,NK Celje,4622,Throws,25,9
+6112244,2026-09-16T19:00:00.000Z,1,Europa League,Bayer Leverkusen,8178,NK Celje,4622,Touches in opposition box,29,9
+6112244,2026-09-16T19:00:00.000Z,1,Europa League,Bayer Leverkusen,8178,NK Celje,4622,Offsides,2,1
+6112247,2026-10-15T19:00:00.000Z,2,Europa League,Benfica,9772,Celtic,9925,Passes,576,509
+6112247,2026-10-15T19:00:00.000Z,2,Europa League,Benfica,9772,Celtic,9925,Accurate passes,526 (91%),455 (89%)
+6112247,2026-10-15T19:00:00.000Z,2,Europa League,Benfica,9772,Celtic,9925,Own half,212,288
+6112247,2026-10-15T19:00:00.000Z,2,Europa League,Benfica,9772,Celtic,9925,Opposition half,314,167
+6112247,2026-10-15T19:00:00.000Z,2,Europa League,Benfica,9772,Celtic,9925,Accurate long balls,29 (71%),13 (39%)
+6112247,2026-10-15T19:00:00.000Z,2,Europa League,Benfica,9772,Celtic,9925,Accurate crosses,5 (38%),3 (25%)
+6112247,2026-10-15T19:00:00.000Z,2,Europa League,Benfica,9772,Celtic,9925,Throws,10,11
+6112247,2026-10-15T19:00:00.000Z,2,Europa League,Benfica,9772,Celtic,9925,Touches in opposition box,46,16
+6112247,2026-10-15T19:00:00.000Z,2,Europa League,Benfica,9772,Celtic,9925,Offsides,2,2
+6112248,2026-11-05T20:00:00.000Z,4,Europa League,Benfica,9772,Lech Poznań,2182,Passes,518,398
+6112248,2026-11-05T20:00:00.000Z,4,Europa League,Benfica,9772,Lech Poznań,2182,Accurate passes,456 (88%),320 (80%)
+6112248,2026-11-05T20:00:00.000Z,4,Europa League,Benfica,9772,Lech Poznań,2182,Own half,235,219
+6112248,2026-11-05T20:00:00.000Z,4,Europa League,Benfica,9772,Lech Poznań,2182,Opposition half,221,101
+6112248,2026-11-05T20:00:00.000Z,4,Europa League,Benfica,9772,Lech Poznań,2182,Accurate long balls,25 (60%),19 (39%)
+6112248,2026-11-05T20:00:00.000Z,4,Europa League,Benfica,9772,Lech Poznań,2182,Accurate crosses,2 (11%),1 (9%)
+6112248,2026-11-05T20:00:00.000Z,4,Europa League,Benfica,9772,Lech Poznań,2182,Throws,11,15
+6112248,2026-11-05T20:00:00.000Z,4,Europa League,Benfica,9772,Lech Poznań,2182,Touches in opposition box,49,17
+6112248,2026-11-05T20:00:00.000Z,4,Europa League,Benfica,9772,Lech Poznań,2182,Offsides,1,3
+6112251,2026-10-22T16:45:00.000Z,3,Europa League,Juventus,9885,Rennes,9851,Passes,509,451
+6112251,2026-10-22T16:45:00.000Z,3,Europa League,Juventus,9885,Rennes,9851,Accurate passes,442 (87%),380 (84%)
+6112251,2026-10-22T16:45:00.000Z,3,Europa League,Juventus,9885,Rennes,9851,Own half,185,202
+6112251,2026-10-22T16:45:00.000Z,3,Europa League,Juventus,9885,Rennes,9851,Opposition half,257,178
+6112251,2026-10-22T16:45:00.000Z,3,Europa League,Juventus,9885,Rennes,9851,Accurate long balls,31 (67%),19 (39%)
+6112251,2026-10-22T16:45:00.000Z,3,Europa League,Juventus,9885,Rennes,9851,Accurate crosses,7 (26%),6 (46%)
+6112251,2026-10-22T16:45:00.000Z,3,Europa League,Juventus,9885,Rennes,9851,Throws,20,14
+6112251,2026-10-22T16:45:00.000Z,3,Europa League,Juventus,9885,Rennes,9851,Touches in opposition box,30,23
+6112251,2026-10-22T16:45:00.000Z,3,Europa League,Juventus,9885,Rennes,9851,Offsides,3,0
+6112252,2026-11-26T20:00:00.000Z,5,Europa League,Juventus,9885,Omonia Nicosia,8044,Passes,619,410
+6112252,2026-11-26T20:00:00.000Z,5,Europa League,Juventus,9885,Omonia Nicosia,8044,Accurate passes,570 (92%),351 (86%)
+6112252,2026-11-26T20:00:00.000Z,5,Europa League,Juventus,9885,Omonia Nicosia,8044,Own half,217,213
+6112252,2026-11-26T20:00:00.000Z,5,Europa League,Juventus,9885,Omonia Nicosia,8044,Opposition half,353,138
+6112252,2026-11-26T20:00:00.000Z,5,Europa League,Juventus,9885,Omonia Nicosia,8044,Accurate long balls,28 (61%),23 (58%)
+6112252,2026-11-26T20:00:00.000Z,5,Europa League,Juventus,9885,Omonia Nicosia,8044,Accurate crosses,2 (12%),3 (27%)
+6112252,2026-11-26T20:00:00.000Z,5,Europa League,Juventus,9885,Omonia Nicosia,8044,Throws,16,13
+6112252,2026-11-26T20:00:00.000Z,5,Europa League,Juventus,9885,Omonia Nicosia,8044,Touches in opposition box,36,16
+6112252,2026-11-26T20:00:00.000Z,5,Europa League,Juventus,9885,Omonia Nicosia,8044,Offsides,2,0
+6112253,2026-09-17T19:00:00.000Z,1,Europa League,Juventus,9885,NEC Nijmegen,8464,Passes,499,550
+6112253,2026-09-17T19:00:00.000Z,1,Europa League,Juventus,9885,NEC Nijmegen,8464,Accurate passes,446 (89%),495 (90%)
+6112253,2026-09-17T19:00:00.000Z,1,Europa League,Juventus,9885,NEC Nijmegen,8464,Own half,311,274
+6112253,2026-09-17T19:00:00.000Z,1,Europa League,Juventus,9885,NEC Nijmegen,8464,Opposition half,135,221
+6112253,2026-09-17T19:00:00.000Z,1,Europa League,Juventus,9885,NEC Nijmegen,8464,Accurate long balls,35 (64%),19 (51%)
+6112253,2026-09-17T19:00:00.000Z,1,Europa League,Juventus,9885,NEC Nijmegen,8464,Accurate crosses,3 (50%),3 (60%)
+6112253,2026-09-17T19:00:00.000Z,1,Europa League,Juventus,9885,NEC Nijmegen,8464,Throws,12,11
+6112253,2026-09-17T19:00:00.000Z,1,Europa League,Juventus,9885,NEC Nijmegen,8464,Touches in opposition box,20,13
+6112253,2026-09-17T19:00:00.000Z,1,Europa League,Juventus,9885,NEC Nijmegen,8464,Offsides,1,0
+6112254,2026-09-16T19:00:00.000Z,1,Europa League,Milan,8564,Benfica,9772,Passes,570,381
+6112254,2026-09-16T19:00:00.000Z,1,Europa League,Milan,8564,Benfica,9772,Accurate passes,521 (91%),324 (85%)
+6112254,2026-09-16T19:00:00.000Z,1,Europa League,Milan,8564,Benfica,9772,Own half,212,169
+6112254,2026-09-16T19:00:00.000Z,1,Europa League,Milan,8564,Benfica,9772,Opposition half,309,155
+6112254,2026-09-16T19:00:00.000Z,1,Europa League,Milan,8564,Benfica,9772,Accurate long balls,13 (50%),39 (62%)
+6112254,2026-09-16T19:00:00.000Z,1,Europa League,Milan,8564,Benfica,9772,Accurate crosses,10 (42%),1 (25%)
+6112254,2026-09-16T19:00:00.000Z,1,Europa League,Milan,8564,Benfica,9772,Throws,13,5
+6112254,2026-09-16T19:00:00.000Z,1,Europa League,Milan,8564,Benfica,9772,Touches in opposition box,40,17
+6112254,2026-09-16T19:00:00.000Z,1,Europa League,Milan,8564,Benfica,9772,Offsides,0,3
+6112255,2026-11-05T17:45:00.000Z,4,Europa League,Milan,8564,Ferencváros,8222,Passes,672,288
+6112255,2026-11-05T17:45:00.000Z,4,Europa League,Milan,8564,Ferencváros,8222,Accurate passes,591 (88%),205 (71%)
+6112255,2026-11-05T17:45:00.000Z,4,Europa League,Milan,8564,Ferencváros,8222,Own half,295,81
+6112255,2026-11-05T17:45:00.000Z,4,Europa League,Milan,8564,Ferencváros,8222,Opposition half,296,124
+6112255,2026-11-05T17:45:00.000Z,4,Europa League,Milan,8564,Ferencváros,8222,Accurate long balls,28 (52%),13 (30%)
+6112255,2026-11-05T17:45:00.000Z,4,Europa League,Milan,8564,Ferencváros,8222,Accurate crosses,8 (29%),1 (8%)
+6112255,2026-11-05T17:45:00.000Z,4,Europa League,Milan,8564,Ferencváros,8222,Throws,26,13
+6112255,2026-11-05T17:45:00.000Z,4,Europa League,Milan,8564,Ferencváros,8222,Touches in opposition box,26,22
+6112255,2026-11-05T17:45:00.000Z,4,Europa League,Milan,8564,Ferencváros,8222,Offsides,1,1
+6112260,2026-10-15T16:45:00.000Z,2,Europa League,Lyon,9748,Crystal Palace,9826,Passes,491,488
+6112260,2026-10-15T16:45:00.000Z,2,Europa League,Lyon,9748,Crystal Palace,9826,Accurate passes,425 (87%),416 (85%)
+6112260,2026-10-15T16:45:00.000Z,2,Europa League,Lyon,9748,Crystal Palace,9826,Own half,270,211
+6112260,2026-10-15T16:45:00.000Z,2,Europa League,Lyon,9748,Crystal Palace,9826,Opposition half,155,205
+6112260,2026-10-15T16:45:00.000Z,2,Europa League,Lyon,9748,Crystal Palace,9826,Accurate long balls,26 (57%),18 (53%)
+6112260,2026-10-15T16:45:00.000Z,2,Europa League,Lyon,9748,Crystal Palace,9826,Accurate crosses,2 (20%),4 (27%)
+6112260,2026-10-15T16:45:00.000Z,2,Europa League,Lyon,9748,Crystal Palace,9826,Throws,14,17
+6112260,2026-10-15T16:45:00.000Z,2,Europa League,Lyon,9748,Crystal Palace,9826,Touches in opposition box,20,29
+6112260,2026-10-15T16:45:00.000Z,2,Europa League,Lyon,9748,Crystal Palace,9826,Offsides,0,1
+6112261,2026-11-26T20:00:00.000Z,5,Europa League,Lyon,9748,Lillestrøm,8476,Passes,588,339
+6112261,2026-11-26T20:00:00.000Z,5,Europa League,Lyon,9748,Lillestrøm,8476,Accurate passes,533 (91%),257 (76%)
+6112261,2026-11-26T20:00:00.000Z,5,Europa League,Lyon,9748,Lillestrøm,8476,Own half,222,150
+6112261,2026-11-26T20:00:00.000Z,5,Europa League,Lyon,9748,Lillestrøm,8476,Opposition half,311,107
+6112261,2026-11-26T20:00:00.000Z,5,Europa League,Lyon,9748,Lillestrøm,8476,Accurate long balls,19 (58%),17 (30%)
+6112261,2026-11-26T20:00:00.000Z,5,Europa League,Lyon,9748,Lillestrøm,8476,Accurate crosses,4 (18%),3 (30%)
+6112261,2026-11-26T20:00:00.000Z,5,Europa League,Lyon,9748,Lillestrøm,8476,Throws,18,14
+6112261,2026-11-26T20:00:00.000Z,5,Europa League,Lyon,9748,Lillestrøm,8476,Touches in opposition box,46,20
+6112261,2026-11-26T20:00:00.000Z,5,Europa League,Lyon,9748,Lillestrøm,8476,Offsides,0,1
+6112262,2026-11-05T20:00:00.000Z,4,Europa League,AZ Alkmaar,10229,Juventus,9885,Passes,582,453
+6112262,2026-11-05T20:00:00.000Z,4,Europa League,AZ Alkmaar,10229,Juventus,9885,Accurate passes,523 (90%),378 (83%)
+6112262,2026-11-05T20:00:00.000Z,4,Europa League,AZ Alkmaar,10229,Juventus,9885,Own half,268,202
+6112262,2026-11-05T20:00:00.000Z,4,Europa League,AZ Alkmaar,10229,Juventus,9885,Opposition half,255,176
+6112262,2026-11-05T20:00:00.000Z,4,Europa League,AZ Alkmaar,10229,Juventus,9885,Accurate long balls,24 (62%),27 (52%)
+6112262,2026-11-05T20:00:00.000Z,4,Europa League,AZ Alkmaar,10229,Juventus,9885,Accurate crosses,3 (21%),1 (10%)
+6112262,2026-11-05T20:00:00.000Z,4,Europa League,AZ Alkmaar,10229,Juventus,9885,Throws,13,15
+6112262,2026-11-05T20:00:00.000Z,4,Europa League,AZ Alkmaar,10229,Juventus,9885,Touches in opposition box,32,16
+6112262,2026-11-05T20:00:00.000Z,4,Europa League,AZ Alkmaar,10229,Juventus,9885,Offsides,3,0
+6112265,2026-10-15T16:45:00.000Z,2,Europa League,AZ Alkmaar,10229,Hapoel Beer Sheva,9754,Passes,589,401
+6112265,2026-10-15T16:45:00.000Z,2,Europa League,AZ Alkmaar,10229,Hapoel Beer Sheva,9754,Accurate passes,499 (85%),311 (78%)
+6112265,2026-10-15T16:45:00.000Z,2,Europa League,AZ Alkmaar,10229,Hapoel Beer Sheva,9754,Own half,245,213
+6112265,2026-10-15T16:45:00.000Z,2,Europa League,AZ Alkmaar,10229,Hapoel Beer Sheva,9754,Opposition half,254,98
+6112265,2026-10-15T16:45:00.000Z,2,Europa League,AZ Alkmaar,10229,Hapoel Beer Sheva,9754,Accurate long balls,23 (38%),13 (30%)
+6112265,2026-10-15T16:45:00.000Z,2,Europa League,AZ Alkmaar,10229,Hapoel Beer Sheva,9754,Accurate crosses,2 (25%),3 (38%)
+6112265,2026-10-15T16:45:00.000Z,2,Europa League,AZ Alkmaar,10229,Hapoel Beer Sheva,9754,Throws,19,14
+6112265,2026-10-15T16:45:00.000Z,2,Europa League,AZ Alkmaar,10229,Hapoel Beer Sheva,9754,Touches in opposition box,29,10
+6112265,2026-10-15T16:45:00.000Z,2,Europa League,AZ Alkmaar,10229,Hapoel Beer Sheva,9754,Offsides,0,2
+6112266,2026-11-26T17:45:00.000Z,5,Europa League,Olympiacos,8638,Milan,8564,Passes,347,536
+6112266,2026-11-26T17:45:00.000Z,5,Europa League,Olympiacos,8638,Milan,8564,Accurate passes,272 (78%),462 (86%)
+6112266,2026-11-26T17:45:00.000Z,5,Europa League,Olympiacos,8638,Milan,8564,Own half,158,347
+6112266,2026-11-26T17:45:00.000Z,5,Europa League,Olympiacos,8638,Milan,8564,Opposition half,114,115
+6112266,2026-11-26T17:45:00.000Z,5,Europa League,Olympiacos,8638,Milan,8564,Accurate long balls,14 (35%),23 (47%)
+6112266,2026-11-26T17:45:00.000Z,5,Europa League,Olympiacos,8638,Milan,8564,Accurate crosses,9 (36%),3 (30%)
+6112266,2026-11-26T17:45:00.000Z,5,Europa League,Olympiacos,8638,Milan,8564,Throws,16,28
+6112266,2026-11-26T17:45:00.000Z,5,Europa League,Olympiacos,8638,Milan,8564,Touches in opposition box,30,14
+6112266,2026-11-26T17:45:00.000Z,5,Europa League,Olympiacos,8638,Milan,8564,Offsides,3,2
+6112267,2026-10-22T19:00:00.000Z,3,Europa League,Olympiacos,8638,Sparta Prague,10247,Passes,472,326
+6112267,2026-10-22T19:00:00.000Z,3,Europa League,Olympiacos,8638,Sparta Prague,10247,Accurate passes,400 (85%),263 (81%)
+6112267,2026-10-22T19:00:00.000Z,3,Europa League,Olympiacos,8638,Sparta Prague,10247,Own half,222,149
+6112267,2026-10-22T19:00:00.000Z,3,Europa League,Olympiacos,8638,Sparta Prague,10247,Opposition half,178,114
+6112267,2026-10-22T19:00:00.000Z,3,Europa League,Olympiacos,8638,Sparta Prague,10247,Accurate long balls,26 (49%),16 (46%)
+6112267,2026-10-22T19:00:00.000Z,3,Europa League,Olympiacos,8638,Sparta Prague,10247,Accurate crosses,16 (43%),2 (18%)
+6112267,2026-10-22T19:00:00.000Z,3,Europa League,Olympiacos,8638,Sparta Prague,10247,Throws,20,22
+6112267,2026-10-22T19:00:00.000Z,3,Europa League,Olympiacos,8638,Sparta Prague,10247,Touches in opposition box,44,19
+6112267,2026-10-22T19:00:00.000Z,3,Europa League,Olympiacos,8638,Sparta Prague,10247,Offsides,3,0
+6112268,2026-09-16T19:00:00.000Z,1,Europa League,Olympiacos,8638,Jagiellonia Białystok,1957,Passes,462,346
+6112268,2026-09-16T19:00:00.000Z,1,Europa League,Olympiacos,8638,Jagiellonia Białystok,1957,Accurate passes,383 (83%),263 (76%)
+6112268,2026-09-16T19:00:00.000Z,1,Europa League,Olympiacos,8638,Jagiellonia Białystok,1957,Own half,132,211
+6112268,2026-09-16T19:00:00.000Z,1,Europa League,Olympiacos,8638,Jagiellonia Białystok,1957,Opposition half,251,52
+6112268,2026-09-16T19:00:00.000Z,1,Europa League,Olympiacos,8638,Jagiellonia Białystok,1957,Accurate long balls,20 (56%),21 (42%)
+6112268,2026-09-16T19:00:00.000Z,1,Europa League,Olympiacos,8638,Jagiellonia Białystok,1957,Accurate crosses,8 (26%),1 (13%)
+6112268,2026-09-16T19:00:00.000Z,1,Europa League,Olympiacos,8638,Jagiellonia Białystok,1957,Throws,23,27
+6112268,2026-09-16T19:00:00.000Z,1,Europa League,Olympiacos,8638,Jagiellonia Białystok,1957,Touches in opposition box,47,11
+6112268,2026-09-16T19:00:00.000Z,1,Europa League,Olympiacos,8638,Jagiellonia Białystok,1957,Offsides,1,2
+6112270,2026-11-05T17:45:00.000Z,4,Europa League,Real Sociedad,8560,Lyon,9748,Passes,443,509
+6112270,2026-11-05T17:45:00.000Z,4,Europa League,Real Sociedad,8560,Lyon,9748,Accurate passes,369 (83%),436 (86%)
+6112270,2026-11-05T17:45:00.000Z,4,Europa League,Real Sociedad,8560,Lyon,9748,Own half,202,271
+6112270,2026-11-05T17:45:00.000Z,4,Europa League,Real Sociedad,8560,Lyon,9748,Opposition half,167,165
+6112270,2026-11-05T17:45:00.000Z,4,Europa League,Real Sociedad,8560,Lyon,9748,Accurate long balls,25 (58%),20 (53%)
+6112270,2026-11-05T17:45:00.000Z,4,Europa League,Real Sociedad,8560,Lyon,9748,Accurate crosses,3 (20%),6 (38%)
+6112270,2026-11-05T17:45:00.000Z,4,Europa League,Real Sociedad,8560,Lyon,9748,Throws,18,16
+6112270,2026-11-05T17:45:00.000Z,4,Europa League,Real Sociedad,8560,Lyon,9748,Touches in opposition box,13,14
+6112270,2026-11-05T17:45:00.000Z,4,Europa League,Real Sociedad,8560,Lyon,9748,Offsides,1,4
+6112272,2026-09-17T19:00:00.000Z,1,Europa League,Real Sociedad,8560,AFC Bournemouth,8678,Passes,587,370
+6112272,2026-09-17T19:00:00.000Z,1,Europa League,Real Sociedad,8560,AFC Bournemouth,8678,Accurate passes,493 (84%),282 (76%)
+6112272,2026-09-17T19:00:00.000Z,1,Europa League,Real Sociedad,8560,AFC Bournemouth,8678,Own half,272,157
+6112272,2026-09-17T19:00:00.000Z,1,Europa League,Real Sociedad,8560,AFC Bournemouth,8678,Opposition half,221,125
+6112272,2026-09-17T19:00:00.000Z,1,Europa League,Real Sociedad,8560,AFC Bournemouth,8678,Accurate long balls,23 (49%),26 (43%)
+6112272,2026-09-17T19:00:00.000Z,1,Europa League,Real Sociedad,8560,AFC Bournemouth,8678,Accurate crosses,4 (15%),6 (43%)
+6112272,2026-09-17T19:00:00.000Z,1,Europa League,Real Sociedad,8560,AFC Bournemouth,8678,Throws,20,24
+6112272,2026-09-17T19:00:00.000Z,1,Europa League,Real Sociedad,8560,AFC Bournemouth,8678,Touches in opposition box,24,21
+6112272,2026-09-17T19:00:00.000Z,1,Europa League,Real Sociedad,8560,AFC Bournemouth,8678,Offsides,1,4
+6112274,2026-10-15T19:00:00.000Z,2,Europa League,Marseille,8592,Olympiacos,8638,Passes,532,426
+6112274,2026-10-15T19:00:00.000Z,2,Europa League,Marseille,8592,Olympiacos,8638,Accurate passes,458 (86%),348 (82%)
+6112274,2026-10-15T19:00:00.000Z,2,Europa League,Marseille,8592,Olympiacos,8638,Own half,254,205
+6112274,2026-10-15T19:00:00.000Z,2,Europa League,Marseille,8592,Olympiacos,8638,Opposition half,204,143
+6112274,2026-10-15T19:00:00.000Z,2,Europa League,Marseille,8592,Olympiacos,8638,Accurate long balls,19 (58%),26 (46%)
+6112274,2026-10-15T19:00:00.000Z,2,Europa League,Marseille,8592,Olympiacos,8638,Accurate crosses,6 (30%),2 (14%)
+6112274,2026-10-15T19:00:00.000Z,2,Europa League,Marseille,8592,Olympiacos,8638,Throws,31,24
+6112274,2026-10-15T19:00:00.000Z,2,Europa League,Marseille,8592,Olympiacos,8638,Touches in opposition box,33,10
+6112274,2026-10-15T19:00:00.000Z,2,Europa League,Marseille,8592,Olympiacos,8638,Offsides,3,3
+6112277,2026-11-26T17:45:00.000Z,5,Europa League,Marseille,8592,Levski Sofia,8632,Passes,592,550
+6112277,2026-11-26T17:45:00.000Z,5,Europa League,Marseille,8592,Levski Sofia,8632,Accurate passes,521 (88%),475 (86%)
+6112277,2026-11-26T17:45:00.000Z,5,Europa League,Marseille,8592,Levski Sofia,8632,Own half,297,306
+6112277,2026-11-26T17:45:00.000Z,5,Europa League,Marseille,8592,Levski Sofia,8632,Opposition half,224,169
+6112277,2026-11-26T17:45:00.000Z,5,Europa League,Marseille,8592,Levski Sofia,8632,Accurate long balls,23 (58%),34 (49%)
+6112277,2026-11-26T17:45:00.000Z,5,Europa League,Marseille,8592,Levski Sofia,8632,Accurate crosses,2 (22%),2 (40%)
+6112277,2026-11-26T17:45:00.000Z,5,Europa League,Marseille,8592,Levski Sofia,8632,Throws,8,16
+6112277,2026-11-26T17:45:00.000Z,5,Europa League,Marseille,8592,Levski Sofia,8632,Touches in opposition box,24,11
+6112277,2026-11-26T17:45:00.000Z,5,Europa League,Marseille,8592,Levski Sofia,8632,Offsides,0,2
+6112279,2026-10-15T19:00:00.000Z,2,Europa League,Ferencváros,8222,Viktoria Plzeň,6033,Passes,432,389
+6112279,2026-10-15T19:00:00.000Z,2,Europa League,Ferencváros,8222,Viktoria Plzeň,6033,Accurate passes,352 (81%),305 (78%)
+6112279,2026-10-15T19:00:00.000Z,2,Europa League,Ferencváros,8222,Viktoria Plzeň,6033,Own half,178,173
+6112279,2026-10-15T19:00:00.000Z,2,Europa League,Ferencváros,8222,Viktoria Plzeň,6033,Opposition half,174,132
+6112279,2026-10-15T19:00:00.000Z,2,Europa League,Ferencváros,8222,Viktoria Plzeň,6033,Accurate long balls,27 (47%),23 (44%)
+6112279,2026-10-15T19:00:00.000Z,2,Europa League,Ferencváros,8222,Viktoria Plzeň,6033,Accurate crosses,3 (10%),7 (47%)
+6112279,2026-10-15T19:00:00.000Z,2,Europa League,Ferencváros,8222,Viktoria Plzeň,6033,Throws,27,20
+6112279,2026-10-15T19:00:00.000Z,2,Europa League,Ferencváros,8222,Viktoria Plzeň,6033,Touches in opposition box,28,19
+6112279,2026-10-15T19:00:00.000Z,2,Europa League,Ferencváros,8222,Viktoria Plzeň,6033,Offsides,1,0
+6112280,2026-11-26T20:00:00.000Z,5,Europa League,Ferencváros,8222,NK Celje,4622,Passes,461,500
+6112280,2026-11-26T20:00:00.000Z,5,Europa League,Ferencváros,8222,NK Celje,4622,Accurate passes,383 (83%),429 (86%)
+6112280,2026-11-26T20:00:00.000Z,5,Europa League,Ferencváros,8222,NK Celje,4622,Own half,163,262
+6112280,2026-11-26T20:00:00.000Z,5,Europa League,Ferencváros,8222,NK Celje,4622,Opposition half,220,167
+6112280,2026-11-26T20:00:00.000Z,5,Europa League,Ferencváros,8222,NK Celje,4622,Accurate long balls,24 (47%),31 (53%)
+6112280,2026-11-26T20:00:00.000Z,5,Europa League,Ferencváros,8222,NK Celje,4622,Accurate crosses,8 (31%),1 (7%)
+6112280,2026-11-26T20:00:00.000Z,5,Europa League,Ferencváros,8222,NK Celje,4622,Throws,20,16
+6112280,2026-11-26T20:00:00.000Z,5,Europa League,Ferencváros,8222,NK Celje,4622,Touches in opposition box,42,13
+6112280,2026-11-26T20:00:00.000Z,5,Europa League,Ferencváros,8222,NK Celje,4622,Offsides,1,3
+6112281,2026-10-22T16:45:00.000Z,3,Europa League,Ferencváros,8222,Torreense,212820,Passes,439,321
+6112281,2026-10-22T16:45:00.000Z,3,Europa League,Ferencváros,8222,Torreense,212820,Accurate passes,354 (81%),236 (74%)
+6112281,2026-10-22T16:45:00.000Z,3,Europa League,Ferencváros,8222,Torreense,212820,Own half,164,162
+6112281,2026-10-22T16:45:00.000Z,3,Europa League,Ferencváros,8222,Torreense,212820,Opposition half,190,74
+6112281,2026-10-22T16:45:00.000Z,3,Europa League,Ferencváros,8222,Torreense,212820,Accurate long balls,8 (20%),32 (52%)
+6112281,2026-10-22T16:45:00.000Z,3,Europa League,Ferencváros,8222,Torreense,212820,Accurate crosses,10 (42%),5 (29%)
+6112281,2026-10-22T16:45:00.000Z,3,Europa League,Ferencváros,8222,Torreense,212820,Throws,19,15
+6112281,2026-10-22T16:45:00.000Z,3,Europa League,Ferencváros,8222,Torreense,212820,Touches in opposition box,47,15
+6112281,2026-10-22T16:45:00.000Z,3,Europa League,Ferencváros,8222,Torreense,212820,Offsides,2,1
+6112282,2026-11-26T17:45:00.000Z,5,Europa League,Viktoria Plzeň,6033,Benfica,9772,Passes,324,725
+6112282,2026-11-26T17:45:00.000Z,5,Europa League,Viktoria Plzeň,6033,Benfica,9772,Accurate passes,266 (82%),641 (88%)
+6112282,2026-11-26T17:45:00.000Z,5,Europa League,Viktoria Plzeň,6033,Benfica,9772,Own half,172,291
+6112282,2026-11-26T17:45:00.000Z,5,Europa League,Viktoria Plzeň,6033,Benfica,9772,Opposition half,94,350
+6112282,2026-11-26T17:45:00.000Z,5,Europa League,Viktoria Plzeň,6033,Benfica,9772,Accurate long balls,30 (65%),30 (61%)
+6112282,2026-11-26T17:45:00.000Z,5,Europa League,Viktoria Plzeň,6033,Benfica,9772,Accurate crosses,6 (50%),4 (16%)
+6112282,2026-11-26T17:45:00.000Z,5,Europa League,Viktoria Plzeň,6033,Benfica,9772,Throws,19,10
+6112282,2026-11-26T17:45:00.000Z,5,Europa League,Viktoria Plzeň,6033,Benfica,9772,Touches in opposition box,28,20
+6112282,2026-11-26T17:45:00.000Z,5,Europa League,Viktoria Plzeň,6033,Benfica,9772,Offsides,1,2
+6112283,2026-09-17T19:00:00.000Z,1,Europa League,Viktoria Plzeň,6033,Union St.Gilloise,7978,Passes,476,525
+6112283,2026-09-17T19:00:00.000Z,1,Europa League,Viktoria Plzeň,6033,Union St.Gilloise,7978,Accurate passes,374 (79%),446 (85%)
+6112283,2026-09-17T19:00:00.000Z,1,Europa League,Viktoria Plzeň,6033,Union St.Gilloise,7978,Own half,205,244
+6112283,2026-09-17T19:00:00.000Z,1,Europa League,Viktoria Plzeň,6033,Union St.Gilloise,7978,Opposition half,169,202
+6112283,2026-09-17T19:00:00.000Z,1,Europa League,Viktoria Plzeň,6033,Union St.Gilloise,7978,Accurate long balls,30 (52%),20 (41%)
+6112283,2026-09-17T19:00:00.000Z,1,Europa League,Viktoria Plzeň,6033,Union St.Gilloise,7978,Accurate crosses,5 (19%),2 (22%)
+6112283,2026-09-17T19:00:00.000Z,1,Europa League,Viktoria Plzeň,6033,Union St.Gilloise,7978,Throws,27,18
+6112283,2026-09-17T19:00:00.000Z,1,Europa League,Viktoria Plzeň,6033,Union St.Gilloise,7978,Touches in opposition box,20,29
+6112283,2026-09-17T19:00:00.000Z,1,Europa League,Viktoria Plzeň,6033,Union St.Gilloise,7978,Offsides,0,3
+6112285,2026-10-22T19:00:00.000Z,3,Europa League,Viktoria Plzeň,6033,Levski Sofia,8632,Passes,472,488
+6112285,2026-10-22T19:00:00.000Z,3,Europa League,Viktoria Plzeň,6033,Levski Sofia,8632,Accurate passes,397 (84%),404 (83%)
+6112285,2026-10-22T19:00:00.000Z,3,Europa League,Viktoria Plzeň,6033,Levski Sofia,8632,Own half,202,295
+6112285,2026-10-22T19:00:00.000Z,3,Europa League,Viktoria Plzeň,6033,Levski Sofia,8632,Opposition half,195,109
+6112285,2026-10-22T19:00:00.000Z,3,Europa League,Viktoria Plzeň,6033,Levski Sofia,8632,Accurate long balls,27 (47%),24 (35%)
+6112285,2026-10-22T19:00:00.000Z,3,Europa League,Viktoria Plzeň,6033,Levski Sofia,8632,Accurate crosses,5 (20%),0 (0%)
+6112285,2026-10-22T19:00:00.000Z,3,Europa League,Viktoria Plzeň,6033,Levski Sofia,8632,Throws,25,13
+6112285,2026-10-22T19:00:00.000Z,3,Europa League,Viktoria Plzeň,6033,Levski Sofia,8632,Touches in opposition box,19,14
+6112285,2026-10-22T19:00:00.000Z,3,Europa League,Viktoria Plzeň,6033,Levski Sofia,8632,Offsides,1,0
+6112286,2026-10-15T16:45:00.000Z,2,Europa League,Union St.Gilloise,7978,Real Sociedad,8560,Passes,429,550
+6112286,2026-10-15T16:45:00.000Z,2,Europa League,Union St.Gilloise,7978,Real Sociedad,8560,Accurate passes,340 (79%),455 (83%)
+6112286,2026-10-15T16:45:00.000Z,2,Europa League,Union St.Gilloise,7978,Real Sociedad,8560,Own half,143,266
+6112286,2026-10-15T16:45:00.000Z,2,Europa League,Union St.Gilloise,7978,Real Sociedad,8560,Opposition half,197,189
+6112286,2026-10-15T16:45:00.000Z,2,Europa League,Union St.Gilloise,7978,Real Sociedad,8560,Accurate long balls,25 (53%),16 (30%)
+6112286,2026-10-15T16:45:00.000Z,2,Europa League,Union St.Gilloise,7978,Real Sociedad,8560,Accurate crosses,1 (6%),2 (18%)
+6112286,2026-10-15T16:45:00.000Z,2,Europa League,Union St.Gilloise,7978,Real Sociedad,8560,Throws,16,21
+6112286,2026-10-15T16:45:00.000Z,2,Europa League,Union St.Gilloise,7978,Real Sociedad,8560,Touches in opposition box,20,16
+6112286,2026-10-15T16:45:00.000Z,2,Europa League,Union St.Gilloise,7978,Real Sociedad,8560,Offsides,0,1
+6112288,2026-11-26T17:45:00.000Z,5,Europa League,Union St.Gilloise,7978,Lech Poznań,2182,Passes,457,333
+6112288,2026-11-26T17:45:00.000Z,5,Europa League,Union St.Gilloise,7978,Lech Poznań,2182,Accurate passes,371 (81%),236 (71%)
+6112288,2026-11-26T17:45:00.000Z,5,Europa League,Union St.Gilloise,7978,Lech Poznań,2182,Own half,138,162
+6112288,2026-11-26T17:45:00.000Z,5,Europa League,Union St.Gilloise,7978,Lech Poznań,2182,Opposition half,233,74
+6112288,2026-11-26T17:45:00.000Z,5,Europa League,Union St.Gilloise,7978,Lech Poznań,2182,Accurate long balls,20 (45%),24 (35%)
+6112288,2026-11-26T17:45:00.000Z,5,Europa League,Union St.Gilloise,7978,Lech Poznań,2182,Accurate crosses,10 (28%),0 (0%)
+6112288,2026-11-26T17:45:00.000Z,5,Europa League,Union St.Gilloise,7978,Lech Poznań,2182,Throws,29,13
+6112288,2026-11-26T17:45:00.000Z,5,Europa League,Union St.Gilloise,7978,Lech Poznań,2182,Touches in opposition box,48,13
+6112288,2026-11-26T17:45:00.000Z,5,Europa League,Union St.Gilloise,7978,Lech Poznań,2182,Offsides,2,2
+6112289,2026-10-22T16:45:00.000Z,3,Europa League,Union St.Gilloise,7978,Hapoel Beer Sheva,9754,Passes,501,500
+6112289,2026-10-22T16:45:00.000Z,3,Europa League,Union St.Gilloise,7978,Hapoel Beer Sheva,9754,Accurate passes,394 (79%),407 (81%)
+6112289,2026-10-22T16:45:00.000Z,3,Europa League,Union St.Gilloise,7978,Hapoel Beer Sheva,9754,Own half,130,213
+6112289,2026-10-22T16:45:00.000Z,3,Europa League,Union St.Gilloise,7978,Hapoel Beer Sheva,9754,Opposition half,264,194
+6112289,2026-10-22T16:45:00.000Z,3,Europa League,Union St.Gilloise,7978,Hapoel Beer Sheva,9754,Accurate long balls,25 (45%),15 (35%)
+6112289,2026-10-22T16:45:00.000Z,3,Europa League,Union St.Gilloise,7978,Hapoel Beer Sheva,9754,Accurate crosses,6 (30%),1 (33%)
+6112289,2026-10-22T16:45:00.000Z,3,Europa League,Union St.Gilloise,7978,Hapoel Beer Sheva,9754,Throws,26,22
+6112289,2026-10-22T16:45:00.000Z,3,Europa League,Union St.Gilloise,7978,Hapoel Beer Sheva,9754,Touches in opposition box,60,12
+6112289,2026-10-22T16:45:00.000Z,3,Europa League,Union St.Gilloise,7978,Hapoel Beer Sheva,9754,Offsides,0,2
+6112290,2026-11-26T17:45:00.000Z,5,Europa League,Dinamo Zagreb,10156,Bayer Leverkusen,8178,Passes,378,650
+6112290,2026-11-26T17:45:00.000Z,5,Europa League,Dinamo Zagreb,10156,Bayer Leverkusen,8178,Accurate passes,322 (85%),581 (89%)
+6112290,2026-11-26T17:45:00.000Z,5,Europa League,Dinamo Zagreb,10156,Bayer Leverkusen,8178,Own half,125,396
+6112290,2026-11-26T17:45:00.000Z,5,Europa League,Dinamo Zagreb,10156,Bayer Leverkusen,8178,Opposition half,197,185
+6112290,2026-11-26T17:45:00.000Z,5,Europa League,Dinamo Zagreb,10156,Bayer Leverkusen,8178,Accurate long balls,14 (44%),39 (63%)
+6112290,2026-11-26T17:45:00.000Z,5,Europa League,Dinamo Zagreb,10156,Bayer Leverkusen,8178,Accurate crosses,4 (17%),2 (15%)
+6112290,2026-11-26T17:45:00.000Z,5,Europa League,Dinamo Zagreb,10156,Bayer Leverkusen,8178,Throws,17,18
+6112290,2026-11-26T17:45:00.000Z,5,Europa League,Dinamo Zagreb,10156,Bayer Leverkusen,8178,Touches in opposition box,19,25
+6112290,2026-11-26T17:45:00.000Z,5,Europa League,Dinamo Zagreb,10156,Bayer Leverkusen,8178,Offsides,0,1
+6112291,2026-10-15T19:00:00.000Z,2,Europa League,Dinamo Zagreb,10156,Anderlecht,8635,Passes,473,576
+6112291,2026-10-15T19:00:00.000Z,2,Europa League,Dinamo Zagreb,10156,Anderlecht,8635,Accurate passes,416 (88%),516 (90%)
+6112291,2026-10-15T19:00:00.000Z,2,Europa League,Dinamo Zagreb,10156,Anderlecht,8635,Own half,263,268
+6112291,2026-10-15T19:00:00.000Z,2,Europa League,Dinamo Zagreb,10156,Anderlecht,8635,Opposition half,153,248
+6112291,2026-10-15T19:00:00.000Z,2,Europa League,Dinamo Zagreb,10156,Anderlecht,8635,Accurate long balls,31 (60%),18 (45%)
+6112291,2026-10-15T19:00:00.000Z,2,Europa League,Dinamo Zagreb,10156,Anderlecht,8635,Accurate crosses,2 (15%),3 (25%)
+6112291,2026-10-15T19:00:00.000Z,2,Europa League,Dinamo Zagreb,10156,Anderlecht,8635,Throws,17,14
+6112291,2026-10-15T19:00:00.000Z,2,Europa League,Dinamo Zagreb,10156,Anderlecht,8635,Touches in opposition box,34,18
+6112291,2026-10-15T19:00:00.000Z,2,Europa League,Dinamo Zagreb,10156,Anderlecht,8635,Offsides,0,0
+6112293,2026-10-22T16:45:00.000Z,3,Europa League,Dinamo Zagreb,10156,NEC Nijmegen,8464,Passes,516,361
+6112293,2026-10-22T16:45:00.000Z,3,Europa League,Dinamo Zagreb,10156,NEC Nijmegen,8464,Accurate passes,436 (84%),285 (79%)
+6112293,2026-10-22T16:45:00.000Z,3,Europa League,Dinamo Zagreb,10156,NEC Nijmegen,8464,Own half,240,123
+6112293,2026-10-22T16:45:00.000Z,3,Europa League,Dinamo Zagreb,10156,NEC Nijmegen,8464,Opposition half,196,162
+6112293,2026-10-22T16:45:00.000Z,3,Europa League,Dinamo Zagreb,10156,NEC Nijmegen,8464,Accurate long balls,27 (55%),24 (45%)
+6112293,2026-10-22T16:45:00.000Z,3,Europa League,Dinamo Zagreb,10156,NEC Nijmegen,8464,Accurate crosses,2 (13%),4 (29%)
+6112293,2026-10-22T16:45:00.000Z,3,Europa League,Dinamo Zagreb,10156,NEC Nijmegen,8464,Throws,28,14
+6112293,2026-10-22T16:45:00.000Z,3,Europa League,Dinamo Zagreb,10156,NEC Nijmegen,8464,Touches in opposition box,30,30
+6112293,2026-10-22T16:45:00.000Z,3,Europa League,Dinamo Zagreb,10156,NEC Nijmegen,8464,Offsides,1,2
+6112294,2026-10-15T16:45:00.000Z,2,Europa League,Salzburg,10013,Milan,8564,Passes,525,478
+6112294,2026-10-15T16:45:00.000Z,2,Europa League,Salzburg,10013,Milan,8564,Accurate passes,462 (88%),429 (90%)
+6112294,2026-10-15T16:45:00.000Z,2,Europa League,Salzburg,10013,Milan,8564,Own half,255,285
+6112294,2026-10-15T16:45:00.000Z,2,Europa League,Salzburg,10013,Milan,8564,Opposition half,207,144
+6112294,2026-10-15T16:45:00.000Z,2,Europa League,Salzburg,10013,Milan,8564,Accurate long balls,20 (65%),35 (64%)
+6112294,2026-10-15T16:45:00.000Z,2,Europa League,Salzburg,10013,Milan,8564,Accurate crosses,1 (9%),5 (56%)
+6112294,2026-10-15T16:45:00.000Z,2,Europa League,Salzburg,10013,Milan,8564,Throws,17,13
+6112294,2026-10-15T16:45:00.000Z,2,Europa League,Salzburg,10013,Milan,8564,Touches in opposition box,23,28
+6112294,2026-10-15T16:45:00.000Z,2,Europa League,Salzburg,10013,Milan,8564,Offsides,1,2
+6112297,2026-11-26T17:45:00.000Z,5,Europa League,Salzburg,10013,Ararat Armenia,866109,Passes,620,369
+6112297,2026-11-26T17:45:00.000Z,5,Europa League,Salzburg,10013,Ararat Armenia,866109,Accurate passes,552 (89%),283 (77%)
+6112297,2026-11-26T17:45:00.000Z,5,Europa League,Salzburg,10013,Ararat Armenia,866109,Own half,250,200
+6112297,2026-11-26T17:45:00.000Z,5,Europa League,Salzburg,10013,Ararat Armenia,866109,Opposition half,302,83
+6112297,2026-11-26T17:45:00.000Z,5,Europa League,Salzburg,10013,Ararat Armenia,866109,Accurate long balls,19 (59%),19 (34%)
+6112297,2026-11-26T17:45:00.000Z,5,Europa League,Salzburg,10013,Ararat Armenia,866109,Accurate crosses,2 (10%),0 (0%)
+6112297,2026-11-26T17:45:00.000Z,5,Europa League,Salzburg,10013,Ararat Armenia,866109,Throws,13,15
+6112297,2026-11-26T17:45:00.000Z,5,Europa League,Salzburg,10013,Ararat Armenia,866109,Touches in opposition box,42,17
+6112297,2026-11-26T17:45:00.000Z,5,Europa League,Salzburg,10013,Ararat Armenia,866109,Offsides,4,5
+6112299,2026-09-17T19:00:00.000Z,1,Europa League,Celtic,9925,Ferencváros,8222,Passes,594,361
+6112299,2026-09-17T19:00:00.000Z,1,Europa League,Celtic,9925,Ferencváros,8222,Accurate passes,533 (90%),288 (80%)
+6112299,2026-09-17T19:00:00.000Z,1,Europa League,Celtic,9925,Ferencváros,8222,Own half,312,135
+6112299,2026-09-17T19:00:00.000Z,1,Europa League,Celtic,9925,Ferencváros,8222,Opposition half,221,153
+6112299,2026-09-17T19:00:00.000Z,1,Europa League,Celtic,9925,Ferencváros,8222,Accurate long balls,21 (54%),15 (33%)
+6112299,2026-09-17T19:00:00.000Z,1,Europa League,Celtic,9925,Ferencváros,8222,Accurate crosses,10 (24%),4 (24%)
+6112299,2026-09-17T19:00:00.000Z,1,Europa League,Celtic,9925,Ferencváros,8222,Throws,13,18
+6112299,2026-09-17T19:00:00.000Z,1,Europa League,Celtic,9925,Ferencváros,8222,Touches in opposition box,38,16
+6112299,2026-09-17T19:00:00.000Z,1,Europa League,Celtic,9925,Ferencváros,8222,Offsides,1,1
+6112300,2026-10-22T19:00:00.000Z,3,Europa League,Celtic,9925,Celta Vigo,9910,Passes,494,647
+6112300,2026-10-22T19:00:00.000Z,3,Europa League,Celtic,9925,Celta Vigo,9910,Accurate passes,436 (88%),579 (89%)
+6112300,2026-10-22T19:00:00.000Z,3,Europa League,Celtic,9925,Celta Vigo,9910,Own half,273,236
+6112300,2026-10-22T19:00:00.000Z,3,Europa League,Celtic,9925,Celta Vigo,9910,Opposition half,163,343
+6112300,2026-10-22T19:00:00.000Z,3,Europa League,Celtic,9925,Celta Vigo,9910,Accurate long balls,17 (45%),24 (57%)
+6112300,2026-10-22T19:00:00.000Z,3,Europa League,Celtic,9925,Celta Vigo,9910,Accurate crosses,6 (30%),5 (29%)
+6112300,2026-10-22T19:00:00.000Z,3,Europa League,Celtic,9925,Celta Vigo,9910,Throws,14,19
+6112300,2026-10-22T19:00:00.000Z,3,Europa League,Celtic,9925,Celta Vigo,9910,Touches in opposition box,17,38
+6112300,2026-10-22T19:00:00.000Z,3,Europa League,Celtic,9925,Celta Vigo,9910,Offsides,3,2
+6112301,2026-11-05T20:00:00.000Z,4,Europa League,Celtic,9925,Beşiktaş,10188,Passes,375,598
+6112301,2026-11-05T20:00:00.000Z,4,Europa League,Celtic,9925,Beşiktaş,10188,Accurate passes,280 (75%),512 (86%)
+6112301,2026-11-05T20:00:00.000Z,4,Europa League,Celtic,9925,Beşiktaş,10188,Own half,202,239
+6112301,2026-11-05T20:00:00.000Z,4,Europa League,Celtic,9925,Beşiktaş,10188,Opposition half,78,273
+6112301,2026-11-05T20:00:00.000Z,4,Europa League,Celtic,9925,Beşiktaş,10188,Accurate long balls,20 (38%),24 (50%)
+6112301,2026-11-05T20:00:00.000Z,4,Europa League,Celtic,9925,Beşiktaş,10188,Accurate crosses,1 (9%),1 (5%)
+6112301,2026-11-05T20:00:00.000Z,4,Europa League,Celtic,9925,Beşiktaş,10188,Throws,18,16
+6112301,2026-11-05T20:00:00.000Z,4,Europa League,Celtic,9925,Beşiktaş,10188,Touches in opposition box,13,32
+6112301,2026-11-05T20:00:00.000Z,4,Europa League,Celtic,9925,Beşiktaş,10188,Offsides,2,2
+6112302,2026-11-26T20:00:00.000Z,5,Europa League,Sparta Prague,10247,AZ Alkmaar,10229,Passes,379,639
+6112302,2026-11-26T20:00:00.000Z,5,Europa League,Sparta Prague,10247,AZ Alkmaar,10229,Accurate passes,313 (83%),558 (87%)
+6112302,2026-11-26T20:00:00.000Z,5,Europa League,Sparta Prague,10247,AZ Alkmaar,10229,Own half,159,296
+6112302,2026-11-26T20:00:00.000Z,5,Europa League,Sparta Prague,10247,AZ Alkmaar,10229,Opposition half,154,262
+6112302,2026-11-26T20:00:00.000Z,5,Europa League,Sparta Prague,10247,AZ Alkmaar,10229,Accurate long balls,25 (49%),21 (37%)
+6112302,2026-11-26T20:00:00.000Z,5,Europa League,Sparta Prague,10247,AZ Alkmaar,10229,Accurate crosses,6 (33%),2 (15%)
+6112302,2026-11-26T20:00:00.000Z,5,Europa League,Sparta Prague,10247,AZ Alkmaar,10229,Throws,17,17
+6112302,2026-11-26T20:00:00.000Z,5,Europa League,Sparta Prague,10247,AZ Alkmaar,10229,Touches in opposition box,29,26
+6112302,2026-11-26T20:00:00.000Z,5,Europa League,Sparta Prague,10247,AZ Alkmaar,10229,Offsides,1,1
+6112304,2026-11-05T17:45:00.000Z,4,Europa League,Sparta Prague,10247,AFC Bournemouth,8678,Passes,388,539
+6112304,2026-11-05T17:45:00.000Z,4,Europa League,Sparta Prague,10247,AFC Bournemouth,8678,Accurate passes,314 (81%),467 (87%)
+6112304,2026-11-05T17:45:00.000Z,4,Europa League,Sparta Prague,10247,AFC Bournemouth,8678,Own half,199,193
+6112304,2026-11-05T17:45:00.000Z,4,Europa League,Sparta Prague,10247,AFC Bournemouth,8678,Opposition half,115,274
+6112304,2026-11-05T17:45:00.000Z,4,Europa League,Sparta Prague,10247,AFC Bournemouth,8678,Accurate long balls,27 (47%),24 (47%)
+6112304,2026-11-05T17:45:00.000Z,4,Europa League,Sparta Prague,10247,AFC Bournemouth,8678,Accurate crosses,2 (18%),7 (25%)
+6112304,2026-11-05T17:45:00.000Z,4,Europa League,Sparta Prague,10247,AFC Bournemouth,8678,Throws,15,14
+6112304,2026-11-05T17:45:00.000Z,4,Europa League,Sparta Prague,10247,AFC Bournemouth,8678,Touches in opposition box,22,34
+6112304,2026-11-05T17:45:00.000Z,4,Europa League,Sparta Prague,10247,AFC Bournemouth,8678,Offsides,1,1
+6112305,2026-10-15T16:45:00.000Z,2,Europa League,Sparta Prague,10247,Lillestrøm,8476,Passes,409,391
+6112305,2026-10-15T16:45:00.000Z,2,Europa League,Sparta Prague,10247,Lillestrøm,8476,Accurate passes,343 (84%),303 (77%)
+6112305,2026-10-15T16:45:00.000Z,2,Europa League,Sparta Prague,10247,Lillestrøm,8476,Own half,166,196
+6112305,2026-10-15T16:45:00.000Z,2,Europa League,Sparta Prague,10247,Lillestrøm,8476,Opposition half,177,107
+6112305,2026-10-15T16:45:00.000Z,2,Europa League,Sparta Prague,10247,Lillestrøm,8476,Accurate long balls,19 (46%),17 (30%)
+6112305,2026-10-15T16:45:00.000Z,2,Europa League,Sparta Prague,10247,Lillestrøm,8476,Accurate crosses,5 (17%),0 (0%)
+6112305,2026-10-15T16:45:00.000Z,2,Europa League,Sparta Prague,10247,Lillestrøm,8476,Throws,28,19
+6112305,2026-10-15T16:45:00.000Z,2,Europa League,Sparta Prague,10247,Lillestrøm,8476,Touches in opposition box,16,16
+6112305,2026-10-15T16:45:00.000Z,2,Europa League,Sparta Prague,10247,Lillestrøm,8476,Offsides,1,2
+6112306,2026-11-04T15:30:00.000Z,4,Europa League,Rennes,9851,Olympiacos,8638,Passes,426,594
+6112306,2026-11-04T15:30:00.000Z,4,Europa League,Rennes,9851,Olympiacos,8638,Accurate passes,344 (81%),503 (85%)
+6112306,2026-11-04T15:30:00.000Z,4,Europa League,Rennes,9851,Olympiacos,8638,Own half,215,321
+6112306,2026-11-04T15:30:00.000Z,4,Europa League,Rennes,9851,Olympiacos,8638,Opposition half,129,182
+6112306,2026-11-04T15:30:00.000Z,4,Europa League,Rennes,9851,Olympiacos,8638,Accurate long balls,20 (44%),46 (53%)
+6112306,2026-11-04T15:30:00.000Z,4,Europa League,Rennes,9851,Olympiacos,8638,Accurate crosses,2 (13%),5 (29%)
+6112306,2026-11-04T15:30:00.000Z,4,Europa League,Rennes,9851,Olympiacos,8638,Throws,21,20
+6112306,2026-11-04T15:30:00.000Z,4,Europa League,Rennes,9851,Olympiacos,8638,Touches in opposition box,25,22
+6112306,2026-11-04T15:30:00.000Z,4,Europa League,Rennes,9851,Olympiacos,8638,Offsides,4,0
+6112309,2026-10-15T19:00:00.000Z,2,Europa League,Rennes,9851,OFI Crete,7753,Passes,536,263
+6112309,2026-10-15T19:00:00.000Z,2,Europa League,Rennes,9851,OFI Crete,7753,Accurate passes,476 (89%),179 (68%)
+6112309,2026-10-15T19:00:00.000Z,2,Europa League,Rennes,9851,OFI Crete,7753,Own half,147,123
+6112309,2026-10-15T19:00:00.000Z,2,Europa League,Rennes,9851,OFI Crete,7753,Opposition half,329,56
+6112309,2026-10-15T19:00:00.000Z,2,Europa League,Rennes,9851,OFI Crete,7753,Accurate long balls,31 (76%),16 (27%)
+6112309,2026-10-15T19:00:00.000Z,2,Europa League,Rennes,9851,OFI Crete,7753,Accurate crosses,7 (18%),2 (20%)
+6112309,2026-10-15T19:00:00.000Z,2,Europa League,Rennes,9851,OFI Crete,7753,Throws,22,27
+6112309,2026-10-15T19:00:00.000Z,2,Europa League,Rennes,9851,OFI Crete,7753,Touches in opposition box,36,6
+6112309,2026-10-15T19:00:00.000Z,2,Europa League,Rennes,9851,OFI Crete,7753,Offsides,4,2
+6112310,2026-09-16T19:00:00.000Z,1,Europa League,Anderlecht,8635,Lyon,9748,Passes,474,347
+6112310,2026-09-16T19:00:00.000Z,1,Europa League,Anderlecht,8635,Lyon,9748,Accurate passes,395 (83%),273 (79%)
+6112310,2026-09-16T19:00:00.000Z,1,Europa League,Anderlecht,8635,Lyon,9748,Own half,235,195
+6112310,2026-09-16T19:00:00.000Z,1,Europa League,Anderlecht,8635,Lyon,9748,Opposition half,160,78
+6112310,2026-09-16T19:00:00.000Z,1,Europa League,Anderlecht,8635,Lyon,9748,Accurate long balls,28 (56%),18 (35%)
+6112310,2026-09-16T19:00:00.000Z,1,Europa League,Anderlecht,8635,Lyon,9748,Accurate crosses,6 (23%),4 (33%)
+6112310,2026-09-16T19:00:00.000Z,1,Europa League,Anderlecht,8635,Lyon,9748,Throws,29,20
+6112310,2026-09-16T19:00:00.000Z,1,Europa League,Anderlecht,8635,Lyon,9748,Touches in opposition box,26,22
+6112310,2026-09-16T19:00:00.000Z,1,Europa League,Anderlecht,8635,Lyon,9748,Offsides,3,5
+6112311,2026-11-05T17:45:00.000Z,4,Europa League,Anderlecht,8635,Salzburg,10013,Passes,410,514
+6112311,2026-11-05T17:45:00.000Z,4,Europa League,Anderlecht,8635,Salzburg,10013,Accurate passes,348 (85%),449 (87%)
+6112311,2026-11-05T17:45:00.000Z,4,Europa League,Anderlecht,8635,Salzburg,10013,Own half,221,246
+6112311,2026-11-05T17:45:00.000Z,4,Europa League,Anderlecht,8635,Salzburg,10013,Opposition half,127,203
+6112311,2026-11-05T17:45:00.000Z,4,Europa League,Anderlecht,8635,Salzburg,10013,Accurate long balls,28 (67%),20 (49%)
+6112311,2026-11-05T17:45:00.000Z,4,Europa League,Anderlecht,8635,Salzburg,10013,Accurate crosses,5 (50%),4 (21%)
+6112311,2026-11-05T17:45:00.000Z,4,Europa League,Anderlecht,8635,Salzburg,10013,Throws,16,20
+6112311,2026-11-05T17:45:00.000Z,4,Europa League,Anderlecht,8635,Salzburg,10013,Touches in opposition box,18,14
+6112311,2026-11-05T17:45:00.000Z,4,Europa League,Anderlecht,8635,Salzburg,10013,Offsides,4,1
+6112314,2026-10-22T16:45:00.000Z,3,Europa League,Sturm Graz,10014,Marseille,8592,Passes,273,677
+6112314,2026-10-22T16:45:00.000Z,3,Europa League,Sturm Graz,10014,Marseille,8592,Accurate passes,181 (66%),595 (88%)
+6112314,2026-10-22T16:45:00.000Z,3,Europa League,Sturm Graz,10014,Marseille,8592,Own half,89,300
+6112314,2026-10-22T16:45:00.000Z,3,Europa League,Sturm Graz,10014,Marseille,8592,Opposition half,92,295
+6112314,2026-10-22T16:45:00.000Z,3,Europa League,Sturm Graz,10014,Marseille,8592,Accurate long balls,16 (29%),21 (42%)
+6112314,2026-10-22T16:45:00.000Z,3,Europa League,Sturm Graz,10014,Marseille,8592,Accurate crosses,2 (25%),5 (20%)
+6112314,2026-10-22T16:45:00.000Z,3,Europa League,Sturm Graz,10014,Marseille,8592,Throws,23,24
+6112314,2026-10-22T16:45:00.000Z,3,Europa League,Sturm Graz,10014,Marseille,8592,Touches in opposition box,20,28
+6112314,2026-10-22T16:45:00.000Z,3,Europa League,Sturm Graz,10014,Marseille,8592,Offsides,3,1
+6112315,2026-09-16T19:00:00.000Z,1,Europa League,Sturm Graz,10014,Rennes,9851,Passes,286,465
+6112315,2026-09-16T19:00:00.000Z,1,Europa League,Sturm Graz,10014,Rennes,9851,Accurate passes,186 (65%),385 (83%)
+6112315,2026-09-16T19:00:00.000Z,1,Europa League,Sturm Graz,10014,Rennes,9851,Own half,111,225
+6112315,2026-09-16T19:00:00.000Z,1,Europa League,Sturm Graz,10014,Rennes,9851,Opposition half,75,160
+6112315,2026-09-16T19:00:00.000Z,1,Europa League,Sturm Graz,10014,Rennes,9851,Accurate long balls,18 (31%),23 (45%)
+6112315,2026-09-16T19:00:00.000Z,1,Europa League,Sturm Graz,10014,Rennes,9851,Accurate crosses,1 (9%),7 (33%)
+6112315,2026-09-16T19:00:00.000Z,1,Europa League,Sturm Graz,10014,Rennes,9851,Throws,27,35
+6112315,2026-09-16T19:00:00.000Z,1,Europa League,Sturm Graz,10014,Rennes,9851,Touches in opposition box,21,32
+6112315,2026-09-16T19:00:00.000Z,1,Europa League,Sturm Graz,10014,Rennes,9851,Offsides,1,4
+6112316,2026-11-05T20:00:00.000Z,4,Europa League,Sturm Graz,10014,NK Celje,4622,Passes,493,332
+6112316,2026-11-05T20:00:00.000Z,4,Europa League,Sturm Graz,10014,NK Celje,4622,Accurate passes,404 (82%),245 (74%)
+6112316,2026-11-05T20:00:00.000Z,4,Europa League,Sturm Graz,10014,NK Celje,4622,Own half,158,179
+6112316,2026-11-05T20:00:00.000Z,4,Europa League,Sturm Graz,10014,NK Celje,4622,Opposition half,246,66
+6112316,2026-11-05T20:00:00.000Z,4,Europa League,Sturm Graz,10014,NK Celje,4622,Accurate long balls,15 (41%),21 (33%)
+6112316,2026-11-05T20:00:00.000Z,4,Europa League,Sturm Graz,10014,NK Celje,4622,Accurate crosses,8 (19%),1 (25%)
+6112316,2026-11-05T20:00:00.000Z,4,Europa League,Sturm Graz,10014,NK Celje,4622,Throws,18,15
+6112316,2026-11-05T20:00:00.000Z,4,Europa League,Sturm Graz,10014,NK Celje,4622,Touches in opposition box,43,12
+6112316,2026-11-05T20:00:00.000Z,4,Europa League,Sturm Graz,10014,NK Celje,4622,Offsides,0,1
+6112318,2026-10-15T16:45:00.000Z,2,Europa League,Lech Poznań,2182,Bayer Leverkusen,8178,Passes,370,584
+6112318,2026-10-15T16:45:00.000Z,2,Europa League,Lech Poznań,2182,Bayer Leverkusen,8178,Accurate passes,295 (80%),534 (91%)
+6112318,2026-10-15T16:45:00.000Z,2,Europa League,Lech Poznań,2182,Bayer Leverkusen,8178,Own half,206,271
+6112318,2026-10-15T16:45:00.000Z,2,Europa League,Lech Poznań,2182,Bayer Leverkusen,8178,Opposition half,89,263
+6112318,2026-10-15T16:45:00.000Z,2,Europa League,Lech Poznań,2182,Bayer Leverkusen,8178,Accurate long balls,16 (40%),30 (71%)
+6112318,2026-10-15T16:45:00.000Z,2,Europa League,Lech Poznań,2182,Bayer Leverkusen,8178,Accurate crosses,2 (22%),5 (25%)
+6112318,2026-10-15T16:45:00.000Z,2,Europa League,Lech Poznań,2182,Bayer Leverkusen,8178,Throws,20,14
+6112318,2026-10-15T16:45:00.000Z,2,Europa League,Lech Poznań,2182,Bayer Leverkusen,8178,Touches in opposition box,13,45
+6112318,2026-10-15T16:45:00.000Z,2,Europa League,Lech Poznań,2182,Bayer Leverkusen,8178,Offsides,1,4
+6112320,2026-10-22T16:45:00.000Z,3,Europa League,Lech Poznań,2182,Sunderland,8472,Passes,395,505
+6112320,2026-10-22T16:45:00.000Z,3,Europa League,Lech Poznań,2182,Sunderland,8472,Accurate passes,311 (79%),442 (88%)
+6112320,2026-10-22T16:45:00.000Z,3,Europa League,Lech Poznań,2182,Sunderland,8472,Own half,240,146
+6112320,2026-10-22T16:45:00.000Z,3,Europa League,Lech Poznań,2182,Sunderland,8472,Opposition half,71,296
+6112320,2026-10-22T16:45:00.000Z,3,Europa League,Lech Poznań,2182,Sunderland,8472,Accurate long balls,17 (28%),14 (31%)
+6112320,2026-10-22T16:45:00.000Z,3,Europa League,Lech Poznań,2182,Sunderland,8472,Accurate crosses,3 (30%),3 (11%)
+6112320,2026-10-22T16:45:00.000Z,3,Europa League,Lech Poznań,2182,Sunderland,8472,Throws,14,17
+6112320,2026-10-22T16:45:00.000Z,3,Europa League,Lech Poznań,2182,Sunderland,8472,Touches in opposition box,24,40
+6112320,2026-10-22T16:45:00.000Z,3,Europa League,Lech Poznań,2182,Sunderland,8472,Offsides,1,1
+6112322,2026-11-26T20:00:00.000Z,5,Europa League,Crystal Palace,9826,Real Sociedad,8560,Passes,412,535
+6112322,2026-11-26T20:00:00.000Z,5,Europa League,Crystal Palace,9826,Real Sociedad,8560,Accurate passes,331 (80%),454 (85%)
+6112322,2026-11-26T20:00:00.000Z,5,Europa League,Crystal Palace,9826,Real Sociedad,8560,Own half,211,232
+6112322,2026-11-26T20:00:00.000Z,5,Europa League,Crystal Palace,9826,Real Sociedad,8560,Opposition half,120,222
+6112322,2026-11-26T20:00:00.000Z,5,Europa League,Crystal Palace,9826,Real Sociedad,8560,Accurate long balls,27 (45%),20 (41%)
+6112322,2026-11-26T20:00:00.000Z,5,Europa League,Crystal Palace,9826,Real Sociedad,8560,Accurate crosses,2 (13%),5 (25%)
+6112322,2026-11-26T20:00:00.000Z,5,Europa League,Crystal Palace,9826,Real Sociedad,8560,Throws,15,21
+6112322,2026-11-26T20:00:00.000Z,5,Europa League,Crystal Palace,9826,Real Sociedad,8560,Touches in opposition box,26,32
+6112322,2026-11-26T20:00:00.000Z,5,Europa League,Crystal Palace,9826,Real Sociedad,8560,Offsides,0,1
+6112324,2026-09-17T19:00:00.000Z,1,Europa League,Crystal Palace,9826,Lech Poznań,2182,Passes,544,488
+6112324,2026-09-17T19:00:00.000Z,1,Europa League,Crystal Palace,9826,Lech Poznań,2182,Accurate passes,478 (88%),410 (84%)
+6112324,2026-09-17T19:00:00.000Z,1,Europa League,Crystal Palace,9826,Lech Poznań,2182,Own half,222,194
+6112324,2026-09-17T19:00:00.000Z,1,Europa League,Crystal Palace,9826,Lech Poznań,2182,Opposition half,256,216
+6112324,2026-09-17T19:00:00.000Z,1,Europa League,Crystal Palace,9826,Lech Poznań,2182,Accurate long balls,16 (48%),20 (54%)
+6112324,2026-09-17T19:00:00.000Z,1,Europa League,Crystal Palace,9826,Lech Poznań,2182,Accurate crosses,4 (27%),2 (13%)
+6112324,2026-09-17T19:00:00.000Z,1,Europa League,Crystal Palace,9826,Lech Poznań,2182,Throws,11,13
+6112324,2026-09-17T19:00:00.000Z,1,Europa League,Crystal Palace,9826,Lech Poznań,2182,Touches in opposition box,26,26
+6112324,2026-09-17T19:00:00.000Z,1,Europa League,Crystal Palace,9826,Lech Poznań,2182,Offsides,3,0
+6112325,2026-11-05T17:45:00.000Z,4,Europa League,Crystal Palace,9826,Hoffenheim,8226,Passes,514,428
+6112325,2026-11-05T17:45:00.000Z,4,Europa League,Crystal Palace,9826,Hoffenheim,8226,Accurate passes,421 (82%),335 (78%)
+6112325,2026-11-05T17:45:00.000Z,4,Europa League,Crystal Palace,9826,Hoffenheim,8226,Own half,179,152
+6112325,2026-11-05T17:45:00.000Z,4,Europa League,Crystal Palace,9826,Hoffenheim,8226,Opposition half,242,183
+6112325,2026-11-05T17:45:00.000Z,4,Europa League,Crystal Palace,9826,Hoffenheim,8226,Accurate long balls,19 (46%),43 (56%)
+6112325,2026-11-05T17:45:00.000Z,4,Europa League,Crystal Palace,9826,Hoffenheim,8226,Accurate crosses,4 (18%),5 (36%)
+6112325,2026-11-05T17:45:00.000Z,4,Europa League,Crystal Palace,9826,Hoffenheim,8226,Throws,18,10
+6112325,2026-11-05T17:45:00.000Z,4,Europa League,Crystal Palace,9826,Hoffenheim,8226,Touches in opposition box,21,32
+6112325,2026-11-05T17:45:00.000Z,4,Europa League,Crystal Palace,9826,Hoffenheim,8226,Offsides,2,1
+6112326,2026-10-22T19:00:00.000Z,3,Europa League,AFC Bournemouth,8678,Milan,8564,Passes,512,286
+6112326,2026-10-22T19:00:00.000Z,3,Europa League,AFC Bournemouth,8678,Milan,8564,Accurate passes,452 (88%),226 (79%)
+6112326,2026-10-22T19:00:00.000Z,3,Europa League,AFC Bournemouth,8678,Milan,8564,Own half,183,156
+6112326,2026-10-22T19:00:00.000Z,3,Europa League,AFC Bournemouth,8678,Milan,8564,Opposition half,269,70
+6112326,2026-10-22T19:00:00.000Z,3,Europa League,AFC Bournemouth,8678,Milan,8564,Accurate long balls,23 (61%),20 (43%)
+6112326,2026-10-22T19:00:00.000Z,3,Europa League,AFC Bournemouth,8678,Milan,8564,Accurate crosses,3 (16%),1 (9%)
+6112326,2026-10-22T19:00:00.000Z,3,Europa League,AFC Bournemouth,8678,Milan,8564,Throws,29,17
+6112326,2026-10-22T19:00:00.000Z,3,Europa League,AFC Bournemouth,8678,Milan,8564,Touches in opposition box,33,9
+6112326,2026-10-22T19:00:00.000Z,3,Europa League,AFC Bournemouth,8678,Milan,8564,Offsides,2,1
+6112328,2026-10-15T19:00:00.000Z,2,Europa League,AFC Bournemouth,8678,Sturm Graz,10014,Passes,464,291
+6112328,2026-10-15T19:00:00.000Z,2,Europa League,AFC Bournemouth,8678,Sturm Graz,10014,Accurate passes,380 (82%),203 (70%)
+6112328,2026-10-15T19:00:00.000Z,2,Europa League,AFC Bournemouth,8678,Sturm Graz,10014,Own half,142,101
+6112328,2026-10-15T19:00:00.000Z,2,Europa League,AFC Bournemouth,8678,Sturm Graz,10014,Opposition half,238,102
+6112328,2026-10-15T19:00:00.000Z,2,Europa League,AFC Bournemouth,8678,Sturm Graz,10014,Accurate long balls,35 (50%),23 (40%)
+6112328,2026-10-15T19:00:00.000Z,2,Europa League,AFC Bournemouth,8678,Sturm Graz,10014,Accurate crosses,10 (38%),1 (14%)
+6112328,2026-10-15T19:00:00.000Z,2,Europa League,AFC Bournemouth,8678,Sturm Graz,10014,Throws,32,18
+6112328,2026-10-15T19:00:00.000Z,2,Europa League,AFC Bournemouth,8678,Sturm Graz,10014,Touches in opposition box,32,13
+6112328,2026-10-15T19:00:00.000Z,2,Europa League,AFC Bournemouth,8678,Sturm Graz,10014,Offsides,1,2
+6112330,2026-09-16T19:00:00.000Z,1,Europa League,Sunderland,8472,AZ Alkmaar,10229,Passes,383,495
+6112330,2026-09-16T19:00:00.000Z,1,Europa League,Sunderland,8472,AZ Alkmaar,10229,Accurate passes,300 (78%),404 (82%)
+6112330,2026-09-16T19:00:00.000Z,1,Europa League,Sunderland,8472,AZ Alkmaar,10229,Own half,204,195
+6112330,2026-09-16T19:00:00.000Z,1,Europa League,Sunderland,8472,AZ Alkmaar,10229,Opposition half,96,209
+6112330,2026-09-16T19:00:00.000Z,1,Europa League,Sunderland,8472,AZ Alkmaar,10229,Accurate long balls,23 (55%),9 (22%)
+6112330,2026-09-16T19:00:00.000Z,1,Europa League,Sunderland,8472,AZ Alkmaar,10229,Accurate crosses,6 (24%),3 (38%)
+6112330,2026-09-16T19:00:00.000Z,1,Europa League,Sunderland,8472,AZ Alkmaar,10229,Throws,13,19
+6112330,2026-09-16T19:00:00.000Z,1,Europa League,Sunderland,8472,AZ Alkmaar,10229,Touches in opposition box,33,28
+6112330,2026-09-16T19:00:00.000Z,1,Europa League,Sunderland,8472,AZ Alkmaar,10229,Offsides,1,0
+6112331,2026-11-05T20:00:00.000Z,4,Europa League,Sunderland,8472,Dinamo Zagreb,10156,Passes,455,280
+6112331,2026-11-05T20:00:00.000Z,4,Europa League,Sunderland,8472,Dinamo Zagreb,10156,Accurate passes,382 (84%),194 (69%)
+6112331,2026-11-05T20:00:00.000Z,4,Europa League,Sunderland,8472,Dinamo Zagreb,10156,Own half,174,115
+6112331,2026-11-05T20:00:00.000Z,4,Europa League,Sunderland,8472,Dinamo Zagreb,10156,Opposition half,208,79
+6112331,2026-11-05T20:00:00.000Z,4,Europa League,Sunderland,8472,Dinamo Zagreb,10156,Accurate long balls,20 (50%),13 (21%)
+6112331,2026-11-05T20:00:00.000Z,4,Europa League,Sunderland,8472,Dinamo Zagreb,10156,Accurate crosses,8 (30%),1 (9%)
+6112331,2026-11-05T20:00:00.000Z,4,Europa League,Sunderland,8472,Dinamo Zagreb,10156,Throws,27,20
+6112331,2026-11-05T20:00:00.000Z,4,Europa League,Sunderland,8472,Dinamo Zagreb,10156,Touches in opposition box,33,8
+6112331,2026-11-05T20:00:00.000Z,4,Europa League,Sunderland,8472,Dinamo Zagreb,10156,Offsides,3,0
+6112332,2026-11-26T20:00:00.000Z,5,Europa League,Sunderland,8472,Jagiellonia Białystok,1957,Passes,439,437
+6112332,2026-11-26T20:00:00.000Z,5,Europa League,Sunderland,8472,Jagiellonia Białystok,1957,Accurate passes,339 (77%),328 (75%)
+6112332,2026-11-26T20:00:00.000Z,5,Europa League,Sunderland,8472,Jagiellonia Białystok,1957,Own half,143,193
+6112332,2026-11-26T20:00:00.000Z,5,Europa League,Sunderland,8472,Jagiellonia Białystok,1957,Opposition half,196,135
+6112332,2026-11-26T20:00:00.000Z,5,Europa League,Sunderland,8472,Jagiellonia Białystok,1957,Accurate long balls,23 (37%),28 (39%)
+6112332,2026-11-26T20:00:00.000Z,5,Europa League,Sunderland,8472,Jagiellonia Białystok,1957,Accurate crosses,3 (18%),4 (27%)
+6112332,2026-11-26T20:00:00.000Z,5,Europa League,Sunderland,8472,Jagiellonia Białystok,1957,Throws,21,17
+6112332,2026-11-26T20:00:00.000Z,5,Europa League,Sunderland,8472,Jagiellonia Białystok,1957,Touches in opposition box,32,25
+6112332,2026-11-26T20:00:00.000Z,5,Europa League,Sunderland,8472,Jagiellonia Białystok,1957,Offsides,0,0
+6112335,2026-10-22T19:00:00.000Z,3,Europa League,NK Celje,4622,Salzburg,10013,Passes,515,512
+6112335,2026-10-22T19:00:00.000Z,3,Europa League,NK Celje,4622,Salzburg,10013,Accurate passes,439 (85%),437 (85%)
+6112335,2026-10-22T19:00:00.000Z,3,Europa League,NK Celje,4622,Salzburg,10013,Own half,279,246
+6112335,2026-10-22T19:00:00.000Z,3,Europa League,NK Celje,4622,Salzburg,10013,Opposition half,160,191
+6112335,2026-10-22T19:00:00.000Z,3,Europa League,NK Celje,4622,Salzburg,10013,Accurate long balls,38 (69%),21 (48%)
+6112335,2026-10-22T19:00:00.000Z,3,Europa League,NK Celje,4622,Salzburg,10013,Accurate crosses,5 (31%),3 (23%)
+6112335,2026-10-22T19:00:00.000Z,3,Europa League,NK Celje,4622,Salzburg,10013,Throws,22,21
+6112335,2026-10-22T19:00:00.000Z,3,Europa League,NK Celje,4622,Salzburg,10013,Touches in opposition box,32,34
+6112335,2026-10-22T19:00:00.000Z,3,Europa League,NK Celje,4622,Salzburg,10013,Offsides,1,1
+6112336,2026-10-15T16:45:00.000Z,2,Europa League,NK Celje,4622,Omonia Nicosia,8044,Passes,668,427
+6112336,2026-10-15T16:45:00.000Z,2,Europa League,NK Celje,4622,Omonia Nicosia,8044,Accurate passes,594 (89%),351 (82%)
+6112336,2026-10-15T16:45:00.000Z,2,Europa League,NK Celje,4622,Omonia Nicosia,8044,Own half,292,230
+6112336,2026-10-15T16:45:00.000Z,2,Europa League,NK Celje,4622,Omonia Nicosia,8044,Opposition half,302,121
+6112336,2026-10-15T16:45:00.000Z,2,Europa League,NK Celje,4622,Omonia Nicosia,8044,Accurate long balls,17 (50%),26 (48%)
+6112336,2026-10-15T16:45:00.000Z,2,Europa League,NK Celje,4622,Omonia Nicosia,8044,Accurate crosses,5 (22%),2 (15%)
+6112336,2026-10-15T16:45:00.000Z,2,Europa League,NK Celje,4622,Omonia Nicosia,8044,Throws,16,9
+6112336,2026-10-15T16:45:00.000Z,2,Europa League,NK Celje,4622,Omonia Nicosia,8044,Touches in opposition box,28,25
+6112336,2026-10-15T16:45:00.000Z,2,Europa League,NK Celje,4622,Omonia Nicosia,8044,Offsides,2,1
+6112339,2026-10-22T19:00:00.000Z,3,Europa League,Jagiellonia Białystok,1957,Anderlecht,8635,Passes,360,512
+6112339,2026-10-22T19:00:00.000Z,3,Europa League,Jagiellonia Białystok,1957,Anderlecht,8635,Accurate passes,287 (80%),437 (85%)
+6112339,2026-10-22T19:00:00.000Z,3,Europa League,Jagiellonia Białystok,1957,Anderlecht,8635,Own half,222,170
+6112339,2026-10-22T19:00:00.000Z,3,Europa League,Jagiellonia Białystok,1957,Anderlecht,8635,Opposition half,65,267
+6112339,2026-10-22T19:00:00.000Z,3,Europa League,Jagiellonia Białystok,1957,Anderlecht,8635,Accurate long balls,21 (46%),27 (50%)
+6112339,2026-10-22T19:00:00.000Z,3,Europa League,Jagiellonia Białystok,1957,Anderlecht,8635,Accurate crosses,2 (20%),5 (28%)
+6112339,2026-10-22T19:00:00.000Z,3,Europa League,Jagiellonia Białystok,1957,Anderlecht,8635,Throws,13,15
+6112339,2026-10-22T19:00:00.000Z,3,Europa League,Jagiellonia Białystok,1957,Anderlecht,8635,Touches in opposition box,9,28
+6112339,2026-10-22T19:00:00.000Z,3,Europa League,Jagiellonia Białystok,1957,Anderlecht,8635,Offsides,2,0
+6112341,2026-10-15T19:00:00.000Z,2,Europa League,Jagiellonia Białystok,1957,Ararat Armenia,866109,Passes,388,524
+6112341,2026-10-15T19:00:00.000Z,2,Europa League,Jagiellonia Białystok,1957,Ararat Armenia,866109,Accurate passes,328 (85%),465 (89%)
+6112341,2026-10-15T19:00:00.000Z,2,Europa League,Jagiellonia Białystok,1957,Ararat Armenia,866109,Own half,206,232
+6112341,2026-10-15T19:00:00.000Z,2,Europa League,Jagiellonia Białystok,1957,Ararat Armenia,866109,Opposition half,122,233
+6112341,2026-10-15T19:00:00.000Z,2,Europa League,Jagiellonia Białystok,1957,Ararat Armenia,866109,Accurate long balls,25 (58%),29 (63%)
+6112341,2026-10-15T19:00:00.000Z,2,Europa League,Jagiellonia Białystok,1957,Ararat Armenia,866109,Accurate crosses,3 (25%),4 (22%)
+6112341,2026-10-15T19:00:00.000Z,2,Europa League,Jagiellonia Białystok,1957,Ararat Armenia,866109,Throws,13,13
+6112341,2026-10-15T19:00:00.000Z,2,Europa League,Jagiellonia Białystok,1957,Ararat Armenia,866109,Touches in opposition box,28,20
+6112341,2026-10-15T19:00:00.000Z,2,Europa League,Jagiellonia Białystok,1957,Ararat Armenia,866109,Offsides,6,0
+6112342,2026-10-22T19:00:00.000Z,3,Europa League,Omonia Nicosia,8044,Benfica,9772,Passes,390,710
+6112342,2026-10-22T19:00:00.000Z,3,Europa League,Omonia Nicosia,8044,Benfica,9772,Accurate passes,323 (83%),625 (88%)
+6112342,2026-10-22T19:00:00.000Z,3,Europa League,Omonia Nicosia,8044,Benfica,9772,Own half,220,265
+6112342,2026-10-22T19:00:00.000Z,3,Europa League,Omonia Nicosia,8044,Benfica,9772,Opposition half,103,360
+6112342,2026-10-22T19:00:00.000Z,3,Europa League,Omonia Nicosia,8044,Benfica,9772,Accurate long balls,29 (51%),25 (57%)
+6112342,2026-10-22T19:00:00.000Z,3,Europa League,Omonia Nicosia,8044,Benfica,9772,Accurate crosses,1 (8%),9 (53%)
+6112342,2026-10-22T19:00:00.000Z,3,Europa League,Omonia Nicosia,8044,Benfica,9772,Throws,17,14
+6112342,2026-10-22T19:00:00.000Z,3,Europa League,Omonia Nicosia,8044,Benfica,9772,Touches in opposition box,16,37
+6112342,2026-10-22T19:00:00.000Z,3,Europa League,Omonia Nicosia,8044,Benfica,9772,Offsides,2,1
+6112344,2026-09-16T16:45:00.000Z,1,Europa League,Omonia Nicosia,8044,Celta Vigo,9910,Passes,487,551
+6112344,2026-09-16T16:45:00.000Z,1,Europa League,Omonia Nicosia,8044,Celta Vigo,9910,Accurate passes,421 (86%),505 (92%)
+6112344,2026-09-16T16:45:00.000Z,1,Europa League,Omonia Nicosia,8044,Celta Vigo,9910,Own half,240,219
+6112344,2026-09-16T16:45:00.000Z,1,Europa League,Omonia Nicosia,8044,Celta Vigo,9910,Opposition half,181,286
+6112344,2026-09-16T16:45:00.000Z,1,Europa League,Omonia Nicosia,8044,Celta Vigo,9910,Accurate long balls,32 (55%),16 (64%)
+6112344,2026-09-16T16:45:00.000Z,1,Europa League,Omonia Nicosia,8044,Celta Vigo,9910,Accurate crosses,1 (13%),6 (23%)
+6112344,2026-09-16T16:45:00.000Z,1,Europa League,Omonia Nicosia,8044,Celta Vigo,9910,Throws,12,15
+6112344,2026-09-16T16:45:00.000Z,1,Europa League,Omonia Nicosia,8044,Celta Vigo,9910,Touches in opposition box,6,34
+6112344,2026-09-16T16:45:00.000Z,1,Europa League,Omonia Nicosia,8044,Celta Vigo,9910,Offsides,1,2
+6112346,2026-10-15T19:00:00.000Z,2,Europa League,Celta Vigo,9910,Juventus,9885,Passes,501,550
+6112346,2026-10-15T19:00:00.000Z,2,Europa League,Celta Vigo,9910,Juventus,9885,Accurate passes,428 (85%),482 (88%)
+6112346,2026-10-15T19:00:00.000Z,2,Europa League,Celta Vigo,9910,Juventus,9885,Own half,249,197
+6112346,2026-10-15T19:00:00.000Z,2,Europa League,Celta Vigo,9910,Juventus,9885,Opposition half,179,285
+6112346,2026-10-15T19:00:00.000Z,2,Europa League,Celta Vigo,9910,Juventus,9885,Accurate long balls,13 (33%),19 (53%)
+6112346,2026-10-15T19:00:00.000Z,2,Europa League,Celta Vigo,9910,Juventus,9885,Accurate crosses,3 (38%),6 (35%)
+6112346,2026-10-15T19:00:00.000Z,2,Europa League,Celta Vigo,9910,Juventus,9885,Throws,17,19
+6112346,2026-10-15T19:00:00.000Z,2,Europa League,Celta Vigo,9910,Juventus,9885,Touches in opposition box,17,46
+6112346,2026-10-15T19:00:00.000Z,2,Europa League,Celta Vigo,9910,Juventus,9885,Offsides,0,0
+6112347,2026-11-05T20:00:00.000Z,4,Europa League,Celta Vigo,9910,Union St.Gilloise,7978,Passes,600,417
+6112347,2026-11-05T20:00:00.000Z,4,Europa League,Celta Vigo,9910,Union St.Gilloise,7978,Accurate passes,527 (88%),346 (83%)
+6112347,2026-11-05T20:00:00.000Z,4,Europa League,Celta Vigo,9910,Union St.Gilloise,7978,Own half,234,175
+6112347,2026-11-05T20:00:00.000Z,4,Europa League,Celta Vigo,9910,Union St.Gilloise,7978,Opposition half,293,171
+6112347,2026-11-05T20:00:00.000Z,4,Europa League,Celta Vigo,9910,Union St.Gilloise,7978,Accurate long balls,15 (38%),17 (43%)
+6112347,2026-11-05T20:00:00.000Z,4,Europa League,Celta Vigo,9910,Union St.Gilloise,7978,Accurate crosses,7 (27%),2 (15%)
+6112347,2026-11-05T20:00:00.000Z,4,Europa League,Celta Vigo,9910,Union St.Gilloise,7978,Throws,20,20
+6112347,2026-11-05T20:00:00.000Z,4,Europa League,Celta Vigo,9910,Union St.Gilloise,7978,Touches in opposition box,27,26
+6112347,2026-11-05T20:00:00.000Z,4,Europa League,Celta Vigo,9910,Union St.Gilloise,7978,Offsides,1,1
+6112348,2026-11-26T17:45:00.000Z,5,Europa League,Celta Vigo,9910,AFC Bournemouth,8678,Passes,607,333
+6112348,2026-11-26T17:45:00.000Z,5,Europa League,Celta Vigo,9910,AFC Bournemouth,8678,Accurate passes,527 (87%),264 (79%)
+6112348,2026-11-26T17:45:00.000Z,5,Europa League,Celta Vigo,9910,AFC Bournemouth,8678,Own half,164,153
+6112348,2026-11-26T17:45:00.000Z,5,Europa League,Celta Vigo,9910,AFC Bournemouth,8678,Opposition half,363,111
+6112348,2026-11-26T17:45:00.000Z,5,Europa League,Celta Vigo,9910,AFC Bournemouth,8678,Accurate long balls,11 (42%),18 (36%)
+6112348,2026-11-26T17:45:00.000Z,5,Europa League,Celta Vigo,9910,AFC Bournemouth,8678,Accurate crosses,4 (25%),2 (18%)
+6112348,2026-11-26T17:45:00.000Z,5,Europa League,Celta Vigo,9910,AFC Bournemouth,8678,Throws,14,12
+6112348,2026-11-26T17:45:00.000Z,5,Europa League,Celta Vigo,9910,AFC Bournemouth,8678,Touches in opposition box,53,14
+6112348,2026-11-26T17:45:00.000Z,5,Europa League,Celta Vigo,9910,AFC Bournemouth,8678,Offsides,6,1
+6112350,2026-10-22T19:00:00.000Z,3,Europa League,Hoffenheim,8226,Lyon,9748,Passes,381,514
+6112350,2026-10-22T19:00:00.000Z,3,Europa League,Hoffenheim,8226,Lyon,9748,Accurate passes,316 (83%),424 (82%)
+6112350,2026-10-22T19:00:00.000Z,3,Europa League,Hoffenheim,8226,Lyon,9748,Own half,190,281
+6112350,2026-10-22T19:00:00.000Z,3,Europa League,Hoffenheim,8226,Lyon,9748,Opposition half,126,143
+6112350,2026-10-22T19:00:00.000Z,3,Europa League,Hoffenheim,8226,Lyon,9748,Accurate long balls,25 (52%),26 (49%)
+6112350,2026-10-22T19:00:00.000Z,3,Europa League,Hoffenheim,8226,Lyon,9748,Accurate crosses,6 (30%),3 (17%)
+6112350,2026-10-22T19:00:00.000Z,3,Europa League,Hoffenheim,8226,Lyon,9748,Throws,16,19
+6112350,2026-10-22T19:00:00.000Z,3,Europa League,Hoffenheim,8226,Lyon,9748,Touches in opposition box,36,25
+6112350,2026-10-22T19:00:00.000Z,3,Europa League,Hoffenheim,8226,Lyon,9748,Offsides,2,1
+6112352,2026-11-26T20:00:00.000Z,5,Europa League,Hoffenheim,8226,Sturm Graz,10014,Passes,491,312
+6112352,2026-11-26T20:00:00.000Z,5,Europa League,Hoffenheim,8226,Sturm Graz,10014,Accurate passes,395 (80%),226 (72%)
+6112352,2026-11-26T20:00:00.000Z,5,Europa League,Hoffenheim,8226,Sturm Graz,10014,Own half,185,95
+6112352,2026-11-26T20:00:00.000Z,5,Europa League,Hoffenheim,8226,Sturm Graz,10014,Opposition half,210,131
+6112352,2026-11-26T20:00:00.000Z,5,Europa League,Hoffenheim,8226,Sturm Graz,10014,Accurate long balls,35 (47%),34 (52%)
+6112352,2026-11-26T20:00:00.000Z,5,Europa League,Hoffenheim,8226,Sturm Graz,10014,Accurate crosses,6 (25%),2 (29%)
+6112352,2026-11-26T20:00:00.000Z,5,Europa League,Hoffenheim,8226,Sturm Graz,10014,Throws,20,28
+6112352,2026-11-26T20:00:00.000Z,5,Europa League,Hoffenheim,8226,Sturm Graz,10014,Touches in opposition box,38,23
+6112352,2026-11-26T20:00:00.000Z,5,Europa League,Hoffenheim,8226,Sturm Graz,10014,Offsides,1,1
+6112353,2026-10-15T19:00:00.000Z,2,Europa League,Hoffenheim,8226,Beşiktaş,10188,Passes,486,420
+6112353,2026-10-15T19:00:00.000Z,2,Europa League,Hoffenheim,8226,Beşiktaş,10188,Accurate passes,383 (79%),332 (79%)
+6112353,2026-10-15T19:00:00.000Z,2,Europa League,Hoffenheim,8226,Beşiktaş,10188,Own half,244,170
+6112353,2026-10-15T19:00:00.000Z,2,Europa League,Hoffenheim,8226,Beşiktaş,10188,Opposition half,139,162
+6112353,2026-10-15T19:00:00.000Z,2,Europa League,Hoffenheim,8226,Beşiktaş,10188,Accurate long balls,18 (36%),29 (43%)
+6112353,2026-10-15T19:00:00.000Z,2,Europa League,Hoffenheim,8226,Beşiktaş,10188,Accurate crosses,5 (28%),4 (31%)
+6112353,2026-10-15T19:00:00.000Z,2,Europa League,Hoffenheim,8226,Beşiktaş,10188,Throws,13,25
+6112353,2026-10-15T19:00:00.000Z,2,Europa League,Hoffenheim,8226,Beşiktaş,10188,Touches in opposition box,24,36
+6112353,2026-10-15T19:00:00.000Z,2,Europa League,Hoffenheim,8226,Beşiktaş,10188,Offsides,0,0
+6112354,2026-09-17T19:00:00.000Z,1,Europa League,Beşiktaş,10188,Marseille,8592,Passes,564,458
+6112354,2026-09-17T19:00:00.000Z,1,Europa League,Beşiktaş,10188,Marseille,8592,Accurate passes,493 (87%),395 (86%)
+6112354,2026-09-17T19:00:00.000Z,1,Europa League,Beşiktaş,10188,Marseille,8592,Own half,282,261
+6112354,2026-09-17T19:00:00.000Z,1,Europa League,Beşiktaş,10188,Marseille,8592,Opposition half,211,134
+6112354,2026-09-17T19:00:00.000Z,1,Europa League,Beşiktaş,10188,Marseille,8592,Accurate long balls,32 (53%),13 (41%)
+6112354,2026-09-17T19:00:00.000Z,1,Europa League,Beşiktaş,10188,Marseille,8592,Accurate crosses,3 (27%),2 (18%)
+6112354,2026-09-17T19:00:00.000Z,1,Europa League,Beşiktaş,10188,Marseille,8592,Throws,20,11
+6112354,2026-09-17T19:00:00.000Z,1,Europa League,Beşiktaş,10188,Marseille,8592,Touches in opposition box,29,21
+6112354,2026-09-17T19:00:00.000Z,1,Europa League,Beşiktaş,10188,Marseille,8592,Offsides,1,0
+6112356,2026-10-22T19:00:00.000Z,3,Europa League,Beşiktaş,10188,Crystal Palace,9826,Passes,518,355
+6112356,2026-10-22T19:00:00.000Z,3,Europa League,Beşiktaş,10188,Crystal Palace,9826,Accurate passes,428 (83%),261 (74%)
+6112356,2026-10-22T19:00:00.000Z,3,Europa League,Beşiktaş,10188,Crystal Palace,9826,Own half,229,138
+6112356,2026-10-22T19:00:00.000Z,3,Europa League,Beşiktaş,10188,Crystal Palace,9826,Opposition half,199,123
+6112356,2026-10-22T19:00:00.000Z,3,Europa League,Beşiktaş,10188,Crystal Palace,9826,Accurate long balls,24 (38%),18 (39%)
+6112356,2026-10-22T19:00:00.000Z,3,Europa League,Beşiktaş,10188,Crystal Palace,9826,Accurate crosses,3 (15%),2 (12%)
+6112356,2026-10-22T19:00:00.000Z,3,Europa League,Beşiktaş,10188,Crystal Palace,9826,Throws,30,18
+6112356,2026-10-22T19:00:00.000Z,3,Europa League,Beşiktaş,10188,Crystal Palace,9826,Touches in opposition box,10,24
+6112356,2026-10-22T19:00:00.000Z,3,Europa League,Beşiktaş,10188,Crystal Palace,9826,Offsides,0,2
+6112357,2026-11-26T17:45:00.000Z,5,Europa League,Beşiktaş,10188,Hapoel Beer Sheva,9754,Passes,506,439
+6112357,2026-11-26T17:45:00.000Z,5,Europa League,Beşiktaş,10188,Hapoel Beer Sheva,9754,Accurate passes,389 (77%),335 (76%)
+6112357,2026-11-26T17:45:00.000Z,5,Europa League,Beşiktaş,10188,Hapoel Beer Sheva,9754,Own half,189,195
+6112357,2026-11-26T17:45:00.000Z,5,Europa League,Beşiktaş,10188,Hapoel Beer Sheva,9754,Opposition half,200,140
+6112357,2026-11-26T17:45:00.000Z,5,Europa League,Beşiktaş,10188,Hapoel Beer Sheva,9754,Accurate long balls,30 (39%),20 (35%)
+6112357,2026-11-26T17:45:00.000Z,5,Europa League,Beşiktaş,10188,Hapoel Beer Sheva,9754,Accurate crosses,8 (31%),0 (0%)
+6112357,2026-11-26T17:45:00.000Z,5,Europa League,Beşiktaş,10188,Hapoel Beer Sheva,9754,Throws,15,11
+6112357,2026-11-26T17:45:00.000Z,5,Europa League,Beşiktaş,10188,Hapoel Beer Sheva,9754,Touches in opposition box,43,17
+6112357,2026-11-26T17:45:00.000Z,5,Europa League,Beşiktaş,10188,Hapoel Beer Sheva,9754,Offsides,3,0
+6112359,2026-11-26T20:00:00.000Z,5,Europa League,Torreense,212820,Celtic,9925,Passes,350,565
+6112359,2026-11-26T20:00:00.000Z,5,Europa League,Torreense,212820,Celtic,9925,Accurate passes,274 (78%),496 (88%)
+6112359,2026-11-26T20:00:00.000Z,5,Europa League,Torreense,212820,Celtic,9925,Own half,168,206
+6112359,2026-11-26T20:00:00.000Z,5,Europa League,Torreense,212820,Celtic,9925,Opposition half,106,290
+6112359,2026-11-26T20:00:00.000Z,5,Europa League,Torreense,212820,Celtic,9925,Accurate long balls,23 (40%),12 (50%)
+6112359,2026-11-26T20:00:00.000Z,5,Europa League,Torreense,212820,Celtic,9925,Accurate crosses,3 (23%),6 (25%)
+6112359,2026-11-26T20:00:00.000Z,5,Europa League,Torreense,212820,Celtic,9925,Throws,24,17
+6112359,2026-11-26T20:00:00.000Z,5,Europa League,Torreense,212820,Celtic,9925,Touches in opposition box,14,34
+6112359,2026-11-26T20:00:00.000Z,5,Europa League,Torreense,212820,Celtic,9925,Offsides,1,2
+6112360,2026-10-15T16:45:00.000Z,2,Europa League,Torreense,212820,Sunderland,8472,Passes,294,427
+6112360,2026-10-15T16:45:00.000Z,2,Europa League,Torreense,212820,Sunderland,8472,Accurate passes,213 (72%),363 (85%)
+6112360,2026-10-15T16:45:00.000Z,2,Europa League,Torreense,212820,Sunderland,8472,Own half,147,127
+6112360,2026-10-15T16:45:00.000Z,2,Europa League,Torreense,212820,Sunderland,8472,Opposition half,66,236
+6112360,2026-10-15T16:45:00.000Z,2,Europa League,Torreense,212820,Sunderland,8472,Accurate long balls,32 (41%),15 (38%)
+6112360,2026-10-15T16:45:00.000Z,2,Europa League,Torreense,212820,Sunderland,8472,Accurate crosses,2 (29%),10 (26%)
+6112360,2026-10-15T16:45:00.000Z,2,Europa League,Torreense,212820,Sunderland,8472,Throws,15,22
+6112360,2026-10-15T16:45:00.000Z,2,Europa League,Torreense,212820,Sunderland,8472,Touches in opposition box,4,47
+6112360,2026-10-15T16:45:00.000Z,2,Europa League,Torreense,212820,Sunderland,8472,Offsides,2,1
+6112361,2026-11-05T20:00:00.000Z,4,Europa League,Torreense,212820,Ararat Armenia,866109,Passes,333,479
+6112361,2026-11-05T20:00:00.000Z,4,Europa League,Torreense,212820,Ararat Armenia,866109,Accurate passes,274 (82%),421 (88%)
+6112361,2026-11-05T20:00:00.000Z,4,Europa League,Torreense,212820,Ararat Armenia,866109,Own half,180,157
+6112361,2026-11-05T20:00:00.000Z,4,Europa League,Torreense,212820,Ararat Armenia,866109,Opposition half,94,264
+6112361,2026-11-05T20:00:00.000Z,4,Europa League,Torreense,212820,Ararat Armenia,866109,Accurate long balls,18 (40%),23 (55%)
+6112361,2026-11-05T20:00:00.000Z,4,Europa League,Torreense,212820,Ararat Armenia,866109,Accurate crosses,6 (32%),7 (33%)
+6112361,2026-11-05T20:00:00.000Z,4,Europa League,Torreense,212820,Ararat Armenia,866109,Throws,20,12
+6112361,2026-11-05T20:00:00.000Z,4,Europa League,Torreense,212820,Ararat Armenia,866109,Touches in opposition box,19,33
+6112361,2026-11-05T20:00:00.000Z,4,Europa League,Torreense,212820,Ararat Armenia,866109,Offsides,2,4
+6112363,2026-09-16T19:00:00.000Z,1,Europa League,Hapoel Beer Sheva,9754,Dinamo Zagreb,10156,Passes,697,351
+6112363,2026-09-16T19:00:00.000Z,1,Europa League,Hapoel Beer Sheva,9754,Dinamo Zagreb,10156,Accurate passes,620 (89%),263 (75%)
+6112363,2026-09-16T19:00:00.000Z,1,Europa League,Hapoel Beer Sheva,9754,Dinamo Zagreb,10156,Own half,307,147
+6112363,2026-09-16T19:00:00.000Z,1,Europa League,Hapoel Beer Sheva,9754,Dinamo Zagreb,10156,Opposition half,313,116
+6112363,2026-09-16T19:00:00.000Z,1,Europa League,Hapoel Beer Sheva,9754,Dinamo Zagreb,10156,Accurate long balls,9 (31%),22 (37%)
+6112363,2026-09-16T19:00:00.000Z,1,Europa League,Hapoel Beer Sheva,9754,Dinamo Zagreb,10156,Accurate crosses,3 (14%),3 (27%)
+6112363,2026-09-16T19:00:00.000Z,1,Europa League,Hapoel Beer Sheva,9754,Dinamo Zagreb,10156,Throws,14,13
+6112363,2026-09-16T19:00:00.000Z,1,Europa League,Hapoel Beer Sheva,9754,Dinamo Zagreb,10156,Touches in opposition box,28,11
+6112363,2026-09-16T19:00:00.000Z,1,Europa League,Hapoel Beer Sheva,9754,Dinamo Zagreb,10156,Offsides,1,1
+6112365,2026-11-05T20:00:00.000Z,4,Europa League,Hapoel Beer Sheva,9754,OFI Crete,7753,Passes,575,338
+6112365,2026-11-05T20:00:00.000Z,4,Europa League,Hapoel Beer Sheva,9754,OFI Crete,7753,Accurate passes,503 (87%),258 (76%)
+6112365,2026-11-05T20:00:00.000Z,4,Europa League,Hapoel Beer Sheva,9754,OFI Crete,7753,Own half,278,130
+6112365,2026-11-05T20:00:00.000Z,4,Europa League,Hapoel Beer Sheva,9754,OFI Crete,7753,Opposition half,225,128
+6112365,2026-11-05T20:00:00.000Z,4,Europa League,Hapoel Beer Sheva,9754,OFI Crete,7753,Accurate long balls,17 (50%),23 (45%)
+6112365,2026-11-05T20:00:00.000Z,4,Europa League,Hapoel Beer Sheva,9754,OFI Crete,7753,Accurate crosses,4 (24%),3 (30%)
+6112365,2026-11-05T20:00:00.000Z,4,Europa League,Hapoel Beer Sheva,9754,OFI Crete,7753,Throws,22,16
+6112365,2026-11-05T20:00:00.000Z,4,Europa League,Hapoel Beer Sheva,9754,OFI Crete,7753,Touches in opposition box,30,20
+6112365,2026-11-05T20:00:00.000Z,4,Europa League,Hapoel Beer Sheva,9754,OFI Crete,7753,Offsides,0,2
+6112367,2026-11-26T20:00:00.000Z,5,Europa League,NEC Nijmegen,8464,Rennes,9851,Passes,468,426
+6112367,2026-11-26T20:00:00.000Z,5,Europa League,NEC Nijmegen,8464,Rennes,9851,Accurate passes,370 (79%),332 (78%)
+6112367,2026-11-26T20:00:00.000Z,5,Europa League,NEC Nijmegen,8464,Rennes,9851,Own half,198,212
+6112367,2026-11-26T20:00:00.000Z,5,Europa League,NEC Nijmegen,8464,Rennes,9851,Opposition half,172,120
+6112367,2026-11-26T20:00:00.000Z,5,Europa League,NEC Nijmegen,8464,Rennes,9851,Accurate long balls,22 (39%),25 (37%)
+6112367,2026-11-26T20:00:00.000Z,5,Europa League,NEC Nijmegen,8464,Rennes,9851,Accurate crosses,5 (45%),2 (15%)
+6112367,2026-11-26T20:00:00.000Z,5,Europa League,NEC Nijmegen,8464,Rennes,9851,Throws,18,24
+6112367,2026-11-26T20:00:00.000Z,5,Europa League,NEC Nijmegen,8464,Rennes,9851,Touches in opposition box,27,27
+6112367,2026-11-26T20:00:00.000Z,5,Europa League,NEC Nijmegen,8464,Rennes,9851,Offsides,0,2
+6112368,2026-11-05T17:45:00.000Z,4,Europa League,NEC Nijmegen,8464,Omonia Nicosia,8044,Passes,599,349
+6112368,2026-11-05T17:45:00.000Z,4,Europa League,NEC Nijmegen,8464,Omonia Nicosia,8044,Accurate passes,527 (88%),254 (73%)
+6112368,2026-11-05T17:45:00.000Z,4,Europa League,NEC Nijmegen,8464,Omonia Nicosia,8044,Own half,175,158
+6112368,2026-11-05T17:45:00.000Z,4,Europa League,NEC Nijmegen,8464,Omonia Nicosia,8044,Opposition half,352,96
+6112368,2026-11-05T17:45:00.000Z,4,Europa League,NEC Nijmegen,8464,Omonia Nicosia,8044,Accurate long balls,10 (29%),19 (33%)
+6112368,2026-11-05T17:45:00.000Z,4,Europa League,NEC Nijmegen,8464,Omonia Nicosia,8044,Accurate crosses,5 (20%),2 (15%)
+6112368,2026-11-05T17:45:00.000Z,4,Europa League,NEC Nijmegen,8464,Omonia Nicosia,8044,Throws,22,13
+6112368,2026-11-05T17:45:00.000Z,4,Europa League,NEC Nijmegen,8464,Omonia Nicosia,8044,Touches in opposition box,31,13
+6112368,2026-11-05T17:45:00.000Z,4,Europa League,NEC Nijmegen,8464,Omonia Nicosia,8044,Offsides,2,1
+6112369,2026-10-15T19:00:00.000Z,2,Europa League,NEC Nijmegen,8464,Levski Sofia,8632,Passes,440,450
+6112369,2026-10-15T19:00:00.000Z,2,Europa League,NEC Nijmegen,8464,Levski Sofia,8632,Accurate passes,355 (81%),363 (81%)
+6112369,2026-10-15T19:00:00.000Z,2,Europa League,NEC Nijmegen,8464,Levski Sofia,8632,Own half,146,271
+6112369,2026-10-15T19:00:00.000Z,2,Europa League,NEC Nijmegen,8464,Levski Sofia,8632,Opposition half,209,92
+6112369,2026-10-15T19:00:00.000Z,2,Europa League,NEC Nijmegen,8464,Levski Sofia,8632,Accurate long balls,27 (48%),30 (39%)
+6112369,2026-10-15T19:00:00.000Z,2,Europa League,NEC Nijmegen,8464,Levski Sofia,8632,Accurate crosses,7 (24%),2 (67%)
+6112369,2026-10-15T19:00:00.000Z,2,Europa League,NEC Nijmegen,8464,Levski Sofia,8632,Throws,17,18
+6112369,2026-10-15T19:00:00.000Z,2,Europa League,NEC Nijmegen,8464,Levski Sofia,8632,Touches in opposition box,51,15
+6112369,2026-10-15T19:00:00.000Z,2,Europa League,NEC Nijmegen,8464,Levski Sofia,8632,Offsides,1,1
+6112370,2026-10-22T16:45:00.000Z,3,Europa League,OFI Crete,7753,Bayer Leverkusen,8178,Passes,398,682
+6112370,2026-10-22T16:45:00.000Z,3,Europa League,OFI Crete,7753,Bayer Leverkusen,8178,Accurate passes,330 (83%),626 (92%)
+6112370,2026-10-22T16:45:00.000Z,3,Europa League,OFI Crete,7753,Bayer Leverkusen,8178,Own half,233,261
+6112370,2026-10-22T16:45:00.000Z,3,Europa League,OFI Crete,7753,Bayer Leverkusen,8178,Opposition half,97,365
+6112370,2026-10-22T16:45:00.000Z,3,Europa League,OFI Crete,7753,Bayer Leverkusen,8178,Accurate long balls,22 (41%),24 (73%)
+6112370,2026-10-22T16:45:00.000Z,3,Europa League,OFI Crete,7753,Bayer Leverkusen,8178,Accurate crosses,2 (13%),8 (32%)
+6112370,2026-10-22T16:45:00.000Z,3,Europa League,OFI Crete,7753,Bayer Leverkusen,8178,Throws,7,11
+6112370,2026-10-22T16:45:00.000Z,3,Europa League,OFI Crete,7753,Bayer Leverkusen,8178,Touches in opposition box,8,42
+6112370,2026-10-22T16:45:00.000Z,3,Europa League,OFI Crete,7753,Bayer Leverkusen,8178,Offsides,0,1
+6112371,2026-11-26T20:00:00.000Z,5,Europa League,OFI Crete,7753,Anderlecht,8635,Passes,448,480
+6112371,2026-11-26T20:00:00.000Z,5,Europa League,OFI Crete,7753,Anderlecht,8635,Accurate passes,372 (83%),414 (86%)
+6112371,2026-11-26T20:00:00.000Z,5,Europa League,OFI Crete,7753,Anderlecht,8635,Own half,238,216
+6112371,2026-11-26T20:00:00.000Z,5,Europa League,OFI Crete,7753,Anderlecht,8635,Opposition half,134,198
+6112371,2026-11-26T20:00:00.000Z,5,Europa League,OFI Crete,7753,Anderlecht,8635,Accurate long balls,26 (46%),26 (52%)
+6112371,2026-11-26T20:00:00.000Z,5,Europa League,OFI Crete,7753,Anderlecht,8635,Accurate crosses,3 (25%),4 (24%)
+6112371,2026-11-26T20:00:00.000Z,5,Europa League,OFI Crete,7753,Anderlecht,8635,Throws,12,15
+6112371,2026-11-26T20:00:00.000Z,5,Europa League,OFI Crete,7753,Anderlecht,8635,Touches in opposition box,7,25
+6112371,2026-11-26T20:00:00.000Z,5,Europa League,OFI Crete,7753,Anderlecht,8635,Offsides,3,2
+6112373,2026-09-17T16:45:00.000Z,1,Europa League,OFI Crete,7753,Hoffenheim,8226,Passes,260,526
+6112373,2026-09-17T16:45:00.000Z,1,Europa League,OFI Crete,7753,Hoffenheim,8226,Accurate passes,166 (64%),450 (86%)
+6112373,2026-09-17T16:45:00.000Z,1,Europa League,OFI Crete,7753,Hoffenheim,8226,Own half,123,180
+6112373,2026-09-17T16:45:00.000Z,1,Europa League,OFI Crete,7753,Hoffenheim,8226,Opposition half,43,270
+6112373,2026-09-17T16:45:00.000Z,1,Europa League,OFI Crete,7753,Hoffenheim,8226,Accurate long balls,26 (36%),26 (59%)
+6112373,2026-09-17T16:45:00.000Z,1,Europa League,OFI Crete,7753,Hoffenheim,8226,Accurate crosses,2 (25%),14 (44%)
+6112373,2026-09-17T16:45:00.000Z,1,Europa League,OFI Crete,7753,Hoffenheim,8226,Throws,15,24
+6112373,2026-09-17T16:45:00.000Z,1,Europa League,OFI Crete,7753,Hoffenheim,8226,Touches in opposition box,11,57
+6112373,2026-09-17T16:45:00.000Z,1,Europa League,OFI Crete,7753,Hoffenheim,8226,Offsides,2,3
+6112374,2026-10-22T19:00:00.000Z,3,Europa League,Lillestrøm,8476,Real Sociedad,8560,Passes,476,622
+6112374,2026-10-22T19:00:00.000Z,3,Europa League,Lillestrøm,8476,Real Sociedad,8560,Accurate passes,423 (89%),558 (90%)
+6112374,2026-10-22T19:00:00.000Z,3,Europa League,Lillestrøm,8476,Real Sociedad,8560,Own half,213,270
+6112374,2026-10-22T19:00:00.000Z,3,Europa League,Lillestrøm,8476,Real Sociedad,8560,Opposition half,210,288
+6112374,2026-10-22T19:00:00.000Z,3,Europa League,Lillestrøm,8476,Real Sociedad,8560,Accurate long balls,20 (61%),31 (63%)
+6112374,2026-10-22T19:00:00.000Z,3,Europa League,Lillestrøm,8476,Real Sociedad,8560,Accurate crosses,1 (13%),1 (17%)
+6112374,2026-10-22T19:00:00.000Z,3,Europa League,Lillestrøm,8476,Real Sociedad,8560,Throws,10,13
+6112374,2026-10-22T19:00:00.000Z,3,Europa League,Lillestrøm,8476,Real Sociedad,8560,Touches in opposition box,31,36
+6112374,2026-10-22T19:00:00.000Z,3,Europa League,Lillestrøm,8476,Real Sociedad,8560,Offsides,1,1
+6112375,2026-11-05T17:45:00.000Z,4,Europa League,Lillestrøm,8476,Viktoria Plzeň,6033,Passes,643,353
+6112375,2026-11-05T17:45:00.000Z,4,Europa League,Lillestrøm,8476,Viktoria Plzeň,6033,Accurate passes,541 (84%),276 (78%)
+6112375,2026-11-05T17:45:00.000Z,4,Europa League,Lillestrøm,8476,Viktoria Plzeň,6033,Own half,266,129
+6112375,2026-11-05T17:45:00.000Z,4,Europa League,Lillestrøm,8476,Viktoria Plzeň,6033,Opposition half,275,147
+6112375,2026-11-05T17:45:00.000Z,4,Europa League,Lillestrøm,8476,Viktoria Plzeň,6033,Accurate long balls,27 (37%),37 (56%)
+6112375,2026-11-05T17:45:00.000Z,4,Europa League,Lillestrøm,8476,Viktoria Plzeň,6033,Accurate crosses,2 (14%),4 (33%)
+6112375,2026-11-05T17:45:00.000Z,4,Europa League,Lillestrøm,8476,Viktoria Plzeň,6033,Throws,17,13
+6112375,2026-11-05T17:45:00.000Z,4,Europa League,Lillestrøm,8476,Viktoria Plzeň,6033,Touches in opposition box,13,28
+6112375,2026-11-05T17:45:00.000Z,4,Europa League,Lillestrøm,8476,Viktoria Plzeň,6033,Offsides,3,1
+6112377,2026-09-17T19:00:00.000Z,1,Europa League,Lillestrøm,8476,Torreense,212820,Passes,559,281
+6112377,2026-09-17T19:00:00.000Z,1,Europa League,Lillestrøm,8476,Torreense,212820,Accurate passes,486 (87%),211 (75%)
+6112377,2026-09-17T19:00:00.000Z,1,Europa League,Lillestrøm,8476,Torreense,212820,Own half,202,119
+6112377,2026-09-17T19:00:00.000Z,1,Europa League,Lillestrøm,8476,Torreense,212820,Opposition half,284,92
+6112377,2026-09-17T19:00:00.000Z,1,Europa League,Lillestrøm,8476,Torreense,212820,Accurate long balls,25 (60%),26 (41%)
+6112377,2026-09-17T19:00:00.000Z,1,Europa League,Lillestrøm,8476,Torreense,212820,Accurate crosses,5 (20%),6 (55%)
+6112377,2026-09-17T19:00:00.000Z,1,Europa League,Lillestrøm,8476,Torreense,212820,Throws,14,18
+6112377,2026-09-17T19:00:00.000Z,1,Europa League,Lillestrøm,8476,Torreense,212820,Touches in opposition box,31,11
+6112377,2026-09-17T19:00:00.000Z,1,Europa League,Lillestrøm,8476,Torreense,212820,Offsides,1,0
+6112379,2026-09-17T16:45:00.000Z,1,Europa League,Levski Sofia,8632,Salzburg,10013,Passes,464,471
+6112379,2026-09-17T16:45:00.000Z,1,Europa League,Levski Sofia,8632,Salzburg,10013,Accurate passes,401 (86%),404 (86%)
+6112379,2026-09-17T16:45:00.000Z,1,Europa League,Levski Sofia,8632,Salzburg,10013,Own half,254,260
+6112379,2026-09-17T16:45:00.000Z,1,Europa League,Levski Sofia,8632,Salzburg,10013,Opposition half,147,144
+6112379,2026-09-17T16:45:00.000Z,1,Europa League,Levski Sofia,8632,Salzburg,10013,Accurate long balls,35 (55%),25 (56%)
+6112379,2026-09-17T16:45:00.000Z,1,Europa League,Levski Sofia,8632,Salzburg,10013,Accurate crosses,5 (22%),2 (13%)
+6112379,2026-09-17T16:45:00.000Z,1,Europa League,Levski Sofia,8632,Salzburg,10013,Throws,20,17
+6112379,2026-09-17T16:45:00.000Z,1,Europa League,Levski Sofia,8632,Salzburg,10013,Touches in opposition box,14,22
+6112379,2026-09-17T16:45:00.000Z,1,Europa League,Levski Sofia,8632,Salzburg,10013,Offsides,0,0
+6112380,2026-11-05T17:45:00.000Z,4,Europa League,Levski Sofia,8632,Jagiellonia Białystok,1957,Passes,447,489
+6112380,2026-11-05T17:45:00.000Z,4,Europa League,Levski Sofia,8632,Jagiellonia Białystok,1957,Accurate passes,383 (86%),405 (83%)
+6112380,2026-11-05T17:45:00.000Z,4,Europa League,Levski Sofia,8632,Jagiellonia Białystok,1957,Own half,239,229
+6112380,2026-11-05T17:45:00.000Z,4,Europa League,Levski Sofia,8632,Jagiellonia Białystok,1957,Opposition half,144,176
+6112380,2026-11-05T17:45:00.000Z,4,Europa League,Levski Sofia,8632,Jagiellonia Białystok,1957,Accurate long balls,32 (53%),12 (40%)
+6112380,2026-11-05T17:45:00.000Z,4,Europa League,Levski Sofia,8632,Jagiellonia Białystok,1957,Accurate crosses,8 (57%),4 (31%)
+6112380,2026-11-05T17:45:00.000Z,4,Europa League,Levski Sofia,8632,Jagiellonia Białystok,1957,Throws,19,16
+6112380,2026-11-05T17:45:00.000Z,4,Europa League,Levski Sofia,8632,Jagiellonia Białystok,1957,Touches in opposition box,19,26
+6112380,2026-11-05T17:45:00.000Z,4,Europa League,Levski Sofia,8632,Jagiellonia Białystok,1957,Offsides,1,1
+6112382,2026-10-22T16:45:00.000Z,3,Europa League,Ararat Armenia,866109,AZ Alkmaar,10229,Passes,365,572
+6112382,2026-10-22T16:45:00.000Z,3,Europa League,Ararat Armenia,866109,AZ Alkmaar,10229,Accurate passes,276 (76%),491 (86%)
+6112382,2026-10-22T16:45:00.000Z,3,Europa League,Ararat Armenia,866109,AZ Alkmaar,10229,Own half,165,247
+6112382,2026-10-22T16:45:00.000Z,3,Europa League,Ararat Armenia,866109,AZ Alkmaar,10229,Opposition half,111,244
+6112382,2026-10-22T16:45:00.000Z,3,Europa League,Ararat Armenia,866109,AZ Alkmaar,10229,Accurate long balls,26 (43%),26 (46%)
+6112382,2026-10-22T16:45:00.000Z,3,Europa League,Ararat Armenia,866109,AZ Alkmaar,10229,Accurate crosses,0 (0%),5 (33%)
+6112382,2026-10-22T16:45:00.000Z,3,Europa League,Ararat Armenia,866109,AZ Alkmaar,10229,Throws,21,16
+6112382,2026-10-22T16:45:00.000Z,3,Europa League,Ararat Armenia,866109,AZ Alkmaar,10229,Touches in opposition box,12,24
+6112382,2026-10-22T16:45:00.000Z,3,Europa League,Ararat Armenia,866109,AZ Alkmaar,10229,Offsides,2,0
+6112383,2026-09-16T16:45:00.000Z,1,Europa League,Ararat Armenia,866109,Sparta Prague,10247,Passes,354,475
+6112383,2026-09-16T16:45:00.000Z,1,Europa League,Ararat Armenia,866109,Sparta Prague,10247,Accurate passes,295 (83%),424 (89%)
+6112383,2026-09-16T16:45:00.000Z,1,Europa League,Ararat Armenia,866109,Sparta Prague,10247,Own half,214,230
+6112383,2026-09-16T16:45:00.000Z,1,Europa League,Ararat Armenia,866109,Sparta Prague,10247,Opposition half,81,194
+6112383,2026-09-16T16:45:00.000Z,1,Europa League,Ararat Armenia,866109,Sparta Prague,10247,Accurate long balls,17 (34%),22 (63%)
+6112383,2026-09-16T16:45:00.000Z,1,Europa League,Ararat Armenia,866109,Sparta Prague,10247,Accurate crosses,3 (50%),9 (24%)
+6112383,2026-09-16T16:45:00.000Z,1,Europa League,Ararat Armenia,866109,Sparta Prague,10247,Throws,12,13
+6112383,2026-09-16T16:45:00.000Z,1,Europa League,Ararat Armenia,866109,Sparta Prague,10247,Touches in opposition box,14,36
+6112383,2026-09-16T16:45:00.000Z,1,Europa League,Ararat Armenia,866109,Sparta Prague,10247,Offsides,2,2

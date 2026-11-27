@@ -1,0 +1,271 @@
+match_id,match_date,match_round,league_name,home_team,home_team_id,away_team,away_team_id,stat,home,away
+6106234,2026-10-20T19:00:00.000Z,3,Champions League,Paris Saint-Germain,9847,Barcelona,8634,Yellow cards,0,1
+6106234,2026-10-20T19:00:00.000Z,3,Champions League,Paris Saint-Germain,9847,Barcelona,8634,Red cards,0,0
+6106234,2026-10-20T19:00:00.000Z,3,Champions League,Paris Saint-Germain,9847,Barcelona,8634,Fouls committed,11,10
+6106235,2026-11-25T20:00:00.000Z,5,Champions League,Paris Saint-Germain,9847,Roma,8686,Yellow cards,0,2
+6106235,2026-11-25T20:00:00.000Z,5,Champions League,Paris Saint-Germain,9847,Roma,8686,Red cards,0,0
+6106235,2026-11-25T20:00:00.000Z,5,Champions League,Paris Saint-Germain,9847,Roma,8686,Fouls committed,5,18
+6106237,2026-09-09T19:00:00.000Z,1,Champions League,Paris Saint-Germain,9847,Slovan Bratislava,6019,Yellow cards,0,1
+6106237,2026-09-09T19:00:00.000Z,1,Champions League,Paris Saint-Germain,9847,Slovan Bratislava,6019,Red cards,0,0
+6106237,2026-09-09T19:00:00.000Z,1,Champions League,Paris Saint-Germain,9847,Slovan Bratislava,6019,Fouls committed,8,6
+6106238,2026-10-21T19:00:00.000Z,3,Champions League,Bayern München,9823,Arsenal,9825,Yellow cards,0,2
+6106238,2026-10-21T19:00:00.000Z,3,Champions League,Bayern München,9823,Arsenal,9825,Red cards,0,0
+6106238,2026-10-21T19:00:00.000Z,3,Champions League,Bayern München,9823,Arsenal,9825,Fouls committed,15,6
+6106240,2026-09-10T19:00:00.000Z,1,Champions League,Bayern München,9823,Bodø/Glimt,8402,Yellow cards,0,1
+6106240,2026-09-10T19:00:00.000Z,1,Champions League,Bayern München,9823,Bodø/Glimt,8402,Red cards,0,1
+6106240,2026-09-10T19:00:00.000Z,1,Champions League,Bayern München,9823,Bodø/Glimt,8402,Fouls committed,5,8
+6106242,2026-09-08T19:00:00.000Z,1,Champions League,Real Madrid,8633,Inter,8636,Yellow cards,1,3
+6106242,2026-09-08T19:00:00.000Z,1,Champions League,Real Madrid,8633,Inter,8636,Red cards,0,0
+6106242,2026-09-08T19:00:00.000Z,1,Champions League,Real Madrid,8633,Inter,8636,Fouls committed,12,10
+6106243,2026-11-24T20:00:00.000Z,5,Champions League,Real Madrid,8633,PSV Eindhoven,8640,Yellow cards,3,1
+6106243,2026-11-24T20:00:00.000Z,5,Champions League,Real Madrid,8633,PSV Eindhoven,8640,Red cards,0,0
+6106243,2026-11-24T20:00:00.000Z,5,Champions League,Real Madrid,8633,PSV Eindhoven,8640,Fouls committed,6,11
+6106244,2026-10-21T19:00:00.000Z,3,Champions League,Real Madrid,8633,RB Leipzig,178475,Yellow cards,1,1
+6106244,2026-10-21T19:00:00.000Z,3,Champions League,Real Madrid,8633,RB Leipzig,178475,Red cards,0,0
+6106244,2026-10-21T19:00:00.000Z,3,Champions League,Real Madrid,8633,RB Leipzig,178475,Fouls committed,13,12
+6106246,2026-09-09T19:00:00.000Z,1,Champions League,Liverpool,8650,Atlético Madrid,9906,Yellow cards,1,1
+6106246,2026-09-09T19:00:00.000Z,1,Champions League,Liverpool,8650,Atlético Madrid,9906,Red cards,0,0
+6106246,2026-09-09T19:00:00.000Z,1,Champions League,Liverpool,8650,Atlético Madrid,9906,Fouls committed,11,10
+6106248,2026-10-20T19:00:00.000Z,3,Champions League,Liverpool,8650,Villarreal,10205,Yellow cards,0,2
+6106248,2026-10-20T19:00:00.000Z,3,Champions League,Liverpool,8650,Villarreal,10205,Red cards,0,0
+6106248,2026-10-20T19:00:00.000Z,3,Champions League,Liverpool,8650,Villarreal,10205,Fouls committed,12,10
+6106251,2026-10-13T19:00:00.000Z,League Stage - Round 2,UEFA Champions League,Inter,8636,Club Brugge,8342,Yellow cards,2,4
+6106251,2026-10-13T19:00:00.000Z,League Stage - Round 2,UEFA Champions League,Inter,8636,Club Brugge,8342,Red cards,0,0
+6106251,2026-10-13T19:00:00.000Z,League Stage - Round 2,UEFA Champions League,Inter,8636,Club Brugge,8342,Fouls committed,6,13
+6106252,2026-10-21T19:00:00.000Z,3,Champions League,Inter,8636,Shakhtar Donetsk,9728,Yellow cards,2,2
+6106252,2026-10-21T19:00:00.000Z,3,Champions League,Inter,8636,Shakhtar Donetsk,9728,Red cards,1,0
+6106252,2026-10-21T19:00:00.000Z,3,Champions League,Inter,8636,Shakhtar Donetsk,9728,Fouls committed,9,10
+6106253,2026-11-25T20:00:00.000Z,5,Champions League,Inter,8636,VfB Stuttgart,10269,Yellow cards,2,1
+6106253,2026-11-25T20:00:00.000Z,5,Champions League,Inter,8636,VfB Stuttgart,10269,Red cards,0,0
+6106253,2026-11-25T20:00:00.000Z,5,Champions League,Inter,8636,VfB Stuttgart,10269,Fouls committed,9,10
+6106254,2026-10-14T19:00:00.000Z,2,Champions League,Manchester City,8456,Paris Saint-Germain,9847,Yellow cards,1,1
+6106254,2026-10-14T19:00:00.000Z,2,Champions League,Manchester City,8456,Paris Saint-Germain,9847,Red cards,0,0
+6106254,2026-10-14T19:00:00.000Z,2,Champions League,Manchester City,8456,Paris Saint-Germain,9847,Fouls committed,10,11
+6106256,2026-11-24T20:00:00.000Z,5,Champions League,Manchester City,8456,Napoli,9875,Yellow cards,2,0
+6106256,2026-11-24T20:00:00.000Z,5,Champions League,Manchester City,8456,Napoli,9875,Red cards,0,0
+6106256,2026-11-24T20:00:00.000Z,5,Champions League,Manchester City,8456,Napoli,9875,Fouls committed,9,9
+6106257,2026-10-20T19:00:00.000Z,3,Champions League,Manchester City,8456,AEK Athens,8563,Yellow cards,1,0
+6106257,2026-10-20T19:00:00.000Z,3,Champions League,Manchester City,8456,AEK Athens,8563,Red cards,0,0
+6106257,2026-10-20T19:00:00.000Z,3,Champions League,Manchester City,8456,AEK Athens,8563,Fouls committed,6,10
+6106259,2026-11-24T20:00:00.000Z,5,Champions League,Arsenal,9825,Borussia Dortmund,9789,Yellow cards,0,0
+6106259,2026-11-24T20:00:00.000Z,5,Champions League,Arsenal,9825,Borussia Dortmund,9789,Red cards,0,0
+6106259,2026-11-24T20:00:00.000Z,5,Champions League,Arsenal,9825,Borussia Dortmund,9789,Fouls committed,7,13
+6106260,2026-10-13T19:00:00.000Z,2,Champions League,Arsenal,9825,Lille,8639,Yellow cards,2,1
+6106260,2026-10-13T19:00:00.000Z,2,Champions League,Arsenal,9825,Lille,8639,Red cards,0,0
+6106260,2026-10-13T19:00:00.000Z,2,Champions League,Arsenal,9825,Lille,8639,Fouls committed,13,9
+6106263,2026-11-03T20:00:00.000Z,4,Champions League,Barcelona,8634,Aston Villa,10252,Yellow cards,1,3
+6106263,2026-11-03T20:00:00.000Z,4,Champions League,Barcelona,8634,Aston Villa,10252,Red cards,0,0
+6106263,2026-11-03T20:00:00.000Z,4,Champions League,Barcelona,8634,Aston Villa,10252,Fouls committed,14,9
+6106264,2026-09-09T16:45:00.000Z,1,Champions League,Barcelona,8634,Feyenoord,10235,Yellow cards,1,1
+6106264,2026-09-09T16:45:00.000Z,1,Champions League,Barcelona,8634,Feyenoord,10235,Red cards,0,0
+6106264,2026-09-09T16:45:00.000Z,1,Champions League,Barcelona,8634,Feyenoord,10235,Fouls committed,10,12
+6106266,2026-11-03T20:00:00.000Z,4,Champions League,Atlético Madrid,9906,Bayern München,9823,Yellow cards,1,2
+6106266,2026-11-03T20:00:00.000Z,4,Champions League,Atlético Madrid,9906,Bayern München,9823,Red cards,0,0
+6106266,2026-11-03T20:00:00.000Z,4,Champions League,Atlético Madrid,9906,Bayern München,9823,Fouls committed,13,3
+6106267,2026-10-13T19:00:00.000Z,League Stage - Round 2,UEFA Champions League,Atlético Madrid,9906,Manchester United,10260,Yellow cards,1,1
+6106267,2026-10-13T19:00:00.000Z,League Stage - Round 2,UEFA Champions League,Atlético Madrid,9906,Manchester United,10260,Red cards,0,1
+6106267,2026-10-13T19:00:00.000Z,League Stage - Round 2,UEFA Champions League,Atlético Madrid,9906,Manchester United,10260,Fouls committed,11,13
+6106269,2026-11-25T20:00:00.000Z,5,Champions League,Atlético Madrid,9906,Viking,8478,Yellow cards,0,1
+6106269,2026-11-25T20:00:00.000Z,5,Champions League,Atlético Madrid,9906,Viking,8478,Red cards,0,1
+6106269,2026-11-25T20:00:00.000Z,5,Champions League,Atlético Madrid,9906,Viking,8478,Fouls committed,7,9
+6106271,2026-11-04T20:00:00.000Z,4,Champions League,Borussia Dortmund,9789,Real Betis,8603,Yellow cards,4,4
+6106271,2026-11-04T20:00:00.000Z,4,Champions League,Borussia Dortmund,9789,Real Betis,8603,Red cards,0,0
+6106271,2026-11-04T20:00:00.000Z,4,Champions League,Borussia Dortmund,9789,Real Betis,8603,Fouls committed,15,13
+6106272,2026-09-08T19:00:00.000Z,1,Champions League,Borussia Dortmund,9789,Villarreal,10205,Yellow cards,1,3
+6106272,2026-09-08T19:00:00.000Z,1,Champions League,Borussia Dortmund,9789,Villarreal,10205,Red cards,0,0
+6106272,2026-09-08T19:00:00.000Z,1,Champions League,Borussia Dortmund,9789,Villarreal,10205,Fouls committed,15,10
+6106274,2026-10-14T19:00:00.000Z,2,Champions League,Roma,8686,Real Madrid,8633,Yellow cards,3,1
+6106274,2026-10-14T19:00:00.000Z,2,Champions League,Roma,8686,Real Madrid,8633,Red cards,0,0
+6106274,2026-10-14T19:00:00.000Z,2,Champions League,Roma,8686,Real Madrid,8633,Fouls committed,15,8
+6106277,2026-10-20T19:00:00.000Z,3,Champions League,Roma,8686,Slovan Bratislava,6019,Yellow cards,0,3
+6106277,2026-10-20T19:00:00.000Z,3,Champions League,Roma,8686,Slovan Bratislava,6019,Red cards,0,0
+6106277,2026-10-20T19:00:00.000Z,3,Champions League,Roma,8686,Slovan Bratislava,6019,Fouls committed,10,10
+6106279,2026-11-25T20:00:00.000Z,5,Champions League,Sporting CP,9768,Manchester United,10260,Yellow cards,2,1
+6106279,2026-11-25T20:00:00.000Z,5,Champions League,Sporting CP,9768,Manchester United,10260,Red cards,0,1
+6106279,2026-11-25T20:00:00.000Z,5,Champions League,Sporting CP,9768,Manchester United,10260,Fouls committed,18,13
+6106280,2026-09-09T19:00:00.000Z,1,Champions League,Sporting CP,9768,Galatasaray,8637,Yellow cards,2,3
+6106280,2026-09-09T19:00:00.000Z,1,Champions League,Sporting CP,9768,Galatasaray,8637,Red cards,0,0
+6106280,2026-09-09T19:00:00.000Z,1,Champions League,Sporting CP,9768,Galatasaray,8637,Fouls committed,13,11
+6106281,2026-10-21T19:00:00.000Z,3,Champions League,Sporting CP,9768,LASK,9977,Yellow cards,2,5
+6106281,2026-10-21T19:00:00.000Z,3,Champions League,Sporting CP,9768,LASK,9977,Red cards,0,0
+6106281,2026-10-21T19:00:00.000Z,3,Champions League,Sporting CP,9768,LASK,9977,Fouls committed,10,22
+6106284,2026-10-14T19:00:00.000Z,League Stage - Round 2,UEFA Champions League,Aston Villa,10252,Fenerbahçe,8695,Yellow cards,0,2
+6106284,2026-10-14T19:00:00.000Z,League Stage - Round 2,UEFA Champions League,Aston Villa,10252,Fenerbahçe,8695,Red cards,0,0
+6106284,2026-10-14T19:00:00.000Z,League Stage - Round 2,UEFA Champions League,Aston Villa,10252,Fenerbahçe,8695,Fouls committed,12,6
+6106285,2026-10-21T19:00:00.000Z,3,Champions League,Aston Villa,10252,Viking,8478,Yellow cards,0,0
+6106285,2026-10-21T19:00:00.000Z,3,Champions League,Aston Villa,10252,Viking,8478,Red cards,0,0
+6106285,2026-10-21T19:00:00.000Z,3,Champions League,Aston Villa,10252,Viking,8478,Fouls committed,7,14
+6106286,2026-09-08T19:00:00.000Z,1,Champions League,FC Porto,9773,Manchester City,8456,Yellow cards,1,3
+6106286,2026-09-08T19:00:00.000Z,1,Champions League,FC Porto,9773,Manchester City,8456,Red cards,0,0
+6106286,2026-09-08T19:00:00.000Z,1,Champions League,FC Porto,9773,Manchester City,8456,Fouls committed,10,17
+6106287,2026-10-20T19:00:00.000Z,3,Champions League,FC Porto,9773,PSV Eindhoven,8640,Yellow cards,0,2
+6106287,2026-10-20T19:00:00.000Z,3,Champions League,FC Porto,9773,PSV Eindhoven,8640,Red cards,0,0
+6106287,2026-10-20T19:00:00.000Z,3,Champions League,FC Porto,9773,PSV Eindhoven,8640,Fouls committed,7,9
+6106288,2026-11-04T20:00:00.000Z,4,Champions League,FC Porto,9773,Napoli,9875,Yellow cards,1,4
+6106288,2026-11-04T20:00:00.000Z,4,Champions League,FC Porto,9773,Napoli,9875,Red cards,0,1
+6106288,2026-11-04T20:00:00.000Z,4,Champions League,FC Porto,9773,Napoli,9875,Fouls committed,8,11
+6106291,2026-11-03T20:00:00.000Z,4,Champions League,Manchester United,10260,Roma,8686,Yellow cards,3,3
+6106291,2026-11-03T20:00:00.000Z,4,Champions League,Manchester United,10260,Roma,8686,Red cards,1,0
+6106291,2026-11-03T20:00:00.000Z,4,Champions League,Manchester United,10260,Roma,8686,Fouls committed,11,14
+6106293,2026-09-10T19:00:00.000Z,1,Champions League,Manchester United,10260,Sabah FK,951893,Yellow cards,1,1
+6106293,2026-09-10T19:00:00.000Z,1,Champions League,Manchester United,10260,Sabah FK,951893,Red cards,0,0
+6106293,2026-09-10T19:00:00.000Z,1,Champions League,Manchester United,10260,Sabah FK,951893,Fouls committed,12,13
+6106294,2026-11-25T20:00:00.000Z,5,Champions League,Club Brugge,8342,Liverpool,8650,Yellow cards,0,0
+6106294,2026-11-25T20:00:00.000Z,5,Champions League,Club Brugge,8342,Liverpool,8650,Red cards,0,0
+6106294,2026-11-25T20:00:00.000Z,5,Champions League,Club Brugge,8342,Liverpool,8650,Fouls committed,9,13
+6106295,2026-09-08T16:45:00.000Z,1,Champions League,Club Brugge,8342,Aston Villa,10252,Yellow cards,3,3
+6106295,2026-09-08T16:45:00.000Z,1,Champions League,Club Brugge,8342,Aston Villa,10252,Red cards,0,0
+6106295,2026-09-08T16:45:00.000Z,1,Champions League,Club Brugge,8342,Aston Villa,10252,Fouls committed,17,14
+6106297,2026-10-21T19:00:00.000Z,3,Champions League,Club Brugge,8342,Lens,8588,Yellow cards,2,2
+6106297,2026-10-21T19:00:00.000Z,3,Champions League,Club Brugge,8342,Lens,8588,Red cards,0,0
+6106297,2026-10-21T19:00:00.000Z,3,Champions League,Club Brugge,8342,Lens,8588,Fouls committed,6,10
+6106299,2026-10-14T19:00:00.000Z,2,Champions League,Real Betis,8603,FC Porto,9773,Yellow cards,4,3
+6106299,2026-10-14T19:00:00.000Z,2,Champions League,Real Betis,8603,FC Porto,9773,Red cards,0,0
+6106299,2026-10-14T19:00:00.000Z,2,Champions League,Real Betis,8603,FC Porto,9773,Fouls committed,14,15
+6106300,2026-10-21T19:00:00.000Z,3,Champions League,Real Betis,8603,Feyenoord,10235,Yellow cards,1,2
+6106300,2026-10-21T19:00:00.000Z,3,Champions League,Real Betis,8603,Feyenoord,10235,Red cards,0,0
+6106300,2026-10-21T19:00:00.000Z,3,Champions League,Real Betis,8603,Feyenoord,10235,Fouls committed,8,10
+6106303,2026-11-04T20:00:00.000Z,4,Champions League,PSV Eindhoven,8640,Club Brugge,8342,Yellow cards,0,3
+6106303,2026-11-04T20:00:00.000Z,4,Champions League,PSV Eindhoven,8640,Club Brugge,8342,Red cards,0,0
+6106303,2026-11-04T20:00:00.000Z,4,Champions League,PSV Eindhoven,8640,Club Brugge,8342,Fouls committed,8,10
+6106304,2026-09-10T16:45:00.000Z,1,Champions League,PSV Eindhoven,8640,Shakhtar Donetsk,9728,Yellow cards,3,6
+6106304,2026-09-10T16:45:00.000Z,1,Champions League,PSV Eindhoven,8640,Shakhtar Donetsk,9728,Red cards,0,0
+6106304,2026-09-10T16:45:00.000Z,1,Champions League,PSV Eindhoven,8640,Shakhtar Donetsk,9728,Fouls committed,14,15
+6106306,2026-11-03T20:00:00.000Z,4,Champions League,Feyenoord,10235,Inter,8636,Yellow cards,1,2
+6106306,2026-11-03T20:00:00.000Z,4,Champions League,Feyenoord,10235,Inter,8636,Red cards,0,0
+6106306,2026-11-03T20:00:00.000Z,4,Champions League,Feyenoord,10235,Inter,8636,Fouls committed,7,13
+6106307,2026-11-24T20:00:00.000Z,5,Champions League,Feyenoord,10235,FC Porto,9773,Yellow cards,2,4
+6106307,2026-11-24T20:00:00.000Z,5,Champions League,Feyenoord,10235,FC Porto,9773,Red cards,0,0
+6106307,2026-11-24T20:00:00.000Z,5,Champions League,Feyenoord,10235,FC Porto,9773,Fouls committed,10,13
+6106309,2026-10-14T16:45:00.000Z,2,Champions League,Feyenoord,10235,Como,10171,Yellow cards,2,3
+6106309,2026-10-14T16:45:00.000Z,2,Champions League,Feyenoord,10235,Como,10171,Red cards,0,0
+6106309,2026-10-14T16:45:00.000Z,2,Champions League,Feyenoord,10235,Como,10171,Fouls committed,19,18
+6106310,2026-11-25T20:00:00.000Z,5,Champions League,Lille,8639,Bayern München,9823,Yellow cards,0,1
+6106310,2026-11-25T20:00:00.000Z,5,Champions League,Lille,8639,Bayern München,9823,Red cards,0,0
+6106310,2026-11-25T20:00:00.000Z,5,Champions League,Lille,8639,Bayern München,9823,Fouls committed,2,11
+6106311,2026-09-08T19:00:00.000Z,1,Champions League,Lille,8639,Real Betis,8603,Yellow cards,1,3
+6106311,2026-09-08T19:00:00.000Z,1,Champions League,Lille,8639,Real Betis,8603,Red cards,1,0
+6106311,2026-09-08T19:00:00.000Z,1,Champions League,Lille,8639,Real Betis,8603,Fouls committed,11,13
+6106312,2026-10-21T16:45:00.000Z,3,Champions League,Lille,8639,Galatasaray,8637,Yellow cards,3,1
+6106312,2026-10-21T16:45:00.000Z,3,Champions League,Lille,8639,Galatasaray,8637,Red cards,0,0
+6106312,2026-10-21T16:45:00.000Z,3,Champions League,Lille,8639,Galatasaray,8637,Fouls committed,9,10
+6106315,2026-10-14T19:00:00.000Z,League Stage - Round 2,UEFA Champions League,Bodø/Glimt,8402,Borussia Dortmund,9789,Yellow cards,0,2
+6106315,2026-10-14T19:00:00.000Z,League Stage - Round 2,UEFA Champions League,Bodø/Glimt,8402,Borussia Dortmund,9789,Red cards,0,0
+6106315,2026-10-14T19:00:00.000Z,League Stage - Round 2,UEFA Champions League,Bodø/Glimt,8402,Borussia Dortmund,9789,Fouls committed,7,8
+6106316,2026-11-03T20:00:00.000Z,4,Champions League,Bodø/Glimt,8402,Lille,8639,Yellow cards,0,1
+6106316,2026-11-03T20:00:00.000Z,4,Champions League,Bodø/Glimt,8402,Lille,8639,Red cards,0,0
+6106316,2026-11-03T20:00:00.000Z,4,Champions League,Bodø/Glimt,8402,Lille,8639,Fouls committed,12,8
+6106317,2026-11-24T17:45:00.000Z,5,Champions League,Bodø/Glimt,8402,LASK,9977,Yellow cards,1,1
+6106317,2026-11-24T17:45:00.000Z,5,Champions League,Bodø/Glimt,8402,LASK,9977,Red cards,0,0
+6106317,2026-11-24T17:45:00.000Z,5,Champions League,Bodø/Glimt,8402,LASK,9977,Fouls committed,5,14
+6106318,2026-09-09T19:00:00.000Z,1,Champions League,Napoli,9875,Arsenal,9825,Yellow cards,2,1
+6106318,2026-09-09T19:00:00.000Z,1,Champions League,Napoli,9875,Arsenal,9825,Red cards,0,0
+6106318,2026-09-09T19:00:00.000Z,1,Champions League,Napoli,9875,Arsenal,9825,Fouls committed,12,11
+6106320,2026-10-20T19:00:00.000Z,3,Champions League,Napoli,9875,Bodø/Glimt,8402,Yellow cards,3,0
+6106320,2026-10-20T19:00:00.000Z,3,Champions League,Napoli,9875,Bodø/Glimt,8402,Red cards,0,0
+6106320,2026-10-20T19:00:00.000Z,3,Champions League,Napoli,9875,Bodø/Glimt,8402,Fouls committed,7,5
+6106322,2026-11-04T20:00:00.000Z,4,Champions League,RB Leipzig,178475,Manchester City,8456,Yellow cards,4,2
+6106322,2026-11-04T20:00:00.000Z,4,Champions League,RB Leipzig,178475,Manchester City,8456,Red cards,0,0
+6106322,2026-11-04T20:00:00.000Z,4,Champions League,RB Leipzig,178475,Manchester City,8456,Fouls committed,20,7
+6106323,2026-10-13T19:00:00.000Z,2,Champions League,RB Leipzig,178475,PSV Eindhoven,8640,Yellow cards,1,2
+6106323,2026-10-13T19:00:00.000Z,2,Champions League,RB Leipzig,178475,PSV Eindhoven,8640,Red cards,0,0
+6106323,2026-10-13T19:00:00.000Z,2,Champions League,RB Leipzig,178475,PSV Eindhoven,8640,Fouls committed,13,12
+6106325,2026-11-24T20:00:00.000Z,5,Champions League,RB Leipzig,178475,Lens,8588,Yellow cards,2,4
+6106325,2026-11-24T20:00:00.000Z,5,Champions League,RB Leipzig,178475,Lens,8588,Red cards,0,0
+6106325,2026-11-24T20:00:00.000Z,5,Champions League,RB Leipzig,178475,Lens,8588,Fouls committed,12,13
+6106326,2026-11-03T20:00:00.000Z,4,Champions League,Villarreal,10205,Paris Saint-Germain,9847,Yellow cards,4,0
+6106326,2026-11-03T20:00:00.000Z,4,Champions League,Villarreal,10205,Paris Saint-Germain,9847,Red cards,0,0
+6106326,2026-11-03T20:00:00.000Z,4,Champions League,Villarreal,10205,Paris Saint-Germain,9847,Fouls committed,19,4
+6106328,2026-10-13T19:00:00.000Z,2,Champions League,Villarreal,10205,Napoli,9875,Yellow cards,2,3
+6106328,2026-10-13T19:00:00.000Z,2,Champions League,Villarreal,10205,Napoli,9875,Red cards,0,0
+6106328,2026-10-13T19:00:00.000Z,2,Champions League,Villarreal,10205,Napoli,9875,Fouls committed,8,15
+6106330,2026-11-04T17:45:00.000Z,4,Champions League,Fenerbahçe,8695,Liverpool,8650,Yellow cards,1,1
+6106330,2026-11-04T17:45:00.000Z,4,Champions League,Fenerbahçe,8695,Liverpool,8650,Red cards,0,0
+6106330,2026-11-04T17:45:00.000Z,4,Champions League,Fenerbahçe,8695,Liverpool,8650,Fouls committed,13,12
+6106331,2026-09-10T16:45:00.000Z,1,Champions League,Fenerbahçe,8695,Roma,8686,Yellow cards,4,2
+6106331,2026-09-10T16:45:00.000Z,1,Champions League,Fenerbahçe,8695,Roma,8686,Red cards,0,0
+6106331,2026-09-10T16:45:00.000Z,1,Champions League,Fenerbahçe,8695,Roma,8686,Fouls committed,12,19
+6106333,2026-10-20T16:45:00.000Z,3,Champions League,Fenerbahçe,8695,Slavia Prague,7787,Yellow cards,3,1
+6106333,2026-10-20T16:45:00.000Z,3,Champions League,Fenerbahçe,8695,Slavia Prague,7787,Red cards,0,0
+6106333,2026-10-20T16:45:00.000Z,3,Champions League,Fenerbahçe,8695,Slavia Prague,7787,Fouls committed,12,15
+6106335,2026-11-03T17:45:00.000Z,4,Champions League,Shakhtar Donetsk,9728,Sporting CP,9768,Yellow cards,1,1
+6106335,2026-11-03T17:45:00.000Z,4,Champions League,Shakhtar Donetsk,9728,Sporting CP,9768,Red cards,0,0
+6106335,2026-11-03T17:45:00.000Z,4,Champions League,Shakhtar Donetsk,9728,Sporting CP,9768,Fouls committed,10,18
+6106336,2026-11-25T20:00:00.000Z,5,Champions League,Shakhtar Donetsk,9728,Fenerbahçe,8695,Yellow cards,2,1
+6106336,2026-11-25T20:00:00.000Z,5,Champions League,Shakhtar Donetsk,9728,Fenerbahçe,8695,Red cards,0,0
+6106336,2026-11-25T20:00:00.000Z,5,Champions League,Shakhtar Donetsk,9728,Fenerbahçe,8695,Fouls committed,12,14
+6106337,2026-10-14T19:00:00.000Z,2,Champions League,Shakhtar Donetsk,9728,AEK Athens,8563,Yellow cards,1,4
+6106337,2026-10-14T19:00:00.000Z,2,Champions League,Shakhtar Donetsk,9728,AEK Athens,8563,Red cards,0,0
+6106337,2026-10-14T19:00:00.000Z,2,Champions League,Shakhtar Donetsk,9728,AEK Athens,8563,Fouls committed,16,17
+6106338,2026-10-13T19:00:00.000Z,2,Champions League,Galatasaray,8637,Barcelona,8634,Yellow cards,2,0
+6106338,2026-10-13T19:00:00.000Z,2,Champions League,Galatasaray,8637,Barcelona,8634,Red cards,0,0
+6106338,2026-10-13T19:00:00.000Z,2,Champions League,Galatasaray,8637,Barcelona,8634,Fouls committed,12,10
+6106339,2026-11-24T17:45:00.000Z,5,Champions League,Galatasaray,8637,Aston Villa,10252,Yellow cards,2,4
+6106339,2026-11-24T17:45:00.000Z,5,Champions League,Galatasaray,8637,Aston Villa,10252,Red cards,0,0
+6106339,2026-11-24T17:45:00.000Z,5,Champions League,Galatasaray,8637,Aston Villa,10252,Fouls committed,13,12
+6106341,2026-11-03T17:45:00.000Z,4,Champions League,Galatasaray,8637,VfB Stuttgart,10269,Yellow cards,3,5
+6106341,2026-11-03T17:45:00.000Z,4,Champions League,Galatasaray,8637,VfB Stuttgart,10269,Red cards,0,0
+6106341,2026-11-03T17:45:00.000Z,4,Champions League,Galatasaray,8637,VfB Stuttgart,10269,Fouls committed,13,16
+6106389,2026-11-04T20:00:00.000Z,4,Champions League,Slavia Prague,7787,Arsenal,9825,Yellow cards,1,2
+6106389,2026-11-04T20:00:00.000Z,4,Champions League,Slavia Prague,7787,Arsenal,9825,Red cards,0,0
+6106389,2026-11-04T20:00:00.000Z,4,Champions League,Slavia Prague,7787,Arsenal,9825,Fouls committed,15,10
+6106391,2026-11-25T17:45:00.000Z,5,Champions League,Slavia Prague,7787,Villarreal,10205,Yellow cards,2,4
+6106391,2026-11-25T17:45:00.000Z,5,Champions League,Slavia Prague,7787,Villarreal,10205,Red cards,0,0
+6106391,2026-11-25T17:45:00.000Z,5,Champions League,Slavia Prague,7787,Villarreal,10205,Fouls committed,12,15
+6106392,2026-09-10T19:00:00.000Z,1,Champions League,Slavia Prague,7787,Lens,8588,Yellow cards,0,1
+6106392,2026-09-10T19:00:00.000Z,1,Champions League,Slavia Prague,7787,Lens,8588,Red cards,1,0
+6106392,2026-09-10T19:00:00.000Z,1,Champions League,Slavia Prague,7787,Lens,8588,Fouls committed,8,8
+6106394,2026-11-24T20:00:00.000Z,5,Champions League,Slovan Bratislava,6019,Real Betis,8603,Yellow cards,1,1
+6106394,2026-11-24T20:00:00.000Z,5,Champions League,Slovan Bratislava,6019,Real Betis,8603,Red cards,0,0
+6106394,2026-11-24T20:00:00.000Z,5,Champions League,Slovan Bratislava,6019,Real Betis,8603,Fouls committed,12,6
+6106396,2026-10-14T19:00:00.000Z,2,Champions League,Slovan Bratislava,6019,VfB Stuttgart,10269,Yellow cards,1,3
+6106396,2026-10-14T19:00:00.000Z,2,Champions League,Slovan Bratislava,6019,VfB Stuttgart,10269,Red cards,0,0
+6106396,2026-10-14T19:00:00.000Z,2,Champions League,Slovan Bratislava,6019,VfB Stuttgart,10269,Fouls committed,11,15
+6106397,2026-10-20T19:00:00.000Z,3,Champions League,VfB Stuttgart,10269,Atlético Madrid,9906,Yellow cards,1,0
+6106397,2026-10-20T19:00:00.000Z,3,Champions League,VfB Stuttgart,10269,Atlético Madrid,9906,Red cards,0,1
+6106397,2026-10-20T19:00:00.000Z,3,Champions League,VfB Stuttgart,10269,Atlético Madrid,9906,Fouls committed,15,7
+6106400,2026-09-09T16:45:00.000Z,1,Champions League,VfB Stuttgart,10269,Viking,8478,Yellow cards,0,3
+6106400,2026-09-09T16:45:00.000Z,1,Champions League,VfB Stuttgart,10269,Viking,8478,Red cards,0,0
+6106400,2026-09-09T16:45:00.000Z,1,Champions League,VfB Stuttgart,10269,Viking,8478,Fouls committed,13,13
+6106401,2026-11-04T17:45:00.000Z,4,Champions League,AEK Athens,8563,Real Madrid,8633,Yellow cards,1,1
+6106401,2026-11-04T17:45:00.000Z,4,Champions League,AEK Athens,8563,Real Madrid,8633,Red cards,1,0
+6106401,2026-11-04T17:45:00.000Z,4,Champions League,AEK Athens,8563,Real Madrid,8633,Fouls committed,9,16
+6106404,2026-09-08T16:45:00.000Z,1,Champions League,AEK Athens,8563,LASK,9977,Yellow cards,1,2
+6106404,2026-09-08T16:45:00.000Z,1,Champions League,AEK Athens,8563,LASK,9977,Red cards,0,0
+6106404,2026-09-08T16:45:00.000Z,1,Champions League,AEK Athens,8563,LASK,9977,Fouls committed,7,15
+6106405,2026-10-14T16:45:00.000Z,2,Champions League,LASK,9977,Liverpool,8650,Yellow cards,1,0
+6106405,2026-10-14T16:45:00.000Z,2,Champions League,LASK,9977,Liverpool,8650,Red cards,0,0
+6106405,2026-10-14T16:45:00.000Z,2,Champions League,LASK,9977,Liverpool,8650,Fouls committed,7,4
+6106408,2026-11-03T20:00:00.000Z,4,Champions League,LASK,9977,Slovan Bratislava,6019,Yellow cards,0,2
+6106408,2026-11-03T20:00:00.000Z,4,Champions League,LASK,9977,Slovan Bratislava,6019,Red cards,0,0
+6106408,2026-11-03T20:00:00.000Z,4,Champions League,LASK,9977,Slovan Bratislava,6019,Fouls committed,5,9
+6106410,2026-10-21T16:45:00.000Z,3,Champions League,Como,10171,Manchester United,10260,Yellow cards,1,3
+6106410,2026-10-21T16:45:00.000Z,3,Champions League,Como,10171,Manchester United,10260,Red cards,0,0
+6106410,2026-10-21T16:45:00.000Z,3,Champions League,Como,10171,Manchester United,10260,Fouls committed,10,11
+6106411,2026-09-10T19:00:00.000Z,1,Champions League,Como,10171,RB Leipzig,178475,Yellow cards,2,3
+6106411,2026-09-10T19:00:00.000Z,1,Champions League,Como,10171,RB Leipzig,178475,Red cards,0,0
+6106411,2026-09-10T19:00:00.000Z,1,Champions League,Como,10171,RB Leipzig,178475,Fouls committed,9,10
+6106412,2026-11-24T20:00:00.000Z,5,Champions League,Como,10171,AEK Athens,8563,Yellow cards,2,3
+6106412,2026-11-24T20:00:00.000Z,5,Champions League,Como,10171,AEK Athens,8563,Red cards,0,0
+6106412,2026-11-24T20:00:00.000Z,5,Champions League,Como,10171,AEK Athens,8563,Fouls committed,15,17
+6106414,2026-10-13T16:45:00.000Z,2,Champions League,Lens,8588,Sporting CP,9768,Yellow cards,2,0
+6106414,2026-10-13T16:45:00.000Z,2,Champions League,Lens,8588,Sporting CP,9768,Red cards,0,0
+6106414,2026-10-13T16:45:00.000Z,2,Champions League,Lens,8588,Sporting CP,9768,Fouls committed,8,12
+6106416,2026-11-04T20:00:00.000Z,4,Champions League,Lens,8588,Como,10171,Yellow cards,2,0
+6106416,2026-11-04T20:00:00.000Z,4,Champions League,Lens,8588,Como,10171,Red cards,0,0
+6106416,2026-11-04T20:00:00.000Z,4,Champions League,Lens,8588,Como,10171,Fouls committed,12,11
+6106417,2026-10-13T19:00:00.000Z,2,Champions League,Viking,8478,Bayern München,9823,Yellow cards,2,2
+6106417,2026-10-13T19:00:00.000Z,2,Champions League,Viking,8478,Bayern München,9823,Red cards,0,1
+6106417,2026-10-13T19:00:00.000Z,2,Champions League,Viking,8478,Bayern München,9823,Fouls committed,12,8
+6106420,2026-11-04T20:00:00.000Z,4,Champions League,Viking,8478,Sabah FK,951893,Yellow cards,2,2
+6106420,2026-11-04T20:00:00.000Z,4,Champions League,Viking,8478,Sabah FK,951893,Red cards,0,1
+6106420,2026-11-04T20:00:00.000Z,4,Champions League,Viking,8478,Sabah FK,951893,Fouls committed,5,9
+6106421,2026-11-25T17:45:00.000Z,5,Champions League,Sabah FK,951893,Barcelona,8634,Yellow cards,1,0
+6106421,2026-11-25T17:45:00.000Z,5,Champions League,Sabah FK,951893,Barcelona,8634,Red cards,0,0
+6106421,2026-11-25T17:45:00.000Z,5,Champions League,Sabah FK,951893,Barcelona,8634,Fouls committed,9,8
+6106422,2026-10-20T16:45:00.000Z,3,Champions League,Sabah FK,951893,Borussia Dortmund,9789,Yellow cards,4,0
+6106422,2026-10-20T16:45:00.000Z,3,Champions League,Sabah FK,951893,Borussia Dortmund,9789,Red cards,0,0
+6106422,2026-10-20T16:45:00.000Z,3,Champions League,Sabah FK,951893,Borussia Dortmund,9789,Fouls committed,8,12
+6106424,2026-10-13T16:45:00.000Z,2,Champions League,Sabah FK,951893,Slavia Prague,7787,Yellow cards,3,2
+6106424,2026-10-13T16:45:00.000Z,2,Champions League,Sabah FK,951893,Slavia Prague,7787,Red cards,0,0
+6106424,2026-10-13T16:45:00.000Z,2,Champions League,Sabah FK,951893,Slavia Prague,7787,Fouls committed,15,14

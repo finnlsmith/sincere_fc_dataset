@@ -1,0 +1,361 @@
+match_id,match_date,match_round,league_name,home_team,home_team_id,away_team,away_team_id,stat,home,away
+6112242,2026-11-05T20:00:00.000Z,4,Europa League,Bayer Leverkusen,8178,Marseille,8592,Duels won,37,35
+6112242,2026-11-05T20:00:00.000Z,4,Europa League,Bayer Leverkusen,8178,Marseille,8592,Ground duels won,31 (52%),29 (48%)
+6112242,2026-11-05T20:00:00.000Z,4,Europa League,Bayer Leverkusen,8178,Marseille,8592,Aerial duels won,6 (50%),6 (50%)
+6112242,2026-11-05T20:00:00.000Z,4,Europa League,Bayer Leverkusen,8178,Marseille,8592,Successful dribbles,4 (40%),6 (40%)
+6112244,2026-09-16T19:00:00.000Z,1,Europa League,Bayer Leverkusen,8178,NK Celje,4622,Duels won,47,39
+6112244,2026-09-16T19:00:00.000Z,1,Europa League,Bayer Leverkusen,8178,NK Celje,4622,Ground duels won,39 (54%),33 (46%)
+6112244,2026-09-16T19:00:00.000Z,1,Europa League,Bayer Leverkusen,8178,NK Celje,4622,Aerial duels won,8 (57%),6 (43%)
+6112244,2026-09-16T19:00:00.000Z,1,Europa League,Bayer Leverkusen,8178,NK Celje,4622,Successful dribbles,13 (72%),4 (31%)
+6112247,2026-10-15T19:00:00.000Z,2,Europa League,Benfica,9772,Celtic,9925,Duels won,37,37
+6112247,2026-10-15T19:00:00.000Z,2,Europa League,Benfica,9772,Celtic,9925,Ground duels won,29 (49%),30 (51%)
+6112247,2026-10-15T19:00:00.000Z,2,Europa League,Benfica,9772,Celtic,9925,Aerial duels won,8 (53%),7 (47%)
+6112247,2026-10-15T19:00:00.000Z,2,Europa League,Benfica,9772,Celtic,9925,Successful dribbles,8 (47%),7 (50%)
+6112248,2026-11-05T20:00:00.000Z,4,Europa League,Benfica,9772,Lech Poznań,2182,Duels won,29,35
+6112248,2026-11-05T20:00:00.000Z,4,Europa League,Benfica,9772,Lech Poznań,2182,Ground duels won,24 (44%),31 (56%)
+6112248,2026-11-05T20:00:00.000Z,4,Europa League,Benfica,9772,Lech Poznań,2182,Aerial duels won,5 (56%),4 (44%)
+6112248,2026-11-05T20:00:00.000Z,4,Europa League,Benfica,9772,Lech Poznań,2182,Successful dribbles,3 (43%),5 (63%)
+6112251,2026-10-22T16:45:00.000Z,3,Europa League,Juventus,9885,Rennes,9851,Duels won,44,48
+6112251,2026-10-22T16:45:00.000Z,3,Europa League,Juventus,9885,Rennes,9851,Ground duels won,28 (46%),33 (54%)
+6112251,2026-10-22T16:45:00.000Z,3,Europa League,Juventus,9885,Rennes,9851,Aerial duels won,16 (52%),15 (48%)
+6112251,2026-10-22T16:45:00.000Z,3,Europa League,Juventus,9885,Rennes,9851,Successful dribbles,3 (50%),8 (44%)
+6112252,2026-11-26T20:00:00.000Z,5,Europa League,Juventus,9885,Omonia Nicosia,8044,Duels won,28,30
+6112252,2026-11-26T20:00:00.000Z,5,Europa League,Juventus,9885,Omonia Nicosia,8044,Ground duels won,26 (53%),23 (47%)
+6112252,2026-11-26T20:00:00.000Z,5,Europa League,Juventus,9885,Omonia Nicosia,8044,Aerial duels won,2 (22%),7 (78%)
+6112252,2026-11-26T20:00:00.000Z,5,Europa League,Juventus,9885,Omonia Nicosia,8044,Successful dribbles,12 (71%),7 (64%)
+6112253,2026-09-17T19:00:00.000Z,1,Europa League,Juventus,9885,NEC Nijmegen,8464,Duels won,53,37
+6112253,2026-09-17T19:00:00.000Z,1,Europa League,Juventus,9885,NEC Nijmegen,8464,Ground duels won,48 (63%),28 (37%)
+6112253,2026-09-17T19:00:00.000Z,1,Europa League,Juventus,9885,NEC Nijmegen,8464,Aerial duels won,5 (36%),9 (64%)
+6112253,2026-09-17T19:00:00.000Z,1,Europa League,Juventus,9885,NEC Nijmegen,8464,Successful dribbles,8 (53%),4 (27%)
+6112254,2026-09-16T19:00:00.000Z,1,Europa League,Milan,8564,Benfica,9772,Duels won,39,56
+6112254,2026-09-16T19:00:00.000Z,1,Europa League,Milan,8564,Benfica,9772,Ground duels won,29 (41%),41 (59%)
+6112254,2026-09-16T19:00:00.000Z,1,Europa League,Milan,8564,Benfica,9772,Aerial duels won,10 (40%),15 (60%)
+6112254,2026-09-16T19:00:00.000Z,1,Europa League,Milan,8564,Benfica,9772,Successful dribbles,8 (40%),5 (63%)
+6112255,2026-11-05T17:45:00.000Z,4,Europa League,Milan,8564,Ferencváros,8222,Duels won,46,48
+6112255,2026-11-05T17:45:00.000Z,4,Europa League,Milan,8564,Ferencváros,8222,Ground duels won,33 (49%),34 (51%)
+6112255,2026-11-05T17:45:00.000Z,4,Europa League,Milan,8564,Ferencváros,8222,Aerial duels won,13 (48%),14 (52%)
+6112255,2026-11-05T17:45:00.000Z,4,Europa League,Milan,8564,Ferencváros,8222,Successful dribbles,9 (47%),6 (60%)
+6112260,2026-10-15T16:45:00.000Z,2,Europa League,Lyon,9748,Crystal Palace,9826,Duels won,30,40
+6112260,2026-10-15T16:45:00.000Z,2,Europa League,Lyon,9748,Crystal Palace,9826,Ground duels won,21 (41%),30 (59%)
+6112260,2026-10-15T16:45:00.000Z,2,Europa League,Lyon,9748,Crystal Palace,9826,Aerial duels won,9 (47%),10 (53%)
+6112260,2026-10-15T16:45:00.000Z,2,Europa League,Lyon,9748,Crystal Palace,9826,Successful dribbles,5 (45%),12 (75%)
+6112261,2026-11-26T20:00:00.000Z,5,Europa League,Lyon,9748,Lillestrøm,8476,Duels won,46,41
+6112261,2026-11-26T20:00:00.000Z,5,Europa League,Lyon,9748,Lillestrøm,8476,Ground duels won,35 (54%),30 (46%)
+6112261,2026-11-26T20:00:00.000Z,5,Europa League,Lyon,9748,Lillestrøm,8476,Aerial duels won,11 (50%),11 (50%)
+6112261,2026-11-26T20:00:00.000Z,5,Europa League,Lyon,9748,Lillestrøm,8476,Successful dribbles,7 (47%),3 (30%)
+6112262,2026-11-05T20:00:00.000Z,4,Europa League,AZ Alkmaar,10229,Juventus,9885,Duels won,43,45
+6112262,2026-11-05T20:00:00.000Z,4,Europa League,AZ Alkmaar,10229,Juventus,9885,Ground duels won,38 (49%),40 (51%)
+6112262,2026-11-05T20:00:00.000Z,4,Europa League,AZ Alkmaar,10229,Juventus,9885,Aerial duels won,5 (50%),5 (50%)
+6112262,2026-11-05T20:00:00.000Z,4,Europa League,AZ Alkmaar,10229,Juventus,9885,Successful dribbles,1 (8%),12 (50%)
+6112265,2026-10-15T16:45:00.000Z,2,Europa League,AZ Alkmaar,10229,Hapoel Beer Sheva,9754,Duels won,63,48
+6112265,2026-10-15T16:45:00.000Z,2,Europa League,AZ Alkmaar,10229,Hapoel Beer Sheva,9754,Ground duels won,57 (61%),37 (39%)
+6112265,2026-10-15T16:45:00.000Z,2,Europa League,AZ Alkmaar,10229,Hapoel Beer Sheva,9754,Aerial duels won,6 (35%),11 (65%)
+6112265,2026-10-15T16:45:00.000Z,2,Europa League,AZ Alkmaar,10229,Hapoel Beer Sheva,9754,Successful dribbles,16 (64%),5 (26%)
+6112266,2026-11-26T17:45:00.000Z,5,Europa League,Olympiacos,8638,Milan,8564,Duels won,48,49
+6112266,2026-11-26T17:45:00.000Z,5,Europa League,Olympiacos,8638,Milan,8564,Ground duels won,38 (53%),34 (47%)
+6112266,2026-11-26T17:45:00.000Z,5,Europa League,Olympiacos,8638,Milan,8564,Aerial duels won,10 (40%),15 (60%)
+6112266,2026-11-26T17:45:00.000Z,5,Europa League,Olympiacos,8638,Milan,8564,Successful dribbles,2 (29%),13 (54%)
+6112267,2026-10-22T19:00:00.000Z,3,Europa League,Olympiacos,8638,Sparta Prague,10247,Duels won,63,47
+6112267,2026-10-22T19:00:00.000Z,3,Europa League,Olympiacos,8638,Sparta Prague,10247,Ground duels won,42 (52%),39 (48%)
+6112267,2026-10-22T19:00:00.000Z,3,Europa League,Olympiacos,8638,Sparta Prague,10247,Aerial duels won,21 (72%),8 (28%)
+6112267,2026-10-22T19:00:00.000Z,3,Europa League,Olympiacos,8638,Sparta Prague,10247,Successful dribbles,11 (50%),13 (57%)
+6112268,2026-09-16T19:00:00.000Z,1,Europa League,Olympiacos,8638,Jagiellonia Białystok,1957,Duels won,52,57
+6112268,2026-09-16T19:00:00.000Z,1,Europa League,Olympiacos,8638,Jagiellonia Białystok,1957,Ground duels won,36 (47%),40 (53%)
+6112268,2026-09-16T19:00:00.000Z,1,Europa League,Olympiacos,8638,Jagiellonia Białystok,1957,Aerial duels won,16 (48%),17 (52%)
+6112268,2026-09-16T19:00:00.000Z,1,Europa League,Olympiacos,8638,Jagiellonia Białystok,1957,Successful dribbles,10 (43%),10 (63%)
+6112270,2026-11-05T17:45:00.000Z,4,Europa League,Real Sociedad,8560,Lyon,9748,Duels won,49,43
+6112270,2026-11-05T17:45:00.000Z,4,Europa League,Real Sociedad,8560,Lyon,9748,Ground duels won,31 (46%),36 (54%)
+6112270,2026-11-05T17:45:00.000Z,4,Europa League,Real Sociedad,8560,Lyon,9748,Aerial duels won,18 (72%),7 (28%)
+6112270,2026-11-05T17:45:00.000Z,4,Europa League,Real Sociedad,8560,Lyon,9748,Successful dribbles,5 (56%),5 (33%)
+6112272,2026-09-17T19:00:00.000Z,1,Europa League,Real Sociedad,8560,AFC Bournemouth,8678,Duels won,61,50
+6112272,2026-09-17T19:00:00.000Z,1,Europa League,Real Sociedad,8560,AFC Bournemouth,8678,Ground duels won,40 (53%),36 (47%)
+6112272,2026-09-17T19:00:00.000Z,1,Europa League,Real Sociedad,8560,AFC Bournemouth,8678,Aerial duels won,21 (60%),14 (40%)
+6112272,2026-09-17T19:00:00.000Z,1,Europa League,Real Sociedad,8560,AFC Bournemouth,8678,Successful dribbles,11 (55%),5 (33%)
+6112274,2026-10-15T19:00:00.000Z,2,Europa League,Marseille,8592,Olympiacos,8638,Duels won,56,44
+6112274,2026-10-15T19:00:00.000Z,2,Europa League,Marseille,8592,Olympiacos,8638,Ground duels won,37 (58%),27 (42%)
+6112274,2026-10-15T19:00:00.000Z,2,Europa League,Marseille,8592,Olympiacos,8638,Aerial duels won,19 (53%),17 (47%)
+6112274,2026-10-15T19:00:00.000Z,2,Europa League,Marseille,8592,Olympiacos,8638,Successful dribbles,11 (58%),1 (13%)
+6112277,2026-11-26T17:45:00.000Z,5,Europa League,Marseille,8592,Levski Sofia,8632,Duels won,46,39
+6112277,2026-11-26T17:45:00.000Z,5,Europa League,Marseille,8592,Levski Sofia,8632,Ground duels won,36 (54%),31 (46%)
+6112277,2026-11-26T17:45:00.000Z,5,Europa League,Marseille,8592,Levski Sofia,8632,Aerial duels won,10 (56%),8 (44%)
+6112277,2026-11-26T17:45:00.000Z,5,Europa League,Marseille,8592,Levski Sofia,8632,Successful dribbles,7 (37%),3 (30%)
+6112279,2026-10-15T19:00:00.000Z,2,Europa League,Ferencváros,8222,Viktoria Plzeň,6033,Duels won,46,44
+6112279,2026-10-15T19:00:00.000Z,2,Europa League,Ferencváros,8222,Viktoria Plzeň,6033,Ground duels won,36 (55%),29 (45%)
+6112279,2026-10-15T19:00:00.000Z,2,Europa League,Ferencváros,8222,Viktoria Plzeň,6033,Aerial duels won,10 (40%),15 (60%)
+6112279,2026-10-15T19:00:00.000Z,2,Europa League,Ferencváros,8222,Viktoria Plzeň,6033,Successful dribbles,3 (38%),6 (40%)
+6112280,2026-11-26T20:00:00.000Z,5,Europa League,Ferencváros,8222,NK Celje,4622,Duels won,50,42
+6112280,2026-11-26T20:00:00.000Z,5,Europa League,Ferencváros,8222,NK Celje,4622,Ground duels won,40 (58%),29 (42%)
+6112280,2026-11-26T20:00:00.000Z,5,Europa League,Ferencváros,8222,NK Celje,4622,Aerial duels won,10 (43%),13 (57%)
+6112280,2026-11-26T20:00:00.000Z,5,Europa League,Ferencváros,8222,NK Celje,4622,Successful dribbles,14 (82%),6 (50%)
+6112281,2026-10-22T16:45:00.000Z,3,Europa League,Ferencváros,8222,Torreense,212820,Duels won,41,52
+6112281,2026-10-22T16:45:00.000Z,3,Europa League,Ferencváros,8222,Torreense,212820,Ground duels won,26 (43%),34 (57%)
+6112281,2026-10-22T16:45:00.000Z,3,Europa League,Ferencváros,8222,Torreense,212820,Aerial duels won,15 (45%),18 (55%)
+6112281,2026-10-22T16:45:00.000Z,3,Europa League,Ferencváros,8222,Torreense,212820,Successful dribbles,6 (55%),6 (55%)
+6112282,2026-11-26T17:45:00.000Z,5,Europa League,Viktoria Plzeň,6033,Benfica,9772,Duels won,41,52
+6112282,2026-11-26T17:45:00.000Z,5,Europa League,Viktoria Plzeň,6033,Benfica,9772,Ground duels won,29 (38%),47 (62%)
+6112282,2026-11-26T17:45:00.000Z,5,Europa League,Viktoria Plzeň,6033,Benfica,9772,Aerial duels won,12 (71%),5 (29%)
+6112282,2026-11-26T17:45:00.000Z,5,Europa League,Viktoria Plzeň,6033,Benfica,9772,Successful dribbles,7 (44%),10 (50%)
+6112283,2026-09-17T19:00:00.000Z,1,Europa League,Viktoria Plzeň,6033,Union St.Gilloise,7978,Duels won,51,58
+6112283,2026-09-17T19:00:00.000Z,1,Europa League,Viktoria Plzeň,6033,Union St.Gilloise,7978,Ground duels won,42 (51%),40 (49%)
+6112283,2026-09-17T19:00:00.000Z,1,Europa League,Viktoria Plzeň,6033,Union St.Gilloise,7978,Aerial duels won,9 (33%),18 (67%)
+6112283,2026-09-17T19:00:00.000Z,1,Europa League,Viktoria Plzeň,6033,Union St.Gilloise,7978,Successful dribbles,19 (63%),4 (67%)
+6112285,2026-10-22T19:00:00.000Z,3,Europa League,Viktoria Plzeň,6033,Levski Sofia,8632,Duels won,50,49
+6112285,2026-10-22T19:00:00.000Z,3,Europa League,Viktoria Plzeň,6033,Levski Sofia,8632,Ground duels won,34 (49%),36 (51%)
+6112285,2026-10-22T19:00:00.000Z,3,Europa League,Viktoria Plzeň,6033,Levski Sofia,8632,Aerial duels won,16 (55%),13 (45%)
+6112285,2026-10-22T19:00:00.000Z,3,Europa League,Viktoria Plzeň,6033,Levski Sofia,8632,Successful dribbles,5 (56%),11 (50%)
+6112286,2026-10-15T16:45:00.000Z,2,Europa League,Union St.Gilloise,7978,Real Sociedad,8560,Duels won,62,43
+6112286,2026-10-15T16:45:00.000Z,2,Europa League,Union St.Gilloise,7978,Real Sociedad,8560,Ground duels won,47 (59%),33 (41%)
+6112286,2026-10-15T16:45:00.000Z,2,Europa League,Union St.Gilloise,7978,Real Sociedad,8560,Aerial duels won,15 (60%),10 (40%)
+6112286,2026-10-15T16:45:00.000Z,2,Europa League,Union St.Gilloise,7978,Real Sociedad,8560,Successful dribbles,7 (54%),7 (32%)
+6112288,2026-11-26T17:45:00.000Z,5,Europa League,Union St.Gilloise,7978,Lech Poznań,2182,Duels won,56,51
+6112288,2026-11-26T17:45:00.000Z,5,Europa League,Union St.Gilloise,7978,Lech Poznań,2182,Ground duels won,42 (52%),39 (48%)
+6112288,2026-11-26T17:45:00.000Z,5,Europa League,Union St.Gilloise,7978,Lech Poznań,2182,Aerial duels won,14 (54%),12 (46%)
+6112288,2026-11-26T17:45:00.000Z,5,Europa League,Union St.Gilloise,7978,Lech Poznań,2182,Successful dribbles,7 (41%),7 (44%)
+6112289,2026-10-22T16:45:00.000Z,3,Europa League,Union St.Gilloise,7978,Hapoel Beer Sheva,9754,Duels won,60,63
+6112289,2026-10-22T16:45:00.000Z,3,Europa League,Union St.Gilloise,7978,Hapoel Beer Sheva,9754,Ground duels won,49 (51%),47 (49%)
+6112289,2026-10-22T16:45:00.000Z,3,Europa League,Union St.Gilloise,7978,Hapoel Beer Sheva,9754,Aerial duels won,11 (41%),16 (59%)
+6112289,2026-10-22T16:45:00.000Z,3,Europa League,Union St.Gilloise,7978,Hapoel Beer Sheva,9754,Successful dribbles,15 (44%),12 (60%)
+6112290,2026-11-26T17:45:00.000Z,5,Europa League,Dinamo Zagreb,10156,Bayer Leverkusen,8178,Duels won,38,50
+6112290,2026-11-26T17:45:00.000Z,5,Europa League,Dinamo Zagreb,10156,Bayer Leverkusen,8178,Ground duels won,30 (42%),42 (58%)
+6112290,2026-11-26T17:45:00.000Z,5,Europa League,Dinamo Zagreb,10156,Bayer Leverkusen,8178,Aerial duels won,8 (50%),8 (50%)
+6112290,2026-11-26T17:45:00.000Z,5,Europa League,Dinamo Zagreb,10156,Bayer Leverkusen,8178,Successful dribbles,2 (14%),10 (48%)
+6112291,2026-10-15T19:00:00.000Z,2,Europa League,Dinamo Zagreb,10156,Anderlecht,8635,Duels won,41,49
+6112291,2026-10-15T19:00:00.000Z,2,Europa League,Dinamo Zagreb,10156,Anderlecht,8635,Ground duels won,38 (46%),44 (54%)
+6112291,2026-10-15T19:00:00.000Z,2,Europa League,Dinamo Zagreb,10156,Anderlecht,8635,Aerial duels won,3 (38%),5 (63%)
+6112291,2026-10-15T19:00:00.000Z,2,Europa League,Dinamo Zagreb,10156,Anderlecht,8635,Successful dribbles,10 (48%),6 (38%)
+6112293,2026-10-22T16:45:00.000Z,3,Europa League,Dinamo Zagreb,10156,NEC Nijmegen,8464,Duels won,47,56
+6112293,2026-10-22T16:45:00.000Z,3,Europa League,Dinamo Zagreb,10156,NEC Nijmegen,8464,Ground duels won,40 (47%),45 (53%)
+6112293,2026-10-22T16:45:00.000Z,3,Europa League,Dinamo Zagreb,10156,NEC Nijmegen,8464,Aerial duels won,7 (39%),11 (61%)
+6112293,2026-10-22T16:45:00.000Z,3,Europa League,Dinamo Zagreb,10156,NEC Nijmegen,8464,Successful dribbles,9 (45%),9 (56%)
+6112294,2026-10-15T16:45:00.000Z,2,Europa League,Salzburg,10013,Milan,8564,Duels won,42,61
+6112294,2026-10-15T16:45:00.000Z,2,Europa League,Salzburg,10013,Milan,8564,Ground duels won,34 (39%),53 (61%)
+6112294,2026-10-15T16:45:00.000Z,2,Europa League,Salzburg,10013,Milan,8564,Aerial duels won,8 (50%),8 (50%)
+6112294,2026-10-15T16:45:00.000Z,2,Europa League,Salzburg,10013,Milan,8564,Successful dribbles,5 (25%),15 (63%)
+6112297,2026-11-26T17:45:00.000Z,5,Europa League,Salzburg,10013,Ararat Armenia,866109,Duels won,42,49
+6112297,2026-11-26T17:45:00.000Z,5,Europa League,Salzburg,10013,Ararat Armenia,866109,Ground duels won,38 (45%),47 (55%)
+6112297,2026-11-26T17:45:00.000Z,5,Europa League,Salzburg,10013,Ararat Armenia,866109,Aerial duels won,4 (67%),2 (33%)
+6112297,2026-11-26T17:45:00.000Z,5,Europa League,Salzburg,10013,Ararat Armenia,866109,Successful dribbles,12 (52%),12 (48%)
+6112299,2026-09-17T19:00:00.000Z,1,Europa League,Celtic,9925,Ferencváros,8222,Duels won,48,43
+6112299,2026-09-17T19:00:00.000Z,1,Europa League,Celtic,9925,Ferencváros,8222,Ground duels won,36 (51%),35 (49%)
+6112299,2026-09-17T19:00:00.000Z,1,Europa League,Celtic,9925,Ferencváros,8222,Aerial duels won,12 (60%),8 (40%)
+6112299,2026-09-17T19:00:00.000Z,1,Europa League,Celtic,9925,Ferencváros,8222,Successful dribbles,6 (86%),9 (45%)
+6112300,2026-10-22T19:00:00.000Z,3,Europa League,Celtic,9925,Celta Vigo,9910,Duels won,37,28
+6112300,2026-10-22T19:00:00.000Z,3,Europa League,Celtic,9925,Celta Vigo,9910,Ground duels won,28 (54%),24 (46%)
+6112300,2026-10-22T19:00:00.000Z,3,Europa League,Celtic,9925,Celta Vigo,9910,Aerial duels won,9 (69%),4 (31%)
+6112300,2026-10-22T19:00:00.000Z,3,Europa League,Celtic,9925,Celta Vigo,9910,Successful dribbles,5 (45%),7 (35%)
+6112301,2026-11-05T20:00:00.000Z,4,Europa League,Celtic,9925,Beşiktaş,10188,Duels won,62,38
+6112301,2026-11-05T20:00:00.000Z,4,Europa League,Celtic,9925,Beşiktaş,10188,Ground duels won,53 (63%),31 (37%)
+6112301,2026-11-05T20:00:00.000Z,4,Europa League,Celtic,9925,Beşiktaş,10188,Aerial duels won,9 (56%),7 (44%)
+6112301,2026-11-05T20:00:00.000Z,4,Europa League,Celtic,9925,Beşiktaş,10188,Successful dribbles,13 (62%),8 (38%)
+6112302,2026-11-26T20:00:00.000Z,5,Europa League,Sparta Prague,10247,AZ Alkmaar,10229,Duels won,38,43
+6112302,2026-11-26T20:00:00.000Z,5,Europa League,Sparta Prague,10247,AZ Alkmaar,10229,Ground duels won,33 (45%),41 (55%)
+6112302,2026-11-26T20:00:00.000Z,5,Europa League,Sparta Prague,10247,AZ Alkmaar,10229,Aerial duels won,5 (71%),2 (29%)
+6112302,2026-11-26T20:00:00.000Z,5,Europa League,Sparta Prague,10247,AZ Alkmaar,10229,Successful dribbles,6 (40%),7 (54%)
+6112304,2026-11-05T17:45:00.000Z,4,Europa League,Sparta Prague,10247,AFC Bournemouth,8678,Duels won,49,51
+6112304,2026-11-05T17:45:00.000Z,4,Europa League,Sparta Prague,10247,AFC Bournemouth,8678,Ground duels won,41 (50%),41 (50%)
+6112304,2026-11-05T17:45:00.000Z,4,Europa League,Sparta Prague,10247,AFC Bournemouth,8678,Aerial duels won,8 (44%),10 (56%)
+6112304,2026-11-05T17:45:00.000Z,4,Europa League,Sparta Prague,10247,AFC Bournemouth,8678,Successful dribbles,17 (65%),10 (63%)
+6112305,2026-10-15T16:45:00.000Z,2,Europa League,Sparta Prague,10247,Lillestrøm,8476,Duels won,51,55
+6112305,2026-10-15T16:45:00.000Z,2,Europa League,Sparta Prague,10247,Lillestrøm,8476,Ground duels won,40 (47%),45 (53%)
+6112305,2026-10-15T16:45:00.000Z,2,Europa League,Sparta Prague,10247,Lillestrøm,8476,Aerial duels won,11 (52%),10 (48%)
+6112305,2026-10-15T16:45:00.000Z,2,Europa League,Sparta Prague,10247,Lillestrøm,8476,Successful dribbles,18 (56%),10 (77%)
+6112306,2026-11-04T15:30:00.000Z,4,Europa League,Rennes,9851,Olympiacos,8638,Duels won,60,62
+6112306,2026-11-04T15:30:00.000Z,4,Europa League,Rennes,9851,Olympiacos,8638,Ground duels won,37 (44%),48 (56%)
+6112306,2026-11-04T15:30:00.000Z,4,Europa League,Rennes,9851,Olympiacos,8638,Aerial duels won,23 (62%),14 (38%)
+6112306,2026-11-04T15:30:00.000Z,4,Europa League,Rennes,9851,Olympiacos,8638,Successful dribbles,12 (41%),9 (53%)
+6112309,2026-10-15T19:00:00.000Z,2,Europa League,Rennes,9851,OFI Crete,7753,Duels won,63,46
+6112309,2026-10-15T19:00:00.000Z,2,Europa League,Rennes,9851,OFI Crete,7753,Ground duels won,39 (53%),34 (47%)
+6112309,2026-10-15T19:00:00.000Z,2,Europa League,Rennes,9851,OFI Crete,7753,Aerial duels won,24 (67%),12 (33%)
+6112309,2026-10-15T19:00:00.000Z,2,Europa League,Rennes,9851,OFI Crete,7753,Successful dribbles,10 (45%),4 (36%)
+6112310,2026-09-16T19:00:00.000Z,1,Europa League,Anderlecht,8635,Lyon,9748,Duels won,49,58
+6112310,2026-09-16T19:00:00.000Z,1,Europa League,Anderlecht,8635,Lyon,9748,Ground duels won,32 (43%),42 (57%)
+6112310,2026-09-16T19:00:00.000Z,1,Europa League,Anderlecht,8635,Lyon,9748,Aerial duels won,17 (52%),16 (48%)
+6112310,2026-09-16T19:00:00.000Z,1,Europa League,Anderlecht,8635,Lyon,9748,Successful dribbles,4 (31%),10 (59%)
+6112311,2026-11-05T17:45:00.000Z,4,Europa League,Anderlecht,8635,Salzburg,10013,Duels won,45,49
+6112311,2026-11-05T17:45:00.000Z,4,Europa League,Anderlecht,8635,Salzburg,10013,Ground duels won,39 (49%),41 (51%)
+6112311,2026-11-05T17:45:00.000Z,4,Europa League,Anderlecht,8635,Salzburg,10013,Aerial duels won,6 (43%),8 (57%)
+6112311,2026-11-05T17:45:00.000Z,4,Europa League,Anderlecht,8635,Salzburg,10013,Successful dribbles,9 (39%),7 (54%)
+6112314,2026-10-22T16:45:00.000Z,3,Europa League,Sturm Graz,10014,Marseille,8592,Duels won,46,68
+6112314,2026-10-22T16:45:00.000Z,3,Europa League,Sturm Graz,10014,Marseille,8592,Ground duels won,25 (34%),48 (66%)
+6112314,2026-10-22T16:45:00.000Z,3,Europa League,Sturm Graz,10014,Marseille,8592,Aerial duels won,21 (51%),20 (49%)
+6112314,2026-10-22T16:45:00.000Z,3,Europa League,Sturm Graz,10014,Marseille,8592,Successful dribbles,5 (42%),9 (53%)
+6112315,2026-09-16T19:00:00.000Z,1,Europa League,Sturm Graz,10014,Rennes,9851,Duels won,53,56
+6112315,2026-09-16T19:00:00.000Z,1,Europa League,Sturm Graz,10014,Rennes,9851,Ground duels won,38 (49%),39 (51%)
+6112315,2026-09-16T19:00:00.000Z,1,Europa League,Sturm Graz,10014,Rennes,9851,Aerial duels won,15 (47%),17 (53%)
+6112315,2026-09-16T19:00:00.000Z,1,Europa League,Sturm Graz,10014,Rennes,9851,Successful dribbles,10 (45%),12 (44%)
+6112316,2026-11-05T20:00:00.000Z,4,Europa League,Sturm Graz,10014,NK Celje,4622,Duels won,52,64
+6112316,2026-11-05T20:00:00.000Z,4,Europa League,Sturm Graz,10014,NK Celje,4622,Ground duels won,37 (46%),43 (54%)
+6112316,2026-11-05T20:00:00.000Z,4,Europa League,Sturm Graz,10014,NK Celje,4622,Aerial duels won,15 (42%),21 (58%)
+6112316,2026-11-05T20:00:00.000Z,4,Europa League,Sturm Graz,10014,NK Celje,4622,Successful dribbles,12 (60%),10 (56%)
+6112318,2026-10-15T16:45:00.000Z,2,Europa League,Lech Poznań,2182,Bayer Leverkusen,8178,Duels won,36,40
+6112318,2026-10-15T16:45:00.000Z,2,Europa League,Lech Poznań,2182,Bayer Leverkusen,8178,Ground duels won,32 (51%),31 (49%)
+6112318,2026-10-15T16:45:00.000Z,2,Europa League,Lech Poznań,2182,Bayer Leverkusen,8178,Aerial duels won,4 (31%),9 (69%)
+6112318,2026-10-15T16:45:00.000Z,2,Europa League,Lech Poznań,2182,Bayer Leverkusen,8178,Successful dribbles,4 (36%),13 (62%)
+6112320,2026-10-22T16:45:00.000Z,3,Europa League,Lech Poznań,2182,Sunderland,8472,Duels won,39,33
+6112320,2026-10-22T16:45:00.000Z,3,Europa League,Lech Poznań,2182,Sunderland,8472,Ground duels won,26 (51%),25 (49%)
+6112320,2026-10-22T16:45:00.000Z,3,Europa League,Lech Poznań,2182,Sunderland,8472,Aerial duels won,13 (62%),8 (38%)
+6112320,2026-10-22T16:45:00.000Z,3,Europa League,Lech Poznań,2182,Sunderland,8472,Successful dribbles,4 (33%),7 (50%)
+6112322,2026-11-26T20:00:00.000Z,5,Europa League,Crystal Palace,9826,Real Sociedad,8560,Duels won,44,43
+6112322,2026-11-26T20:00:00.000Z,5,Europa League,Crystal Palace,9826,Real Sociedad,8560,Ground duels won,31 (49%),32 (51%)
+6112322,2026-11-26T20:00:00.000Z,5,Europa League,Crystal Palace,9826,Real Sociedad,8560,Aerial duels won,13 (54%),11 (46%)
+6112322,2026-11-26T20:00:00.000Z,5,Europa League,Crystal Palace,9826,Real Sociedad,8560,Successful dribbles,5 (36%),8 (44%)
+6112324,2026-09-17T19:00:00.000Z,1,Europa League,Crystal Palace,9826,Lech Poznań,2182,Duels won,37,34
+6112324,2026-09-17T19:00:00.000Z,1,Europa League,Crystal Palace,9826,Lech Poznań,2182,Ground duels won,32 (52%),29 (48%)
+6112324,2026-09-17T19:00:00.000Z,1,Europa League,Crystal Palace,9826,Lech Poznań,2182,Aerial duels won,5 (50%),5 (50%)
+6112324,2026-09-17T19:00:00.000Z,1,Europa League,Crystal Palace,9826,Lech Poznań,2182,Successful dribbles,6 (50%),8 (47%)
+6112325,2026-11-05T17:45:00.000Z,4,Europa League,Crystal Palace,9826,Hoffenheim,8226,Duels won,54,53
+6112325,2026-11-05T17:45:00.000Z,4,Europa League,Crystal Palace,9826,Hoffenheim,8226,Ground duels won,42 (50%),42 (50%)
+6112325,2026-11-05T17:45:00.000Z,4,Europa League,Crystal Palace,9826,Hoffenheim,8226,Aerial duels won,12 (52%),11 (48%)
+6112325,2026-11-05T17:45:00.000Z,4,Europa League,Crystal Palace,9826,Hoffenheim,8226,Successful dribbles,11 (39%),6 (60%)
+6112326,2026-10-22T19:00:00.000Z,3,Europa League,AFC Bournemouth,8678,Milan,8564,Duels won,56,50
+6112326,2026-10-22T19:00:00.000Z,3,Europa League,AFC Bournemouth,8678,Milan,8564,Ground duels won,44 (53%),39 (47%)
+6112326,2026-10-22T19:00:00.000Z,3,Europa League,AFC Bournemouth,8678,Milan,8564,Aerial duels won,12 (52%),11 (48%)
+6112326,2026-10-22T19:00:00.000Z,3,Europa League,AFC Bournemouth,8678,Milan,8564,Successful dribbles,10 (56%),7 (54%)
+6112328,2026-10-15T19:00:00.000Z,2,Europa League,AFC Bournemouth,8678,Sturm Graz,10014,Duels won,53,41
+6112328,2026-10-15T19:00:00.000Z,2,Europa League,AFC Bournemouth,8678,Sturm Graz,10014,Ground duels won,33 (53%),29 (47%)
+6112328,2026-10-15T19:00:00.000Z,2,Europa League,AFC Bournemouth,8678,Sturm Graz,10014,Aerial duels won,20 (63%),12 (38%)
+6112328,2026-10-15T19:00:00.000Z,2,Europa League,AFC Bournemouth,8678,Sturm Graz,10014,Successful dribbles,3 (75%),7 (44%)
+6112330,2026-09-16T19:00:00.000Z,1,Europa League,Sunderland,8472,AZ Alkmaar,10229,Duels won,57,45
+6112330,2026-09-16T19:00:00.000Z,1,Europa League,Sunderland,8472,AZ Alkmaar,10229,Ground duels won,39 (56%),31 (44%)
+6112330,2026-09-16T19:00:00.000Z,1,Europa League,Sunderland,8472,AZ Alkmaar,10229,Aerial duels won,18 (56%),14 (44%)
+6112330,2026-09-16T19:00:00.000Z,1,Europa League,Sunderland,8472,AZ Alkmaar,10229,Successful dribbles,10 (63%),7 (54%)
+6112331,2026-11-05T20:00:00.000Z,4,Europa League,Sunderland,8472,Dinamo Zagreb,10156,Duels won,62,45
+6112331,2026-11-05T20:00:00.000Z,4,Europa League,Sunderland,8472,Dinamo Zagreb,10156,Ground duels won,44 (57%),33 (43%)
+6112331,2026-11-05T20:00:00.000Z,4,Europa League,Sunderland,8472,Dinamo Zagreb,10156,Aerial duels won,18 (60%),12 (40%)
+6112331,2026-11-05T20:00:00.000Z,4,Europa League,Sunderland,8472,Dinamo Zagreb,10156,Successful dribbles,8 (42%),6 (35%)
+6112332,2026-11-26T20:00:00.000Z,5,Europa League,Sunderland,8472,Jagiellonia Białystok,1957,Duels won,58,64
+6112332,2026-11-26T20:00:00.000Z,5,Europa League,Sunderland,8472,Jagiellonia Białystok,1957,Ground duels won,36 (49%),38 (51%)
+6112332,2026-11-26T20:00:00.000Z,5,Europa League,Sunderland,8472,Jagiellonia Białystok,1957,Aerial duels won,22 (46%),26 (54%)
+6112332,2026-11-26T20:00:00.000Z,5,Europa League,Sunderland,8472,Jagiellonia Białystok,1957,Successful dribbles,12 (57%),9 (43%)
+6112335,2026-10-22T19:00:00.000Z,3,Europa League,NK Celje,4622,Salzburg,10013,Duels won,47,43
+6112335,2026-10-22T19:00:00.000Z,3,Europa League,NK Celje,4622,Salzburg,10013,Ground duels won,44 (54%),37 (46%)
+6112335,2026-10-22T19:00:00.000Z,3,Europa League,NK Celje,4622,Salzburg,10013,Aerial duels won,3 (33%),6 (67%)
+6112335,2026-10-22T19:00:00.000Z,3,Europa League,NK Celje,4622,Salzburg,10013,Successful dribbles,13 (54%),6 (32%)
+6112336,2026-10-15T16:45:00.000Z,2,Europa League,NK Celje,4622,Omonia Nicosia,8044,Duels won,33,26
+6112336,2026-10-15T16:45:00.000Z,2,Europa League,NK Celje,4622,Omonia Nicosia,8044,Ground duels won,27 (56%),21 (44%)
+6112336,2026-10-15T16:45:00.000Z,2,Europa League,NK Celje,4622,Omonia Nicosia,8044,Aerial duels won,6 (55%),5 (45%)
+6112336,2026-10-15T16:45:00.000Z,2,Europa League,NK Celje,4622,Omonia Nicosia,8044,Successful dribbles,4 (67%),2 (20%)
+6112339,2026-10-22T19:00:00.000Z,3,Europa League,Jagiellonia Białystok,1957,Anderlecht,8635,Duels won,40,41
+6112339,2026-10-22T19:00:00.000Z,3,Europa League,Jagiellonia Białystok,1957,Anderlecht,8635,Ground duels won,34 (52%),32 (48%)
+6112339,2026-10-22T19:00:00.000Z,3,Europa League,Jagiellonia Białystok,1957,Anderlecht,8635,Aerial duels won,6 (40%),9 (60%)
+6112339,2026-10-22T19:00:00.000Z,3,Europa League,Jagiellonia Białystok,1957,Anderlecht,8635,Successful dribbles,4 (40%),5 (42%)
+6112341,2026-10-15T19:00:00.000Z,2,Europa League,Jagiellonia Białystok,1957,Ararat Armenia,866109,Duels won,52,55
+6112341,2026-10-15T19:00:00.000Z,2,Europa League,Jagiellonia Białystok,1957,Ararat Armenia,866109,Ground duels won,41 (46%),49 (54%)
+6112341,2026-10-15T19:00:00.000Z,2,Europa League,Jagiellonia Białystok,1957,Ararat Armenia,866109,Aerial duels won,11 (65%),6 (35%)
+6112341,2026-10-15T19:00:00.000Z,2,Europa League,Jagiellonia Białystok,1957,Ararat Armenia,866109,Successful dribbles,6 (38%),7 (37%)
+6112342,2026-10-22T19:00:00.000Z,3,Europa League,Omonia Nicosia,8044,Benfica,9772,Duels won,38,49
+6112342,2026-10-22T19:00:00.000Z,3,Europa League,Omonia Nicosia,8044,Benfica,9772,Ground duels won,32 (44%),41 (56%)
+6112342,2026-10-22T19:00:00.000Z,3,Europa League,Omonia Nicosia,8044,Benfica,9772,Aerial duels won,6 (43%),8 (57%)
+6112342,2026-10-22T19:00:00.000Z,3,Europa League,Omonia Nicosia,8044,Benfica,9772,Successful dribbles,7 (47%),9 (60%)
+6112344,2026-09-16T16:45:00.000Z,1,Europa League,Omonia Nicosia,8044,Celta Vigo,9910,Duels won,30,19
+6112344,2026-09-16T16:45:00.000Z,1,Europa League,Omonia Nicosia,8044,Celta Vigo,9910,Ground duels won,26 (62%),16 (38%)
+6112344,2026-09-16T16:45:00.000Z,1,Europa League,Omonia Nicosia,8044,Celta Vigo,9910,Aerial duels won,4 (57%),3 (43%)
+6112344,2026-09-16T16:45:00.000Z,1,Europa League,Omonia Nicosia,8044,Celta Vigo,9910,Successful dribbles,7 (58%),5 (45%)
+6112346,2026-10-15T19:00:00.000Z,2,Europa League,Celta Vigo,9910,Juventus,9885,Duels won,48,46
+6112346,2026-10-15T19:00:00.000Z,2,Europa League,Celta Vigo,9910,Juventus,9885,Ground duels won,41 (52%),38 (48%)
+6112346,2026-10-15T19:00:00.000Z,2,Europa League,Celta Vigo,9910,Juventus,9885,Aerial duels won,7 (47%),8 (53%)
+6112346,2026-10-15T19:00:00.000Z,2,Europa League,Celta Vigo,9910,Juventus,9885,Successful dribbles,6 (33%),9 (50%)
+6112347,2026-11-05T20:00:00.000Z,4,Europa League,Celta Vigo,9910,Union St.Gilloise,7978,Duels won,54,50
+6112347,2026-11-05T20:00:00.000Z,4,Europa League,Celta Vigo,9910,Union St.Gilloise,7978,Ground duels won,42 (53%),38 (48%)
+6112347,2026-11-05T20:00:00.000Z,4,Europa League,Celta Vigo,9910,Union St.Gilloise,7978,Aerial duels won,12 (50%),12 (50%)
+6112347,2026-11-05T20:00:00.000Z,4,Europa League,Celta Vigo,9910,Union St.Gilloise,7978,Successful dribbles,17 (55%),5 (45%)
+6112348,2026-11-26T17:45:00.000Z,5,Europa League,Celta Vigo,9910,AFC Bournemouth,8678,Duels won,34,56
+6112348,2026-11-26T17:45:00.000Z,5,Europa League,Celta Vigo,9910,AFC Bournemouth,8678,Ground duels won,25 (42%),34 (58%)
+6112348,2026-11-26T17:45:00.000Z,5,Europa League,Celta Vigo,9910,AFC Bournemouth,8678,Aerial duels won,9 (29%),22 (71%)
+6112348,2026-11-26T17:45:00.000Z,5,Europa League,Celta Vigo,9910,AFC Bournemouth,8678,Successful dribbles,5 (45%),6 (46%)
+6112350,2026-10-22T19:00:00.000Z,3,Europa League,Hoffenheim,8226,Lyon,9748,Duels won,47,47
+6112350,2026-10-22T19:00:00.000Z,3,Europa League,Hoffenheim,8226,Lyon,9748,Ground duels won,35 (50%),35 (50%)
+6112350,2026-10-22T19:00:00.000Z,3,Europa League,Hoffenheim,8226,Lyon,9748,Aerial duels won,12 (50%),12 (50%)
+6112350,2026-10-22T19:00:00.000Z,3,Europa League,Hoffenheim,8226,Lyon,9748,Successful dribbles,10 (53%),5 (42%)
+6112352,2026-11-26T20:00:00.000Z,5,Europa League,Hoffenheim,8226,Sturm Graz,10014,Duels won,67,58
+6112352,2026-11-26T20:00:00.000Z,5,Europa League,Hoffenheim,8226,Sturm Graz,10014,Ground duels won,46 (51%),44 (49%)
+6112352,2026-11-26T20:00:00.000Z,5,Europa League,Hoffenheim,8226,Sturm Graz,10014,Aerial duels won,21 (60%),14 (40%)
+6112352,2026-11-26T20:00:00.000Z,5,Europa League,Hoffenheim,8226,Sturm Graz,10014,Successful dribbles,4 (21%),8 (35%)
+6112353,2026-10-15T19:00:00.000Z,2,Europa League,Hoffenheim,8226,Beşiktaş,10188,Duels won,48,56
+6112353,2026-10-15T19:00:00.000Z,2,Europa League,Hoffenheim,8226,Beşiktaş,10188,Ground duels won,27 (38%),45 (63%)
+6112353,2026-10-15T19:00:00.000Z,2,Europa League,Hoffenheim,8226,Beşiktaş,10188,Aerial duels won,21 (66%),11 (34%)
+6112353,2026-10-15T19:00:00.000Z,2,Europa League,Hoffenheim,8226,Beşiktaş,10188,Successful dribbles,3 (27%),10 (63%)
+6112354,2026-09-17T19:00:00.000Z,1,Europa League,Beşiktaş,10188,Marseille,8592,Duels won,43,40
+6112354,2026-09-17T19:00:00.000Z,1,Europa League,Beşiktaş,10188,Marseille,8592,Ground duels won,34 (51%),33 (49%)
+6112354,2026-09-17T19:00:00.000Z,1,Europa League,Beşiktaş,10188,Marseille,8592,Aerial duels won,9 (56%),7 (44%)
+6112354,2026-09-17T19:00:00.000Z,1,Europa League,Beşiktaş,10188,Marseille,8592,Successful dribbles,8 (57%),7 (58%)
+6112356,2026-10-22T19:00:00.000Z,3,Europa League,Beşiktaş,10188,Crystal Palace,9826,Duels won,53,55
+6112356,2026-10-22T19:00:00.000Z,3,Europa League,Beşiktaş,10188,Crystal Palace,9826,Ground duels won,35 (48%),38 (52%)
+6112356,2026-10-22T19:00:00.000Z,3,Europa League,Beşiktaş,10188,Crystal Palace,9826,Aerial duels won,18 (51%),17 (49%)
+6112356,2026-10-22T19:00:00.000Z,3,Europa League,Beşiktaş,10188,Crystal Palace,9826,Successful dribbles,6 (38%),7 (54%)
+6112357,2026-11-26T17:45:00.000Z,5,Europa League,Beşiktaş,10188,Hapoel Beer Sheva,9754,Duels won,65,48
+6112357,2026-11-26T17:45:00.000Z,5,Europa League,Beşiktaş,10188,Hapoel Beer Sheva,9754,Ground duels won,53 (64%),30 (36%)
+6112357,2026-11-26T17:45:00.000Z,5,Europa League,Beşiktaş,10188,Hapoel Beer Sheva,9754,Aerial duels won,12 (40%),18 (60%)
+6112357,2026-11-26T17:45:00.000Z,5,Europa League,Beşiktaş,10188,Hapoel Beer Sheva,9754,Successful dribbles,14 (67%),7 (39%)
+6112359,2026-11-26T20:00:00.000Z,5,Europa League,Torreense,212820,Celtic,9925,Duels won,49,40
+6112359,2026-11-26T20:00:00.000Z,5,Europa League,Torreense,212820,Celtic,9925,Ground duels won,41 (57%),31 (43%)
+6112359,2026-11-26T20:00:00.000Z,5,Europa League,Torreense,212820,Celtic,9925,Aerial duels won,8 (47%),9 (53%)
+6112359,2026-11-26T20:00:00.000Z,5,Europa League,Torreense,212820,Celtic,9925,Successful dribbles,9 (47%),6 (38%)
+6112360,2026-10-15T16:45:00.000Z,2,Europa League,Torreense,212820,Sunderland,8472,Duels won,49,46
+6112360,2026-10-15T16:45:00.000Z,2,Europa League,Torreense,212820,Sunderland,8472,Ground duels won,36 (58%),26 (42%)
+6112360,2026-10-15T16:45:00.000Z,2,Europa League,Torreense,212820,Sunderland,8472,Aerial duels won,13 (39%),20 (61%)
+6112360,2026-10-15T16:45:00.000Z,2,Europa League,Torreense,212820,Sunderland,8472,Successful dribbles,10 (71%),5 (36%)
+6112361,2026-11-05T20:00:00.000Z,4,Europa League,Torreense,212820,Ararat Armenia,866109,Duels won,34,40
+6112361,2026-11-05T20:00:00.000Z,4,Europa League,Torreense,212820,Ararat Armenia,866109,Ground duels won,22 (42%),31 (58%)
+6112361,2026-11-05T20:00:00.000Z,4,Europa League,Torreense,212820,Ararat Armenia,866109,Aerial duels won,12 (57%),9 (43%)
+6112361,2026-11-05T20:00:00.000Z,4,Europa League,Torreense,212820,Ararat Armenia,866109,Successful dribbles,3 (30%),7 (58%)
+6112363,2026-09-16T19:00:00.000Z,1,Europa League,Hapoel Beer Sheva,9754,Dinamo Zagreb,10156,Duels won,35,42
+6112363,2026-09-16T19:00:00.000Z,1,Europa League,Hapoel Beer Sheva,9754,Dinamo Zagreb,10156,Ground duels won,28 (47%),31 (53%)
+6112363,2026-09-16T19:00:00.000Z,1,Europa League,Hapoel Beer Sheva,9754,Dinamo Zagreb,10156,Aerial duels won,7 (39%),11 (61%)
+6112363,2026-09-16T19:00:00.000Z,1,Europa League,Hapoel Beer Sheva,9754,Dinamo Zagreb,10156,Successful dribbles,7 (47%),6 (60%)
+6112365,2026-11-05T20:00:00.000Z,4,Europa League,Hapoel Beer Sheva,9754,OFI Crete,7753,Duels won,45,45
+6112365,2026-11-05T20:00:00.000Z,4,Europa League,Hapoel Beer Sheva,9754,OFI Crete,7753,Ground duels won,37 (53%),33 (47%)
+6112365,2026-11-05T20:00:00.000Z,4,Europa League,Hapoel Beer Sheva,9754,OFI Crete,7753,Aerial duels won,8 (40%),12 (60%)
+6112365,2026-11-05T20:00:00.000Z,4,Europa League,Hapoel Beer Sheva,9754,OFI Crete,7753,Successful dribbles,7 (47%),7 (44%)
+6112367,2026-11-26T20:00:00.000Z,5,Europa League,NEC Nijmegen,8464,Rennes,9851,Duels won,45,51
+6112367,2026-11-26T20:00:00.000Z,5,Europa League,NEC Nijmegen,8464,Rennes,9851,Ground duels won,37 (46%),43 (54%)
+6112367,2026-11-26T20:00:00.000Z,5,Europa League,NEC Nijmegen,8464,Rennes,9851,Aerial duels won,8 (50%),8 (50%)
+6112367,2026-11-26T20:00:00.000Z,5,Europa League,NEC Nijmegen,8464,Rennes,9851,Successful dribbles,4 (44%),7 (39%)
+6112368,2026-11-05T17:45:00.000Z,4,Europa League,NEC Nijmegen,8464,Omonia Nicosia,8044,Duels won,47,49
+6112368,2026-11-05T17:45:00.000Z,4,Europa League,NEC Nijmegen,8464,Omonia Nicosia,8044,Ground duels won,38 (48%),41 (52%)
+6112368,2026-11-05T17:45:00.000Z,4,Europa League,NEC Nijmegen,8464,Omonia Nicosia,8044,Aerial duels won,9 (53%),8 (47%)
+6112368,2026-11-05T17:45:00.000Z,4,Europa League,NEC Nijmegen,8464,Omonia Nicosia,8044,Successful dribbles,11 (50%),8 (57%)
+6112369,2026-10-15T19:00:00.000Z,2,Europa League,NEC Nijmegen,8464,Levski Sofia,8632,Duels won,64,59
+6112369,2026-10-15T19:00:00.000Z,2,Europa League,NEC Nijmegen,8464,Levski Sofia,8632,Ground duels won,50 (53%),45 (47%)
+6112369,2026-10-15T19:00:00.000Z,2,Europa League,NEC Nijmegen,8464,Levski Sofia,8632,Aerial duels won,14 (50%),14 (50%)
+6112369,2026-10-15T19:00:00.000Z,2,Europa League,NEC Nijmegen,8464,Levski Sofia,8632,Successful dribbles,13 (62%),10 (40%)
+6112370,2026-10-22T16:45:00.000Z,3,Europa League,OFI Crete,7753,Bayer Leverkusen,8178,Duels won,34,24
+6112370,2026-10-22T16:45:00.000Z,3,Europa League,OFI Crete,7753,Bayer Leverkusen,8178,Ground duels won,31 (65%),17 (35%)
+6112370,2026-10-22T16:45:00.000Z,3,Europa League,OFI Crete,7753,Bayer Leverkusen,8178,Aerial duels won,3 (30%),7 (70%)
+6112370,2026-10-22T16:45:00.000Z,3,Europa League,OFI Crete,7753,Bayer Leverkusen,8178,Successful dribbles,4 (67%),5 (50%)
+6112371,2026-11-26T20:00:00.000Z,5,Europa League,OFI Crete,7753,Anderlecht,8635,Duels won,34,37
+6112371,2026-11-26T20:00:00.000Z,5,Europa League,OFI Crete,7753,Anderlecht,8635,Ground duels won,27 (50%),27 (50%)
+6112371,2026-11-26T20:00:00.000Z,5,Europa League,OFI Crete,7753,Anderlecht,8635,Aerial duels won,7 (41%),10 (59%)
+6112371,2026-11-26T20:00:00.000Z,5,Europa League,OFI Crete,7753,Anderlecht,8635,Successful dribbles,2 (50%),6 (50%)
+6112373,2026-09-17T16:45:00.000Z,1,Europa League,OFI Crete,7753,Hoffenheim,8226,Duels won,58,51
+6112373,2026-09-17T16:45:00.000Z,1,Europa League,OFI Crete,7753,Hoffenheim,8226,Ground duels won,44 (56%),34 (44%)
+6112373,2026-09-17T16:45:00.000Z,1,Europa League,OFI Crete,7753,Hoffenheim,8226,Aerial duels won,14 (45%),17 (55%)
+6112373,2026-09-17T16:45:00.000Z,1,Europa League,OFI Crete,7753,Hoffenheim,8226,Successful dribbles,3 (27%),9 (41%)
+6112374,2026-10-22T19:00:00.000Z,3,Europa League,Lillestrøm,8476,Real Sociedad,8560,Duels won,38,42
+6112374,2026-10-22T19:00:00.000Z,3,Europa League,Lillestrøm,8476,Real Sociedad,8560,Ground duels won,30 (47%),34 (53%)
+6112374,2026-10-22T19:00:00.000Z,3,Europa League,Lillestrøm,8476,Real Sociedad,8560,Aerial duels won,8 (50%),8 (50%)
+6112374,2026-10-22T19:00:00.000Z,3,Europa League,Lillestrøm,8476,Real Sociedad,8560,Successful dribbles,4 (29%),6 (50%)
+6112375,2026-11-05T17:45:00.000Z,4,Europa League,Lillestrøm,8476,Viktoria Plzeň,6033,Duels won,48,44
+6112375,2026-11-05T17:45:00.000Z,4,Europa League,Lillestrøm,8476,Viktoria Plzeň,6033,Ground duels won,36 (61%),23 (39%)
+6112375,2026-11-05T17:45:00.000Z,4,Europa League,Lillestrøm,8476,Viktoria Plzeň,6033,Aerial duels won,12 (36%),21 (64%)
+6112375,2026-11-05T17:45:00.000Z,4,Europa League,Lillestrøm,8476,Viktoria Plzeň,6033,Successful dribbles,10 (67%),3 (27%)
+6112377,2026-09-17T19:00:00.000Z,1,Europa League,Lillestrøm,8476,Torreense,212820,Duels won,38,51
+6112377,2026-09-17T19:00:00.000Z,1,Europa League,Lillestrøm,8476,Torreense,212820,Ground duels won,31 (48%),34 (52%)
+6112377,2026-09-17T19:00:00.000Z,1,Europa League,Lillestrøm,8476,Torreense,212820,Aerial duels won,7 (29%),17 (71%)
+6112377,2026-09-17T19:00:00.000Z,1,Europa League,Lillestrøm,8476,Torreense,212820,Successful dribbles,7 (47%),5 (56%)
+6112379,2026-09-17T16:45:00.000Z,1,Europa League,Levski Sofia,8632,Salzburg,10013,Duels won,50,42
+6112379,2026-09-17T16:45:00.000Z,1,Europa League,Levski Sofia,8632,Salzburg,10013,Ground duels won,37 (51%),35 (49%)
+6112379,2026-09-17T16:45:00.000Z,1,Europa League,Levski Sofia,8632,Salzburg,10013,Aerial duels won,13 (65%),7 (35%)
+6112379,2026-09-17T16:45:00.000Z,1,Europa League,Levski Sofia,8632,Salzburg,10013,Successful dribbles,7 (41%),7 (47%)
+6112380,2026-11-05T17:45:00.000Z,4,Europa League,Levski Sofia,8632,Jagiellonia Białystok,1957,Duels won,57,49
+6112380,2026-11-05T17:45:00.000Z,4,Europa League,Levski Sofia,8632,Jagiellonia Białystok,1957,Ground duels won,38 (51%),37 (49%)
+6112380,2026-11-05T17:45:00.000Z,4,Europa League,Levski Sofia,8632,Jagiellonia Białystok,1957,Aerial duels won,19 (61%),12 (39%)
+6112380,2026-11-05T17:45:00.000Z,4,Europa League,Levski Sofia,8632,Jagiellonia Białystok,1957,Successful dribbles,6 (33%),6 (40%)
+6112382,2026-10-22T16:45:00.000Z,3,Europa League,Ararat Armenia,866109,AZ Alkmaar,10229,Duels won,50,46
+6112382,2026-10-22T16:45:00.000Z,3,Europa League,Ararat Armenia,866109,AZ Alkmaar,10229,Ground duels won,38 (54%),33 (46%)
+6112382,2026-10-22T16:45:00.000Z,3,Europa League,Ararat Armenia,866109,AZ Alkmaar,10229,Aerial duels won,12 (48%),13 (52%)
+6112382,2026-10-22T16:45:00.000Z,3,Europa League,Ararat Armenia,866109,AZ Alkmaar,10229,Successful dribbles,5 (63%),13 (57%)
+6112383,2026-09-16T16:45:00.000Z,1,Europa League,Ararat Armenia,866109,Sparta Prague,10247,Duels won,46,52
+6112383,2026-09-16T16:45:00.000Z,1,Europa League,Ararat Armenia,866109,Sparta Prague,10247,Ground duels won,39 (46%),45 (54%)
+6112383,2026-09-16T16:45:00.000Z,1,Europa League,Ararat Armenia,866109,Sparta Prague,10247,Aerial duels won,7 (50%),7 (50%)
+6112383,2026-09-16T16:45:00.000Z,1,Europa League,Ararat Armenia,866109,Sparta Prague,10247,Successful dribbles,8 (73%),20 (65%)

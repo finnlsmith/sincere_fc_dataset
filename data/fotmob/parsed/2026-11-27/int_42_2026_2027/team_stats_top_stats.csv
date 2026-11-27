@@ -1,0 +1,901 @@
+match_id,match_date,match_round,league_name,home_team,home_team_id,away_team,away_team_id,stat,home,away
+6106234,2026-10-20T19:00:00.000Z,3,Champions League,Paris Saint-Germain,9847,Barcelona,8634,Ball possession,47,53
+6106234,2026-10-20T19:00:00.000Z,3,Champions League,Paris Saint-Germain,9847,Barcelona,8634,Expected goals (xG),3.70,2.23
+6106234,2026-10-20T19:00:00.000Z,3,Champions League,Paris Saint-Germain,9847,Barcelona,8634,Total shots,22,18
+6106234,2026-10-20T19:00:00.000Z,3,Champions League,Paris Saint-Germain,9847,Barcelona,8634,Shots on target,14,5
+6106234,2026-10-20T19:00:00.000Z,3,Champions League,Paris Saint-Germain,9847,Barcelona,8634,Touches in opposition box,32,32
+6106234,2026-10-20T19:00:00.000Z,3,Champions League,Paris Saint-Germain,9847,Barcelona,8634,Big chances,7,5
+6106234,2026-10-20T19:00:00.000Z,3,Champions League,Paris Saint-Germain,9847,Barcelona,8634,Big chances missed,6,4
+6106234,2026-10-20T19:00:00.000Z,3,Champions League,Paris Saint-Germain,9847,Barcelona,8634,Accurate passes,406 (85%),472 (88%)
+6106234,2026-10-20T19:00:00.000Z,3,Champions League,Paris Saint-Germain,9847,Barcelona,8634,Yellow cards,0,1
+6106234,2026-10-20T19:00:00.000Z,3,Champions League,Paris Saint-Germain,9847,Barcelona,8634,Corners,2,3
+6106235,2026-11-25T20:00:00.000Z,5,Champions League,Paris Saint-Germain,9847,Roma,8686,Ball possession,66,34
+6106235,2026-11-25T20:00:00.000Z,5,Champions League,Paris Saint-Germain,9847,Roma,8686,Expected goals (xG),1.73,2.65
+6106235,2026-11-25T20:00:00.000Z,5,Champions League,Paris Saint-Germain,9847,Roma,8686,Total shots,15,13
+6106235,2026-11-25T20:00:00.000Z,5,Champions League,Paris Saint-Germain,9847,Roma,8686,Shots on target,4,4
+6106235,2026-11-25T20:00:00.000Z,5,Champions League,Paris Saint-Germain,9847,Roma,8686,Touches in opposition box,28,27
+6106235,2026-11-25T20:00:00.000Z,5,Champions League,Paris Saint-Germain,9847,Roma,8686,Big chances,3,6
+6106235,2026-11-25T20:00:00.000Z,5,Champions League,Paris Saint-Germain,9847,Roma,8686,Big chances missed,1,4
+6106235,2026-11-25T20:00:00.000Z,5,Champions League,Paris Saint-Germain,9847,Roma,8686,Accurate passes,622 (89%),269 (77%)
+6106235,2026-11-25T20:00:00.000Z,5,Champions League,Paris Saint-Germain,9847,Roma,8686,Yellow cards,0,2
+6106235,2026-11-25T20:00:00.000Z,5,Champions League,Paris Saint-Germain,9847,Roma,8686,Corners,3,4
+6106237,2026-09-09T19:00:00.000Z,1,Champions League,Paris Saint-Germain,9847,Slovan Bratislava,6019,Ball possession,72,28
+6106237,2026-09-09T19:00:00.000Z,1,Champions League,Paris Saint-Germain,9847,Slovan Bratislava,6019,Expected goals (xG),4.57,0.76
+6106237,2026-09-09T19:00:00.000Z,1,Champions League,Paris Saint-Germain,9847,Slovan Bratislava,6019,Total shots,35,9
+6106237,2026-09-09T19:00:00.000Z,1,Champions League,Paris Saint-Germain,9847,Slovan Bratislava,6019,Shots on target,14,4
+6106237,2026-09-09T19:00:00.000Z,1,Champions League,Paris Saint-Germain,9847,Slovan Bratislava,6019,Touches in opposition box,61,11
+6106237,2026-09-09T19:00:00.000Z,1,Champions League,Paris Saint-Germain,9847,Slovan Bratislava,6019,Big chances,8,1
+6106237,2026-09-09T19:00:00.000Z,1,Champions League,Paris Saint-Germain,9847,Slovan Bratislava,6019,Big chances missed,4,0
+6106237,2026-09-09T19:00:00.000Z,1,Champions League,Paris Saint-Germain,9847,Slovan Bratislava,6019,Accurate passes,674 (92%),212 (74%)
+6106237,2026-09-09T19:00:00.000Z,1,Champions League,Paris Saint-Germain,9847,Slovan Bratislava,6019,Yellow cards,0,1
+6106237,2026-09-09T19:00:00.000Z,1,Champions League,Paris Saint-Germain,9847,Slovan Bratislava,6019,Corners,7,2
+6106238,2026-10-21T19:00:00.000Z,3,Champions League,Bayern München,9823,Arsenal,9825,Ball possession,46,54
+6106238,2026-10-21T19:00:00.000Z,3,Champions League,Bayern München,9823,Arsenal,9825,Expected goals (xG),2.33,1.69
+6106238,2026-10-21T19:00:00.000Z,3,Champions League,Bayern München,9823,Arsenal,9825,Total shots,13,14
+6106238,2026-10-21T19:00:00.000Z,3,Champions League,Bayern München,9823,Arsenal,9825,Shots on target,5,5
+6106238,2026-10-21T19:00:00.000Z,3,Champions League,Bayern München,9823,Arsenal,9825,Touches in opposition box,29,22
+6106238,2026-10-21T19:00:00.000Z,3,Champions League,Bayern München,9823,Arsenal,9825,Big chances,4,3
+6106238,2026-10-21T19:00:00.000Z,3,Champions League,Bayern München,9823,Arsenal,9825,Big chances missed,2,2
+6106238,2026-10-21T19:00:00.000Z,3,Champions League,Bayern München,9823,Arsenal,9825,Accurate passes,372 (86%),440 (87%)
+6106238,2026-10-21T19:00:00.000Z,3,Champions League,Bayern München,9823,Arsenal,9825,Yellow cards,0,2
+6106238,2026-10-21T19:00:00.000Z,3,Champions League,Bayern München,9823,Arsenal,9825,Corners,3,5
+6106240,2026-09-10T19:00:00.000Z,1,Champions League,Bayern München,9823,Bodø/Glimt,8402,Ball possession,66,34
+6106240,2026-09-10T19:00:00.000Z,1,Champions League,Bayern München,9823,Bodø/Glimt,8402,Expected goals (xG),2.61,0.30
+6106240,2026-09-10T19:00:00.000Z,1,Champions League,Bayern München,9823,Bodø/Glimt,8402,Total shots,25,3
+6106240,2026-09-10T19:00:00.000Z,1,Champions League,Bayern München,9823,Bodø/Glimt,8402,Shots on target,12,0
+6106240,2026-09-10T19:00:00.000Z,1,Champions League,Bayern München,9823,Bodø/Glimt,8402,Touches in opposition box,36,7
+6106240,2026-09-10T19:00:00.000Z,1,Champions League,Bayern München,9823,Bodø/Glimt,8402,Big chances,3,0
+6106240,2026-09-10T19:00:00.000Z,1,Champions League,Bayern München,9823,Bodø/Glimt,8402,Big chances missed,2,0
+6106240,2026-09-10T19:00:00.000Z,1,Champions League,Bayern München,9823,Bodø/Glimt,8402,Accurate passes,648 (93%),285 (80%)
+6106240,2026-09-10T19:00:00.000Z,1,Champions League,Bayern München,9823,Bodø/Glimt,8402,Yellow cards,0,1
+6106240,2026-09-10T19:00:00.000Z,1,Champions League,Bayern München,9823,Bodø/Glimt,8402,Corners,6,3
+6106242,2026-09-08T19:00:00.000Z,1,Champions League,Real Madrid,8633,Inter,8636,Ball possession,36,64
+6106242,2026-09-08T19:00:00.000Z,1,Champions League,Real Madrid,8633,Inter,8636,Expected goals (xG),2.76,1.83
+6106242,2026-09-08T19:00:00.000Z,1,Champions League,Real Madrid,8633,Inter,8636,Total shots,16,21
+6106242,2026-09-08T19:00:00.000Z,1,Champions League,Real Madrid,8633,Inter,8636,Shots on target,8,7
+6106242,2026-09-08T19:00:00.000Z,1,Champions League,Real Madrid,8633,Inter,8636,Touches in opposition box,38,57
+6106242,2026-09-08T19:00:00.000Z,1,Champions League,Real Madrid,8633,Inter,8636,Big chances,9,4
+6106242,2026-09-08T19:00:00.000Z,1,Champions League,Real Madrid,8633,Inter,8636,Big chances missed,7,3
+6106242,2026-09-08T19:00:00.000Z,1,Champions League,Real Madrid,8633,Inter,8636,Accurate passes,305 (87%),582 (94%)
+6106242,2026-09-08T19:00:00.000Z,1,Champions League,Real Madrid,8633,Inter,8636,Yellow cards,1,3
+6106242,2026-09-08T19:00:00.000Z,1,Champions League,Real Madrid,8633,Inter,8636,Corners,4,11
+6106243,2026-11-24T20:00:00.000Z,5,Champions League,Real Madrid,8633,PSV Eindhoven,8640,Ball possession,62,38
+6106243,2026-11-24T20:00:00.000Z,5,Champions League,Real Madrid,8633,PSV Eindhoven,8640,Expected goals (xG),4.89,1.75
+6106243,2026-11-24T20:00:00.000Z,5,Champions League,Real Madrid,8633,PSV Eindhoven,8640,Total shots,24,10
+6106243,2026-11-24T20:00:00.000Z,5,Champions League,Real Madrid,8633,PSV Eindhoven,8640,Shots on target,9,1
+6106243,2026-11-24T20:00:00.000Z,5,Champions League,Real Madrid,8633,PSV Eindhoven,8640,Touches in opposition box,51,17
+6106243,2026-11-24T20:00:00.000Z,5,Champions League,Real Madrid,8633,PSV Eindhoven,8640,Big chances,8,4
+6106243,2026-11-24T20:00:00.000Z,5,Champions League,Real Madrid,8633,PSV Eindhoven,8640,Big chances missed,5,3
+6106243,2026-11-24T20:00:00.000Z,5,Champions League,Real Madrid,8633,PSV Eindhoven,8640,Accurate passes,571 (90%),318 (82%)
+6106243,2026-11-24T20:00:00.000Z,5,Champions League,Real Madrid,8633,PSV Eindhoven,8640,Yellow cards,3,1
+6106243,2026-11-24T20:00:00.000Z,5,Champions League,Real Madrid,8633,PSV Eindhoven,8640,Corners,4,1
+6106244,2026-10-21T19:00:00.000Z,3,Champions League,Real Madrid,8633,RB Leipzig,178475,Ball possession,64,36
+6106244,2026-10-21T19:00:00.000Z,3,Champions League,Real Madrid,8633,RB Leipzig,178475,Expected goals (xG),3.09,1.49
+6106244,2026-10-21T19:00:00.000Z,3,Champions League,Real Madrid,8633,RB Leipzig,178475,Total shots,18,11
+6106244,2026-10-21T19:00:00.000Z,3,Champions League,Real Madrid,8633,RB Leipzig,178475,Shots on target,11,6
+6106244,2026-10-21T19:00:00.000Z,3,Champions League,Real Madrid,8633,RB Leipzig,178475,Touches in opposition box,37,28
+6106244,2026-10-21T19:00:00.000Z,3,Champions League,Real Madrid,8633,RB Leipzig,178475,Big chances,4,3
+6106244,2026-10-21T19:00:00.000Z,3,Champions League,Real Madrid,8633,RB Leipzig,178475,Big chances missed,2,2
+6106244,2026-10-21T19:00:00.000Z,3,Champions League,Real Madrid,8633,RB Leipzig,178475,Accurate passes,679 (91%),355 (88%)
+6106244,2026-10-21T19:00:00.000Z,3,Champions League,Real Madrid,8633,RB Leipzig,178475,Yellow cards,1,1
+6106244,2026-10-21T19:00:00.000Z,3,Champions League,Real Madrid,8633,RB Leipzig,178475,Corners,7,1
+6106246,2026-09-09T19:00:00.000Z,1,Champions League,Liverpool,8650,Atlético Madrid,9906,Ball possession,45,55
+6106246,2026-09-09T19:00:00.000Z,1,Champions League,Liverpool,8650,Atlético Madrid,9906,Expected goals (xG),1.62,0.91
+6106246,2026-09-09T19:00:00.000Z,1,Champions League,Liverpool,8650,Atlético Madrid,9906,Total shots,14,9
+6106246,2026-09-09T19:00:00.000Z,1,Champions League,Liverpool,8650,Atlético Madrid,9906,Shots on target,5,4
+6106246,2026-09-09T19:00:00.000Z,1,Champions League,Liverpool,8650,Atlético Madrid,9906,Touches in opposition box,33,18
+6106246,2026-09-09T19:00:00.000Z,1,Champions League,Liverpool,8650,Atlético Madrid,9906,Big chances,4,1
+6106246,2026-09-09T19:00:00.000Z,1,Champions League,Liverpool,8650,Atlético Madrid,9906,Big chances missed,3,0
+6106246,2026-09-09T19:00:00.000Z,1,Champions League,Liverpool,8650,Atlético Madrid,9906,Accurate passes,354 (84%),438 (85%)
+6106246,2026-09-09T19:00:00.000Z,1,Champions League,Liverpool,8650,Atlético Madrid,9906,Yellow cards,1,1
+6106246,2026-09-09T19:00:00.000Z,1,Champions League,Liverpool,8650,Atlético Madrid,9906,Corners,7,5
+6106248,2026-10-20T19:00:00.000Z,3,Champions League,Liverpool,8650,Villarreal,10205,Ball possession,53,47
+6106248,2026-10-20T19:00:00.000Z,3,Champions League,Liverpool,8650,Villarreal,10205,Expected goals (xG),2.37,1.61
+6106248,2026-10-20T19:00:00.000Z,3,Champions League,Liverpool,8650,Villarreal,10205,Total shots,22,14
+6106248,2026-10-20T19:00:00.000Z,3,Champions League,Liverpool,8650,Villarreal,10205,Shots on target,7,5
+6106248,2026-10-20T19:00:00.000Z,3,Champions League,Liverpool,8650,Villarreal,10205,Touches in opposition box,44,25
+6106248,2026-10-20T19:00:00.000Z,3,Champions League,Liverpool,8650,Villarreal,10205,Big chances,3,3
+6106248,2026-10-20T19:00:00.000Z,3,Champions League,Liverpool,8650,Villarreal,10205,Big chances missed,0,0
+6106248,2026-10-20T19:00:00.000Z,3,Champions League,Liverpool,8650,Villarreal,10205,Accurate passes,466 (86%),417 (84%)
+6106248,2026-10-20T19:00:00.000Z,3,Champions League,Liverpool,8650,Villarreal,10205,Yellow cards,0,2
+6106248,2026-10-20T19:00:00.000Z,3,Champions League,Liverpool,8650,Villarreal,10205,Corners,7,2
+6106251,2026-10-13T19:00:00.000Z,League Stage - Round 2,UEFA Champions League,Inter,8636,Club Brugge,8342,Ball possession,53,47
+6106251,2026-10-13T19:00:00.000Z,League Stage - Round 2,UEFA Champions League,Inter,8636,Club Brugge,8342,Expected goals (xG),4.33,4.29
+6106251,2026-10-13T19:00:00.000Z,League Stage - Round 2,UEFA Champions League,Inter,8636,Club Brugge,8342,Total shots,30,18
+6106251,2026-10-13T19:00:00.000Z,League Stage - Round 2,UEFA Champions League,Inter,8636,Club Brugge,8342,Shots on target,12,8
+6106251,2026-10-13T19:00:00.000Z,League Stage - Round 2,UEFA Champions League,Inter,8636,Club Brugge,8342,Touches in opposition box,38,45
+6106251,2026-10-13T19:00:00.000Z,League Stage - Round 2,UEFA Champions League,Inter,8636,Club Brugge,8342,Big chances,7,6
+6106251,2026-10-13T19:00:00.000Z,League Stage - Round 2,UEFA Champions League,Inter,8636,Club Brugge,8342,Big chances missed,5,2
+6106251,2026-10-13T19:00:00.000Z,League Stage - Round 2,UEFA Champions League,Inter,8636,Club Brugge,8342,Accurate passes,463 (87%),409 (86%)
+6106251,2026-10-13T19:00:00.000Z,League Stage - Round 2,UEFA Champions League,Inter,8636,Club Brugge,8342,Yellow cards,2,4
+6106251,2026-10-13T19:00:00.000Z,League Stage - Round 2,UEFA Champions League,Inter,8636,Club Brugge,8342,Corners,4,4
+6106252,2026-10-21T19:00:00.000Z,3,Champions League,Inter,8636,Shakhtar Donetsk,9728,Ball possession,45,55
+6106252,2026-10-21T19:00:00.000Z,3,Champions League,Inter,8636,Shakhtar Donetsk,9728,Expected goals (xG),1.05,0.60
+6106252,2026-10-21T19:00:00.000Z,3,Champions League,Inter,8636,Shakhtar Donetsk,9728,Total shots,13,12
+6106252,2026-10-21T19:00:00.000Z,3,Champions League,Inter,8636,Shakhtar Donetsk,9728,Shots on target,5,4
+6106252,2026-10-21T19:00:00.000Z,3,Champions League,Inter,8636,Shakhtar Donetsk,9728,Touches in opposition box,28,15
+6106252,2026-10-21T19:00:00.000Z,3,Champions League,Inter,8636,Shakhtar Donetsk,9728,Big chances,1,0
+6106252,2026-10-21T19:00:00.000Z,3,Champions League,Inter,8636,Shakhtar Donetsk,9728,Big chances missed,0,0
+6106252,2026-10-21T19:00:00.000Z,3,Champions League,Inter,8636,Shakhtar Donetsk,9728,Accurate passes,371 (87%),484 (91%)
+6106252,2026-10-21T19:00:00.000Z,3,Champions League,Inter,8636,Shakhtar Donetsk,9728,Yellow cards,2,2
+6106252,2026-10-21T19:00:00.000Z,3,Champions League,Inter,8636,Shakhtar Donetsk,9728,Corners,5,4
+6106253,2026-11-25T20:00:00.000Z,5,Champions League,Inter,8636,VfB Stuttgart,10269,Ball possession,51,49
+6106253,2026-11-25T20:00:00.000Z,5,Champions League,Inter,8636,VfB Stuttgart,10269,Expected goals (xG),2.57,1.06
+6106253,2026-11-25T20:00:00.000Z,5,Champions League,Inter,8636,VfB Stuttgart,10269,Total shots,20,13
+6106253,2026-11-25T20:00:00.000Z,5,Champions League,Inter,8636,VfB Stuttgart,10269,Shots on target,5,2
+6106253,2026-11-25T20:00:00.000Z,5,Champions League,Inter,8636,VfB Stuttgart,10269,Touches in opposition box,41,28
+6106253,2026-11-25T20:00:00.000Z,5,Champions League,Inter,8636,VfB Stuttgart,10269,Big chances,3,2
+6106253,2026-11-25T20:00:00.000Z,5,Champions League,Inter,8636,VfB Stuttgart,10269,Big chances missed,1,2
+6106253,2026-11-25T20:00:00.000Z,5,Champions League,Inter,8636,VfB Stuttgart,10269,Accurate passes,434 (86%),413 (85%)
+6106253,2026-11-25T20:00:00.000Z,5,Champions League,Inter,8636,VfB Stuttgart,10269,Yellow cards,2,1
+6106253,2026-11-25T20:00:00.000Z,5,Champions League,Inter,8636,VfB Stuttgart,10269,Corners,11,6
+6106254,2026-10-14T19:00:00.000Z,2,Champions League,Manchester City,8456,Paris Saint-Germain,9847,Ball possession,54,46
+6106254,2026-10-14T19:00:00.000Z,2,Champions League,Manchester City,8456,Paris Saint-Germain,9847,Expected goals (xG),2.63,1.83
+6106254,2026-10-14T19:00:00.000Z,2,Champions League,Manchester City,8456,Paris Saint-Germain,9847,Total shots,27,15
+6106254,2026-10-14T19:00:00.000Z,2,Champions League,Manchester City,8456,Paris Saint-Germain,9847,Shots on target,9,10
+6106254,2026-10-14T19:00:00.000Z,2,Champions League,Manchester City,8456,Paris Saint-Germain,9847,Touches in opposition box,52,17
+6106254,2026-10-14T19:00:00.000Z,2,Champions League,Manchester City,8456,Paris Saint-Germain,9847,Big chances,6,3
+6106254,2026-10-14T19:00:00.000Z,2,Champions League,Manchester City,8456,Paris Saint-Germain,9847,Big chances missed,6,2
+6106254,2026-10-14T19:00:00.000Z,2,Champions League,Manchester City,8456,Paris Saint-Germain,9847,Accurate passes,423 (85%),375 (84%)
+6106254,2026-10-14T19:00:00.000Z,2,Champions League,Manchester City,8456,Paris Saint-Germain,9847,Yellow cards,1,1
+6106254,2026-10-14T19:00:00.000Z,2,Champions League,Manchester City,8456,Paris Saint-Germain,9847,Corners,11,2
+6106256,2026-11-24T20:00:00.000Z,5,Champions League,Manchester City,8456,Napoli,9875,Ball possession,63,37
+6106256,2026-11-24T20:00:00.000Z,5,Champions League,Manchester City,8456,Napoli,9875,Expected goals (xG),1.34,0.71
+6106256,2026-11-24T20:00:00.000Z,5,Champions League,Manchester City,8456,Napoli,9875,Total shots,18,9
+6106256,2026-11-24T20:00:00.000Z,5,Champions League,Manchester City,8456,Napoli,9875,Shots on target,7,3
+6106256,2026-11-24T20:00:00.000Z,5,Champions League,Manchester City,8456,Napoli,9875,Touches in opposition box,61,20
+6106256,2026-11-24T20:00:00.000Z,5,Champions League,Manchester City,8456,Napoli,9875,Big chances,2,2
+6106256,2026-11-24T20:00:00.000Z,5,Champions League,Manchester City,8456,Napoli,9875,Big chances missed,2,1
+6106256,2026-11-24T20:00:00.000Z,5,Champions League,Manchester City,8456,Napoli,9875,Accurate passes,611 (92%),330 (83%)
+6106256,2026-11-24T20:00:00.000Z,5,Champions League,Manchester City,8456,Napoli,9875,Yellow cards,2,0
+6106256,2026-11-24T20:00:00.000Z,5,Champions League,Manchester City,8456,Napoli,9875,Corners,9,3
+6106257,2026-10-20T19:00:00.000Z,3,Champions League,Manchester City,8456,AEK Athens,8563,Ball possession,64,36
+6106257,2026-10-20T19:00:00.000Z,3,Champions League,Manchester City,8456,AEK Athens,8563,Expected goals (xG),2.74,1.17
+6106257,2026-10-20T19:00:00.000Z,3,Champions League,Manchester City,8456,AEK Athens,8563,Total shots,17,11
+6106257,2026-10-20T19:00:00.000Z,3,Champions League,Manchester City,8456,AEK Athens,8563,Shots on target,7,3
+6106257,2026-10-20T19:00:00.000Z,3,Champions League,Manchester City,8456,AEK Athens,8563,Touches in opposition box,54,10
+6106257,2026-10-20T19:00:00.000Z,3,Champions League,Manchester City,8456,AEK Athens,8563,Big chances,4,1
+6106257,2026-10-20T19:00:00.000Z,3,Champions League,Manchester City,8456,AEK Athens,8563,Big chances missed,0,0
+6106257,2026-10-20T19:00:00.000Z,3,Champions League,Manchester City,8456,AEK Athens,8563,Accurate passes,636 (94%),345 (89%)
+6106257,2026-10-20T19:00:00.000Z,3,Champions League,Manchester City,8456,AEK Athens,8563,Yellow cards,1,0
+6106257,2026-10-20T19:00:00.000Z,3,Champions League,Manchester City,8456,AEK Athens,8563,Corners,8,3
+6106259,2026-11-24T20:00:00.000Z,5,Champions League,Arsenal,9825,Borussia Dortmund,9789,Ball possession,63,37
+6106259,2026-11-24T20:00:00.000Z,5,Champions League,Arsenal,9825,Borussia Dortmund,9789,Expected goals (xG),2.83,1.15
+6106259,2026-11-24T20:00:00.000Z,5,Champions League,Arsenal,9825,Borussia Dortmund,9789,Total shots,30,13
+6106259,2026-11-24T20:00:00.000Z,5,Champions League,Arsenal,9825,Borussia Dortmund,9789,Shots on target,4,4
+6106259,2026-11-24T20:00:00.000Z,5,Champions League,Arsenal,9825,Borussia Dortmund,9789,Touches in opposition box,55,22
+6106259,2026-11-24T20:00:00.000Z,5,Champions League,Arsenal,9825,Borussia Dortmund,9789,Big chances,4,3
+6106259,2026-11-24T20:00:00.000Z,5,Champions League,Arsenal,9825,Borussia Dortmund,9789,Big chances missed,4,2
+6106259,2026-11-24T20:00:00.000Z,5,Champions League,Arsenal,9825,Borussia Dortmund,9789,Accurate passes,502 (87%),272 (81%)
+6106259,2026-11-24T20:00:00.000Z,5,Champions League,Arsenal,9825,Borussia Dortmund,9789,Yellow cards,0,0
+6106259,2026-11-24T20:00:00.000Z,5,Champions League,Arsenal,9825,Borussia Dortmund,9789,Corners,8,5
+6106260,2026-10-13T19:00:00.000Z,2,Champions League,Arsenal,9825,Lille,8639,Ball possession,58,42
+6106260,2026-10-13T19:00:00.000Z,2,Champions League,Arsenal,9825,Lille,8639,Expected goals (xG),1.70,0.30
+6106260,2026-10-13T19:00:00.000Z,2,Champions League,Arsenal,9825,Lille,8639,Total shots,16,4
+6106260,2026-10-13T19:00:00.000Z,2,Champions League,Arsenal,9825,Lille,8639,Shots on target,8,0
+6106260,2026-10-13T19:00:00.000Z,2,Champions League,Arsenal,9825,Lille,8639,Touches in opposition box,54,3
+6106260,2026-10-13T19:00:00.000Z,2,Champions League,Arsenal,9825,Lille,8639,Big chances,4,0
+6106260,2026-10-13T19:00:00.000Z,2,Champions League,Arsenal,9825,Lille,8639,Big chances missed,2,0
+6106260,2026-10-13T19:00:00.000Z,2,Champions League,Arsenal,9825,Lille,8639,Accurate passes,488 (90%),343 (85%)
+6106260,2026-10-13T19:00:00.000Z,2,Champions League,Arsenal,9825,Lille,8639,Yellow cards,2,1
+6106260,2026-10-13T19:00:00.000Z,2,Champions League,Arsenal,9825,Lille,8639,Corners,7,0
+6106263,2026-11-03T20:00:00.000Z,4,Champions League,Barcelona,8634,Aston Villa,10252,Ball possession,65,35
+6106263,2026-11-03T20:00:00.000Z,4,Champions League,Barcelona,8634,Aston Villa,10252,Expected goals (xG),1.86,0.71
+6106263,2026-11-03T20:00:00.000Z,4,Champions League,Barcelona,8634,Aston Villa,10252,Total shots,16,9
+6106263,2026-11-03T20:00:00.000Z,4,Champions League,Barcelona,8634,Aston Villa,10252,Shots on target,8,1
+6106263,2026-11-03T20:00:00.000Z,4,Champions League,Barcelona,8634,Aston Villa,10252,Touches in opposition box,35,26
+6106263,2026-11-03T20:00:00.000Z,4,Champions League,Barcelona,8634,Aston Villa,10252,Big chances,5,1
+6106263,2026-11-03T20:00:00.000Z,4,Champions League,Barcelona,8634,Aston Villa,10252,Big chances missed,3,1
+6106263,2026-11-03T20:00:00.000Z,4,Champions League,Barcelona,8634,Aston Villa,10252,Accurate passes,553 (92%),258 (81%)
+6106263,2026-11-03T20:00:00.000Z,4,Champions League,Barcelona,8634,Aston Villa,10252,Yellow cards,1,3
+6106263,2026-11-03T20:00:00.000Z,4,Champions League,Barcelona,8634,Aston Villa,10252,Corners,4,8
+6106264,2026-09-09T16:45:00.000Z,1,Champions League,Barcelona,8634,Feyenoord,10235,Ball possession,72,28
+6106264,2026-09-09T16:45:00.000Z,1,Champions League,Barcelona,8634,Feyenoord,10235,Expected goals (xG),2.10,0.53
+6106264,2026-09-09T16:45:00.000Z,1,Champions League,Barcelona,8634,Feyenoord,10235,Total shots,24,4
+6106264,2026-09-09T16:45:00.000Z,1,Champions League,Barcelona,8634,Feyenoord,10235,Shots on target,9,2
+6106264,2026-09-09T16:45:00.000Z,1,Champions League,Barcelona,8634,Feyenoord,10235,Touches in opposition box,46,11
+6106264,2026-09-09T16:45:00.000Z,1,Champions League,Barcelona,8634,Feyenoord,10235,Big chances,3,2
+6106264,2026-09-09T16:45:00.000Z,1,Champions League,Barcelona,8634,Feyenoord,10235,Big chances missed,1,1
+6106264,2026-09-09T16:45:00.000Z,1,Champions League,Barcelona,8634,Feyenoord,10235,Accurate passes,746 (94%),256 (83%)
+6106264,2026-09-09T16:45:00.000Z,1,Champions League,Barcelona,8634,Feyenoord,10235,Yellow cards,1,1
+6106264,2026-09-09T16:45:00.000Z,1,Champions League,Barcelona,8634,Feyenoord,10235,Corners,4,1
+6106266,2026-11-03T20:00:00.000Z,4,Champions League,Atlético Madrid,9906,Bayern München,9823,Ball possession,42,58
+6106266,2026-11-03T20:00:00.000Z,4,Champions League,Atlético Madrid,9906,Bayern München,9823,Expected goals (xG),1.02,1.91
+6106266,2026-11-03T20:00:00.000Z,4,Champions League,Atlético Madrid,9906,Bayern München,9823,Total shots,9,19
+6106266,2026-11-03T20:00:00.000Z,4,Champions League,Atlético Madrid,9906,Bayern München,9823,Shots on target,3,5
+6106266,2026-11-03T20:00:00.000Z,4,Champions League,Atlético Madrid,9906,Bayern München,9823,Touches in opposition box,28,38
+6106266,2026-11-03T20:00:00.000Z,4,Champions League,Atlético Madrid,9906,Bayern München,9823,Big chances,2,4
+6106266,2026-11-03T20:00:00.000Z,4,Champions League,Atlético Madrid,9906,Bayern München,9823,Big chances missed,2,2
+6106266,2026-11-03T20:00:00.000Z,4,Champions League,Atlético Madrid,9906,Bayern München,9823,Accurate passes,362 (81%),568 (89%)
+6106266,2026-11-03T20:00:00.000Z,4,Champions League,Atlético Madrid,9906,Bayern München,9823,Yellow cards,1,2
+6106266,2026-11-03T20:00:00.000Z,4,Champions League,Atlético Madrid,9906,Bayern München,9823,Corners,4,4
+6106267,2026-10-13T19:00:00.000Z,League Stage - Round 2,UEFA Champions League,Atlético Madrid,9906,Manchester United,10260,Ball possession,58,42
+6106267,2026-10-13T19:00:00.000Z,League Stage - Round 2,UEFA Champions League,Atlético Madrid,9906,Manchester United,10260,Expected goals (xG),1.47,0.98
+6106267,2026-10-13T19:00:00.000Z,League Stage - Round 2,UEFA Champions League,Atlético Madrid,9906,Manchester United,10260,Total shots,11,9
+6106267,2026-10-13T19:00:00.000Z,League Stage - Round 2,UEFA Champions League,Atlético Madrid,9906,Manchester United,10260,Shots on target,5,4
+6106267,2026-10-13T19:00:00.000Z,League Stage - Round 2,UEFA Champions League,Atlético Madrid,9906,Manchester United,10260,Touches in opposition box,17,14
+6106267,2026-10-13T19:00:00.000Z,League Stage - Round 2,UEFA Champions League,Atlético Madrid,9906,Manchester United,10260,Big chances,2,4
+6106267,2026-10-13T19:00:00.000Z,League Stage - Round 2,UEFA Champions League,Atlético Madrid,9906,Manchester United,10260,Big chances missed,1,4
+6106267,2026-10-13T19:00:00.000Z,League Stage - Round 2,UEFA Champions League,Atlético Madrid,9906,Manchester United,10260,Accurate passes,577 (89%),396 (86%)
+6106267,2026-10-13T19:00:00.000Z,League Stage - Round 2,UEFA Champions League,Atlético Madrid,9906,Manchester United,10260,Yellow cards,1,1
+6106267,2026-10-13T19:00:00.000Z,League Stage - Round 2,UEFA Champions League,Atlético Madrid,9906,Manchester United,10260,Corners,2,5
+6106269,2026-11-25T20:00:00.000Z,5,Champions League,Atlético Madrid,9906,Viking,8478,Ball possession,49,51
+6106269,2026-11-25T20:00:00.000Z,5,Champions League,Atlético Madrid,9906,Viking,8478,Expected goals (xG),1.92,0.46
+6106269,2026-11-25T20:00:00.000Z,5,Champions League,Atlético Madrid,9906,Viking,8478,Total shots,20,9
+6106269,2026-11-25T20:00:00.000Z,5,Champions League,Atlético Madrid,9906,Viking,8478,Shots on target,9,1
+6106269,2026-11-25T20:00:00.000Z,5,Champions League,Atlético Madrid,9906,Viking,8478,Touches in opposition box,27,18
+6106269,2026-11-25T20:00:00.000Z,5,Champions League,Atlético Madrid,9906,Viking,8478,Big chances,3,0
+6106269,2026-11-25T20:00:00.000Z,5,Champions League,Atlético Madrid,9906,Viking,8478,Big chances missed,2,0
+6106269,2026-11-25T20:00:00.000Z,5,Champions League,Atlético Madrid,9906,Viking,8478,Accurate passes,479 (86%),511 (87%)
+6106269,2026-11-25T20:00:00.000Z,5,Champions League,Atlético Madrid,9906,Viking,8478,Yellow cards,0,1
+6106269,2026-11-25T20:00:00.000Z,5,Champions League,Atlético Madrid,9906,Viking,8478,Corners,6,1
+6106271,2026-11-04T20:00:00.000Z,4,Champions League,Borussia Dortmund,9789,Real Betis,8603,Ball possession,53,47
+6106271,2026-11-04T20:00:00.000Z,4,Champions League,Borussia Dortmund,9789,Real Betis,8603,Expected goals (xG),2.50,0.75
+6106271,2026-11-04T20:00:00.000Z,4,Champions League,Borussia Dortmund,9789,Real Betis,8603,Total shots,15,11
+6106271,2026-11-04T20:00:00.000Z,4,Champions League,Borussia Dortmund,9789,Real Betis,8603,Shots on target,6,4
+6106271,2026-11-04T20:00:00.000Z,4,Champions League,Borussia Dortmund,9789,Real Betis,8603,Touches in opposition box,28,21
+6106271,2026-11-04T20:00:00.000Z,4,Champions League,Borussia Dortmund,9789,Real Betis,8603,Big chances,5,2
+6106271,2026-11-04T20:00:00.000Z,4,Champions League,Borussia Dortmund,9789,Real Betis,8603,Big chances missed,4,1
+6106271,2026-11-04T20:00:00.000Z,4,Champions League,Borussia Dortmund,9789,Real Betis,8603,Accurate passes,370 (81%),337 (81%)
+6106271,2026-11-04T20:00:00.000Z,4,Champions League,Borussia Dortmund,9789,Real Betis,8603,Yellow cards,4,4
+6106271,2026-11-04T20:00:00.000Z,4,Champions League,Borussia Dortmund,9789,Real Betis,8603,Corners,2,5
+6106272,2026-09-08T19:00:00.000Z,1,Champions League,Borussia Dortmund,9789,Villarreal,10205,Ball possession,52,48
+6106272,2026-09-08T19:00:00.000Z,1,Champions League,Borussia Dortmund,9789,Villarreal,10205,Expected goals (xG),2.83,1.46
+6106272,2026-09-08T19:00:00.000Z,1,Champions League,Borussia Dortmund,9789,Villarreal,10205,Total shots,18,13
+6106272,2026-09-08T19:00:00.000Z,1,Champions League,Borussia Dortmund,9789,Villarreal,10205,Shots on target,6,6
+6106272,2026-09-08T19:00:00.000Z,1,Champions League,Borussia Dortmund,9789,Villarreal,10205,Touches in opposition box,29,14
+6106272,2026-09-08T19:00:00.000Z,1,Champions League,Borussia Dortmund,9789,Villarreal,10205,Big chances,6,2
+6106272,2026-09-08T19:00:00.000Z,1,Champions League,Borussia Dortmund,9789,Villarreal,10205,Big chances missed,4,2
+6106272,2026-09-08T19:00:00.000Z,1,Champions League,Borussia Dortmund,9789,Villarreal,10205,Accurate passes,461 (90%),414 (86%)
+6106272,2026-09-08T19:00:00.000Z,1,Champions League,Borussia Dortmund,9789,Villarreal,10205,Yellow cards,1,3
+6106272,2026-09-08T19:00:00.000Z,1,Champions League,Borussia Dortmund,9789,Villarreal,10205,Corners,9,7
+6106274,2026-10-14T19:00:00.000Z,2,Champions League,Roma,8686,Real Madrid,8633,Ball possession,54,46
+6106274,2026-10-14T19:00:00.000Z,2,Champions League,Roma,8686,Real Madrid,8633,Expected goals (xG),1.41,1.43
+6106274,2026-10-14T19:00:00.000Z,2,Champions League,Roma,8686,Real Madrid,8633,Total shots,14,16
+6106274,2026-10-14T19:00:00.000Z,2,Champions League,Roma,8686,Real Madrid,8633,Shots on target,7,8
+6106274,2026-10-14T19:00:00.000Z,2,Champions League,Roma,8686,Real Madrid,8633,Touches in opposition box,24,36
+6106274,2026-10-14T19:00:00.000Z,2,Champions League,Roma,8686,Real Madrid,8633,Big chances,3,4
+6106274,2026-10-14T19:00:00.000Z,2,Champions League,Roma,8686,Real Madrid,8633,Big chances missed,1,2
+6106274,2026-10-14T19:00:00.000Z,2,Champions League,Roma,8686,Real Madrid,8633,Accurate passes,469 (86%),385 (83%)
+6106274,2026-10-14T19:00:00.000Z,2,Champions League,Roma,8686,Real Madrid,8633,Yellow cards,3,1
+6106274,2026-10-14T19:00:00.000Z,2,Champions League,Roma,8686,Real Madrid,8633,Corners,5,9
+6106277,2026-10-20T19:00:00.000Z,3,Champions League,Roma,8686,Slovan Bratislava,6019,Ball possession,73,27
+6106277,2026-10-20T19:00:00.000Z,3,Champions League,Roma,8686,Slovan Bratislava,6019,Expected goals (xG),3.14,0.02
+6106277,2026-10-20T19:00:00.000Z,3,Champions League,Roma,8686,Slovan Bratislava,6019,Total shots,26,1
+6106277,2026-10-20T19:00:00.000Z,3,Champions League,Roma,8686,Slovan Bratislava,6019,Shots on target,10,0
+6106277,2026-10-20T19:00:00.000Z,3,Champions League,Roma,8686,Slovan Bratislava,6019,Touches in opposition box,68,5
+6106277,2026-10-20T19:00:00.000Z,3,Champions League,Roma,8686,Slovan Bratislava,6019,Big chances,5,0
+6106277,2026-10-20T19:00:00.000Z,3,Champions League,Roma,8686,Slovan Bratislava,6019,Big chances missed,1,0
+6106277,2026-10-20T19:00:00.000Z,3,Champions League,Roma,8686,Slovan Bratislava,6019,Accurate passes,598 (90%),176 (70%)
+6106277,2026-10-20T19:00:00.000Z,3,Champions League,Roma,8686,Slovan Bratislava,6019,Yellow cards,0,3
+6106277,2026-10-20T19:00:00.000Z,3,Champions League,Roma,8686,Slovan Bratislava,6019,Corners,8,1
+6106279,2026-11-25T20:00:00.000Z,5,Champions League,Sporting CP,9768,Manchester United,10260,Ball possession,51,49
+6106279,2026-11-25T20:00:00.000Z,5,Champions League,Sporting CP,9768,Manchester United,10260,Expected goals (xG),2.52,1.08
+6106279,2026-11-25T20:00:00.000Z,5,Champions League,Sporting CP,9768,Manchester United,10260,Total shots,11,7
+6106279,2026-11-25T20:00:00.000Z,5,Champions League,Sporting CP,9768,Manchester United,10260,Shots on target,4,2
+6106279,2026-11-25T20:00:00.000Z,5,Champions League,Sporting CP,9768,Manchester United,10260,Touches in opposition box,26,15
+6106279,2026-11-25T20:00:00.000Z,5,Champions League,Sporting CP,9768,Manchester United,10260,Big chances,3,1
+6106279,2026-11-25T20:00:00.000Z,5,Champions League,Sporting CP,9768,Manchester United,10260,Big chances missed,1,0
+6106279,2026-11-25T20:00:00.000Z,5,Champions League,Sporting CP,9768,Manchester United,10260,Accurate passes,413 (88%),395 (86%)
+6106279,2026-11-25T20:00:00.000Z,5,Champions League,Sporting CP,9768,Manchester United,10260,Yellow cards,2,1
+6106279,2026-11-25T20:00:00.000Z,5,Champions League,Sporting CP,9768,Manchester United,10260,Corners,3,2
+6106280,2026-09-09T19:00:00.000Z,1,Champions League,Sporting CP,9768,Galatasaray,8637,Ball possession,38,62
+6106280,2026-09-09T19:00:00.000Z,1,Champions League,Sporting CP,9768,Galatasaray,8637,Expected goals (xG),1.75,1.23
+6106280,2026-09-09T19:00:00.000Z,1,Champions League,Sporting CP,9768,Galatasaray,8637,Total shots,8,10
+6106280,2026-09-09T19:00:00.000Z,1,Champions League,Sporting CP,9768,Galatasaray,8637,Shots on target,5,3
+6106280,2026-09-09T19:00:00.000Z,1,Champions League,Sporting CP,9768,Galatasaray,8637,Touches in opposition box,13,17
+6106280,2026-09-09T19:00:00.000Z,1,Champions League,Sporting CP,9768,Galatasaray,8637,Big chances,2,2
+6106280,2026-09-09T19:00:00.000Z,1,Champions League,Sporting CP,9768,Galatasaray,8637,Big chances missed,1,2
+6106280,2026-09-09T19:00:00.000Z,1,Champions League,Sporting CP,9768,Galatasaray,8637,Accurate passes,299 (81%),519 (90%)
+6106280,2026-09-09T19:00:00.000Z,1,Champions League,Sporting CP,9768,Galatasaray,8637,Yellow cards,2,3
+6106280,2026-09-09T19:00:00.000Z,1,Champions League,Sporting CP,9768,Galatasaray,8637,Corners,1,4
+6106281,2026-10-21T19:00:00.000Z,3,Champions League,Sporting CP,9768,LASK,9977,Ball possession,62,38
+6106281,2026-10-21T19:00:00.000Z,3,Champions League,Sporting CP,9768,LASK,9977,Expected goals (xG),3.24,1.12
+6106281,2026-10-21T19:00:00.000Z,3,Champions League,Sporting CP,9768,LASK,9977,Total shots,16,11
+6106281,2026-10-21T19:00:00.000Z,3,Champions League,Sporting CP,9768,LASK,9977,Shots on target,4,7
+6106281,2026-10-21T19:00:00.000Z,3,Champions League,Sporting CP,9768,LASK,9977,Touches in opposition box,32,20
+6106281,2026-10-21T19:00:00.000Z,3,Champions League,Sporting CP,9768,LASK,9977,Big chances,5,1
+6106281,2026-10-21T19:00:00.000Z,3,Champions League,Sporting CP,9768,LASK,9977,Big chances missed,3,0
+6106281,2026-10-21T19:00:00.000Z,3,Champions League,Sporting CP,9768,LASK,9977,Accurate passes,507 (89%),292 (82%)
+6106281,2026-10-21T19:00:00.000Z,3,Champions League,Sporting CP,9768,LASK,9977,Yellow cards,2,5
+6106281,2026-10-21T19:00:00.000Z,3,Champions League,Sporting CP,9768,LASK,9977,Corners,7,4
+6106284,2026-10-14T19:00:00.000Z,League Stage - Round 2,UEFA Champions League,Aston Villa,10252,Fenerbahçe,8695,Ball possession,45,55
+6106284,2026-10-14T19:00:00.000Z,League Stage - Round 2,UEFA Champions League,Aston Villa,10252,Fenerbahçe,8695,Expected goals (xG),3.11,1.73
+6106284,2026-10-14T19:00:00.000Z,League Stage - Round 2,UEFA Champions League,Aston Villa,10252,Fenerbahçe,8695,Total shots,20,15
+6106284,2026-10-14T19:00:00.000Z,League Stage - Round 2,UEFA Champions League,Aston Villa,10252,Fenerbahçe,8695,Shots on target,11,4
+6106284,2026-10-14T19:00:00.000Z,League Stage - Round 2,UEFA Champions League,Aston Villa,10252,Fenerbahçe,8695,Touches in opposition box,27,24
+6106284,2026-10-14T19:00:00.000Z,League Stage - Round 2,UEFA Champions League,Aston Villa,10252,Fenerbahçe,8695,Big chances,3,3
+6106284,2026-10-14T19:00:00.000Z,League Stage - Round 2,UEFA Champions League,Aston Villa,10252,Fenerbahçe,8695,Big chances missed,1,3
+6106284,2026-10-14T19:00:00.000Z,League Stage - Round 2,UEFA Champions League,Aston Villa,10252,Fenerbahçe,8695,Accurate passes,350 (90%),423 (90%)
+6106284,2026-10-14T19:00:00.000Z,League Stage - Round 2,UEFA Champions League,Aston Villa,10252,Fenerbahçe,8695,Yellow cards,0,2
+6106284,2026-10-14T19:00:00.000Z,League Stage - Round 2,UEFA Champions League,Aston Villa,10252,Fenerbahçe,8695,Corners,9,7
+6106285,2026-10-21T19:00:00.000Z,3,Champions League,Aston Villa,10252,Viking,8478,Ball possession,54,46
+6106285,2026-10-21T19:00:00.000Z,3,Champions League,Aston Villa,10252,Viking,8478,Expected goals (xG),2.70,0.74
+6106285,2026-10-21T19:00:00.000Z,3,Champions League,Aston Villa,10252,Viking,8478,Total shots,21,10
+6106285,2026-10-21T19:00:00.000Z,3,Champions League,Aston Villa,10252,Viking,8478,Shots on target,10,3
+6106285,2026-10-21T19:00:00.000Z,3,Champions League,Aston Villa,10252,Viking,8478,Touches in opposition box,40,12
+6106285,2026-10-21T19:00:00.000Z,3,Champions League,Aston Villa,10252,Viking,8478,Big chances,8,1
+6106285,2026-10-21T19:00:00.000Z,3,Champions League,Aston Villa,10252,Viking,8478,Big chances missed,6,0
+6106285,2026-10-21T19:00:00.000Z,3,Champions League,Aston Villa,10252,Viking,8478,Accurate passes,471 (89%),377 (87%)
+6106285,2026-10-21T19:00:00.000Z,3,Champions League,Aston Villa,10252,Viking,8478,Yellow cards,0,0
+6106285,2026-10-21T19:00:00.000Z,3,Champions League,Aston Villa,10252,Viking,8478,Corners,8,6
+6106286,2026-09-08T19:00:00.000Z,1,Champions League,FC Porto,9773,Manchester City,8456,Ball possession,36,64
+6106286,2026-09-08T19:00:00.000Z,1,Champions League,FC Porto,9773,Manchester City,8456,Expected goals (xG),0.28,2.32
+6106286,2026-09-08T19:00:00.000Z,1,Champions League,FC Porto,9773,Manchester City,8456,Total shots,5,20
+6106286,2026-09-08T19:00:00.000Z,1,Champions League,FC Porto,9773,Manchester City,8456,Shots on target,0,10
+6106286,2026-09-08T19:00:00.000Z,1,Champions League,FC Porto,9773,Manchester City,8456,Touches in opposition box,8,29
+6106286,2026-09-08T19:00:00.000Z,1,Champions League,FC Porto,9773,Manchester City,8456,Big chances,0,6
+6106286,2026-09-08T19:00:00.000Z,1,Champions League,FC Porto,9773,Manchester City,8456,Big chances missed,0,4
+6106286,2026-09-08T19:00:00.000Z,1,Champions League,FC Porto,9773,Manchester City,8456,Accurate passes,285 (81%),589 (93%)
+6106286,2026-09-08T19:00:00.000Z,1,Champions League,FC Porto,9773,Manchester City,8456,Yellow cards,1,3
+6106286,2026-09-08T19:00:00.000Z,1,Champions League,FC Porto,9773,Manchester City,8456,Corners,2,5
+6106287,2026-10-20T19:00:00.000Z,3,Champions League,FC Porto,9773,PSV Eindhoven,8640,Ball possession,40,60
+6106287,2026-10-20T19:00:00.000Z,3,Champions League,FC Porto,9773,PSV Eindhoven,8640,Expected goals (xG),1.42,1.91
+6106287,2026-10-20T19:00:00.000Z,3,Champions League,FC Porto,9773,PSV Eindhoven,8640,Total shots,14,18
+6106287,2026-10-20T19:00:00.000Z,3,Champions League,FC Porto,9773,PSV Eindhoven,8640,Shots on target,4,3
+6106287,2026-10-20T19:00:00.000Z,3,Champions League,FC Porto,9773,PSV Eindhoven,8640,Touches in opposition box,18,19
+6106287,2026-10-20T19:00:00.000Z,3,Champions League,FC Porto,9773,PSV Eindhoven,8640,Big chances,3,4
+6106287,2026-10-20T19:00:00.000Z,3,Champions League,FC Porto,9773,PSV Eindhoven,8640,Big chances missed,3,3
+6106287,2026-10-20T19:00:00.000Z,3,Champions League,FC Porto,9773,PSV Eindhoven,8640,Accurate passes,339 (81%),526 (86%)
+6106287,2026-10-20T19:00:00.000Z,3,Champions League,FC Porto,9773,PSV Eindhoven,8640,Yellow cards,0,2
+6106287,2026-10-20T19:00:00.000Z,3,Champions League,FC Porto,9773,PSV Eindhoven,8640,Corners,2,3
+6106288,2026-11-04T20:00:00.000Z,4,Champions League,FC Porto,9773,Napoli,9875,Ball possession,51,49
+6106288,2026-11-04T20:00:00.000Z,4,Champions League,FC Porto,9773,Napoli,9875,Expected goals (xG),3.13,1.42
+6106288,2026-11-04T20:00:00.000Z,4,Champions League,FC Porto,9773,Napoli,9875,Total shots,19,11
+6106288,2026-11-04T20:00:00.000Z,4,Champions League,FC Porto,9773,Napoli,9875,Shots on target,8,6
+6106288,2026-11-04T20:00:00.000Z,4,Champions League,FC Porto,9773,Napoli,9875,Touches in opposition box,29,18
+6106288,2026-11-04T20:00:00.000Z,4,Champions League,FC Porto,9773,Napoli,9875,Big chances,4,2
+6106288,2026-11-04T20:00:00.000Z,4,Champions League,FC Porto,9773,Napoli,9875,Big chances missed,1,1
+6106288,2026-11-04T20:00:00.000Z,4,Champions League,FC Porto,9773,Napoli,9875,Accurate passes,443 (86%),401 (83%)
+6106288,2026-11-04T20:00:00.000Z,4,Champions League,FC Porto,9773,Napoli,9875,Yellow cards,1,4
+6106288,2026-11-04T20:00:00.000Z,4,Champions League,FC Porto,9773,Napoli,9875,Corners,5,5
+6106291,2026-11-03T20:00:00.000Z,4,Champions League,Manchester United,10260,Roma,8686,Ball possession,52,48
+6106291,2026-11-03T20:00:00.000Z,4,Champions League,Manchester United,10260,Roma,8686,Expected goals (xG),2.70,1.60
+6106291,2026-11-03T20:00:00.000Z,4,Champions League,Manchester United,10260,Roma,8686,Total shots,15,7
+6106291,2026-11-03T20:00:00.000Z,4,Champions League,Manchester United,10260,Roma,8686,Shots on target,6,4
+6106291,2026-11-03T20:00:00.000Z,4,Champions League,Manchester United,10260,Roma,8686,Touches in opposition box,30,8
+6106291,2026-11-03T20:00:00.000Z,4,Champions League,Manchester United,10260,Roma,8686,Big chances,3,2
+6106291,2026-11-03T20:00:00.000Z,4,Champions League,Manchester United,10260,Roma,8686,Big chances missed,1,0
+6106291,2026-11-03T20:00:00.000Z,4,Champions League,Manchester United,10260,Roma,8686,Accurate passes,417 (83%),374 (82%)
+6106291,2026-11-03T20:00:00.000Z,4,Champions League,Manchester United,10260,Roma,8686,Yellow cards,3,3
+6106291,2026-11-03T20:00:00.000Z,4,Champions League,Manchester United,10260,Roma,8686,Corners,3,1
+6106293,2026-09-10T19:00:00.000Z,1,Champions League,Manchester United,10260,Sabah FK,951893,Ball possession,58,42
+6106293,2026-09-10T19:00:00.000Z,1,Champions League,Manchester United,10260,Sabah FK,951893,Expected goals (xG),3.54,0.84
+6106293,2026-09-10T19:00:00.000Z,1,Champions League,Manchester United,10260,Sabah FK,951893,Total shots,21,11
+6106293,2026-09-10T19:00:00.000Z,1,Champions League,Manchester United,10260,Sabah FK,951893,Shots on target,10,0
+6106293,2026-09-10T19:00:00.000Z,1,Champions League,Manchester United,10260,Sabah FK,951893,Touches in opposition box,42,12
+6106293,2026-09-10T19:00:00.000Z,1,Champions League,Manchester United,10260,Sabah FK,951893,Big chances,5,2
+6106293,2026-09-10T19:00:00.000Z,1,Champions League,Manchester United,10260,Sabah FK,951893,Big chances missed,1,2
+6106293,2026-09-10T19:00:00.000Z,1,Champions League,Manchester United,10260,Sabah FK,951893,Accurate passes,573 (92%),391 (86%)
+6106293,2026-09-10T19:00:00.000Z,1,Champions League,Manchester United,10260,Sabah FK,951893,Yellow cards,1,1
+6106293,2026-09-10T19:00:00.000Z,1,Champions League,Manchester United,10260,Sabah FK,951893,Corners,7,2
+6106294,2026-11-25T20:00:00.000Z,5,Champions League,Club Brugge,8342,Liverpool,8650,Ball possession,54,46
+6106294,2026-11-25T20:00:00.000Z,5,Champions League,Club Brugge,8342,Liverpool,8650,Expected goals (xG),1.23,2.18
+6106294,2026-11-25T20:00:00.000Z,5,Champions League,Club Brugge,8342,Liverpool,8650,Total shots,17,13
+6106294,2026-11-25T20:00:00.000Z,5,Champions League,Club Brugge,8342,Liverpool,8650,Shots on target,5,4
+6106294,2026-11-25T20:00:00.000Z,5,Champions League,Club Brugge,8342,Liverpool,8650,Touches in opposition box,32,39
+6106294,2026-11-25T20:00:00.000Z,5,Champions League,Club Brugge,8342,Liverpool,8650,Big chances,1,3
+6106294,2026-11-25T20:00:00.000Z,5,Champions League,Club Brugge,8342,Liverpool,8650,Big chances missed,1,1
+6106294,2026-11-25T20:00:00.000Z,5,Champions League,Club Brugge,8342,Liverpool,8650,Accurate passes,459 (85%),387 (82%)
+6106294,2026-11-25T20:00:00.000Z,5,Champions League,Club Brugge,8342,Liverpool,8650,Yellow cards,0,0
+6106294,2026-11-25T20:00:00.000Z,5,Champions League,Club Brugge,8342,Liverpool,8650,Corners,8,4
+6106295,2026-09-08T16:45:00.000Z,1,Champions League,Club Brugge,8342,Aston Villa,10252,Ball possession,64,36
+6106295,2026-09-08T16:45:00.000Z,1,Champions League,Club Brugge,8342,Aston Villa,10252,Expected goals (xG),1.53,3.22
+6106295,2026-09-08T16:45:00.000Z,1,Champions League,Club Brugge,8342,Aston Villa,10252,Total shots,14,21
+6106295,2026-09-08T16:45:00.000Z,1,Champions League,Club Brugge,8342,Aston Villa,10252,Shots on target,7,9
+6106295,2026-09-08T16:45:00.000Z,1,Champions League,Club Brugge,8342,Aston Villa,10252,Touches in opposition box,33,26
+6106295,2026-09-08T16:45:00.000Z,1,Champions League,Club Brugge,8342,Aston Villa,10252,Big chances,2,4
+6106295,2026-09-08T16:45:00.000Z,1,Champions League,Club Brugge,8342,Aston Villa,10252,Big chances missed,0,2
+6106295,2026-09-08T16:45:00.000Z,1,Champions League,Club Brugge,8342,Aston Villa,10252,Accurate passes,532 (88%),280 (83%)
+6106295,2026-09-08T16:45:00.000Z,1,Champions League,Club Brugge,8342,Aston Villa,10252,Yellow cards,3,3
+6106295,2026-09-08T16:45:00.000Z,1,Champions League,Club Brugge,8342,Aston Villa,10252,Corners,4,5
+6106297,2026-10-21T19:00:00.000Z,3,Champions League,Club Brugge,8342,Lens,8588,Ball possession,57,43
+6106297,2026-10-21T19:00:00.000Z,3,Champions League,Club Brugge,8342,Lens,8588,Expected goals (xG),2.60,2.03
+6106297,2026-10-21T19:00:00.000Z,3,Champions League,Club Brugge,8342,Lens,8588,Total shots,11,19
+6106297,2026-10-21T19:00:00.000Z,3,Champions League,Club Brugge,8342,Lens,8588,Shots on target,5,7
+6106297,2026-10-21T19:00:00.000Z,3,Champions League,Club Brugge,8342,Lens,8588,Touches in opposition box,20,32
+6106297,2026-10-21T19:00:00.000Z,3,Champions League,Club Brugge,8342,Lens,8588,Big chances,4,6
+6106297,2026-10-21T19:00:00.000Z,3,Champions League,Club Brugge,8342,Lens,8588,Big chances missed,1,6
+6106297,2026-10-21T19:00:00.000Z,3,Champions League,Club Brugge,8342,Lens,8588,Accurate passes,603 (88%),427 (84%)
+6106297,2026-10-21T19:00:00.000Z,3,Champions League,Club Brugge,8342,Lens,8588,Yellow cards,2,2
+6106297,2026-10-21T19:00:00.000Z,3,Champions League,Club Brugge,8342,Lens,8588,Corners,1,5
+6106299,2026-10-14T19:00:00.000Z,2,Champions League,Real Betis,8603,FC Porto,9773,Ball possession,56,44
+6106299,2026-10-14T19:00:00.000Z,2,Champions League,Real Betis,8603,FC Porto,9773,Expected goals (xG),1.68,0.97
+6106299,2026-10-14T19:00:00.000Z,2,Champions League,Real Betis,8603,FC Porto,9773,Total shots,17,11
+6106299,2026-10-14T19:00:00.000Z,2,Champions League,Real Betis,8603,FC Porto,9773,Shots on target,7,5
+6106299,2026-10-14T19:00:00.000Z,2,Champions League,Real Betis,8603,FC Porto,9773,Touches in opposition box,29,22
+6106299,2026-10-14T19:00:00.000Z,2,Champions League,Real Betis,8603,FC Porto,9773,Big chances,2,3
+6106299,2026-10-14T19:00:00.000Z,2,Champions League,Real Betis,8603,FC Porto,9773,Big chances missed,1,2
+6106299,2026-10-14T19:00:00.000Z,2,Champions League,Real Betis,8603,FC Porto,9773,Accurate passes,438 (87%),319 (82%)
+6106299,2026-10-14T19:00:00.000Z,2,Champions League,Real Betis,8603,FC Porto,9773,Yellow cards,4,3
+6106299,2026-10-14T19:00:00.000Z,2,Champions League,Real Betis,8603,FC Porto,9773,Corners,5,1
+6106300,2026-10-21T19:00:00.000Z,3,Champions League,Real Betis,8603,Feyenoord,10235,Ball possession,47,53
+6106300,2026-10-21T19:00:00.000Z,3,Champions League,Real Betis,8603,Feyenoord,10235,Expected goals (xG),2.14,0.78
+6106300,2026-10-21T19:00:00.000Z,3,Champions League,Real Betis,8603,Feyenoord,10235,Total shots,23,12
+6106300,2026-10-21T19:00:00.000Z,3,Champions League,Real Betis,8603,Feyenoord,10235,Shots on target,10,2
+6106300,2026-10-21T19:00:00.000Z,3,Champions League,Real Betis,8603,Feyenoord,10235,Touches in opposition box,37,26
+6106300,2026-10-21T19:00:00.000Z,3,Champions League,Real Betis,8603,Feyenoord,10235,Big chances,2,1
+6106300,2026-10-21T19:00:00.000Z,3,Champions League,Real Betis,8603,Feyenoord,10235,Big chances missed,1,1
+6106300,2026-10-21T19:00:00.000Z,3,Champions League,Real Betis,8603,Feyenoord,10235,Accurate passes,448 (89%),496 (87%)
+6106300,2026-10-21T19:00:00.000Z,3,Champions League,Real Betis,8603,Feyenoord,10235,Yellow cards,1,2
+6106300,2026-10-21T19:00:00.000Z,3,Champions League,Real Betis,8603,Feyenoord,10235,Corners,4,4
+6106303,2026-11-04T20:00:00.000Z,4,Champions League,PSV Eindhoven,8640,Club Brugge,8342,Ball possession,62,38
+6106303,2026-11-04T20:00:00.000Z,4,Champions League,PSV Eindhoven,8640,Club Brugge,8342,Expected goals (xG),2.66,1.69
+6106303,2026-11-04T20:00:00.000Z,4,Champions League,PSV Eindhoven,8640,Club Brugge,8342,Total shots,27,10
+6106303,2026-11-04T20:00:00.000Z,4,Champions League,PSV Eindhoven,8640,Club Brugge,8342,Shots on target,9,3
+6106303,2026-11-04T20:00:00.000Z,4,Champions League,PSV Eindhoven,8640,Club Brugge,8342,Touches in opposition box,48,27
+6106303,2026-11-04T20:00:00.000Z,4,Champions League,PSV Eindhoven,8640,Club Brugge,8342,Big chances,4,4
+6106303,2026-11-04T20:00:00.000Z,4,Champions League,PSV Eindhoven,8640,Club Brugge,8342,Big chances missed,4,2
+6106303,2026-11-04T20:00:00.000Z,4,Champions League,PSV Eindhoven,8640,Club Brugge,8342,Accurate passes,516 (85%),276 (75%)
+6106303,2026-11-04T20:00:00.000Z,4,Champions League,PSV Eindhoven,8640,Club Brugge,8342,Yellow cards,0,3
+6106303,2026-11-04T20:00:00.000Z,4,Champions League,PSV Eindhoven,8640,Club Brugge,8342,Corners,8,5
+6106304,2026-09-10T16:45:00.000Z,1,Champions League,PSV Eindhoven,8640,Shakhtar Donetsk,9728,Ball possession,54,46
+6106304,2026-09-10T16:45:00.000Z,1,Champions League,PSV Eindhoven,8640,Shakhtar Donetsk,9728,Expected goals (xG),0.44,0.62
+6106304,2026-09-10T16:45:00.000Z,1,Champions League,PSV Eindhoven,8640,Shakhtar Donetsk,9728,Total shots,10,8
+6106304,2026-09-10T16:45:00.000Z,1,Champions League,PSV Eindhoven,8640,Shakhtar Donetsk,9728,Shots on target,2,2
+6106304,2026-09-10T16:45:00.000Z,1,Champions League,PSV Eindhoven,8640,Shakhtar Donetsk,9728,Touches in opposition box,11,14
+6106304,2026-09-10T16:45:00.000Z,1,Champions League,PSV Eindhoven,8640,Shakhtar Donetsk,9728,Big chances,0,0
+6106304,2026-09-10T16:45:00.000Z,1,Champions League,PSV Eindhoven,8640,Shakhtar Donetsk,9728,Big chances missed,0,0
+6106304,2026-09-10T16:45:00.000Z,1,Champions League,PSV Eindhoven,8640,Shakhtar Donetsk,9728,Accurate passes,380 (87%),314 (81%)
+6106304,2026-09-10T16:45:00.000Z,1,Champions League,PSV Eindhoven,8640,Shakhtar Donetsk,9728,Yellow cards,3,6
+6106304,2026-09-10T16:45:00.000Z,1,Champions League,PSV Eindhoven,8640,Shakhtar Donetsk,9728,Corners,3,3
+6106306,2026-11-03T20:00:00.000Z,4,Champions League,Feyenoord,10235,Inter,8636,Ball possession,53,47
+6106306,2026-11-03T20:00:00.000Z,4,Champions League,Feyenoord,10235,Inter,8636,Expected goals (xG),0.73,1.19
+6106306,2026-11-03T20:00:00.000Z,4,Champions League,Feyenoord,10235,Inter,8636,Total shots,11,11
+6106306,2026-11-03T20:00:00.000Z,4,Champions League,Feyenoord,10235,Inter,8636,Shots on target,2,6
+6106306,2026-11-03T20:00:00.000Z,4,Champions League,Feyenoord,10235,Inter,8636,Touches in opposition box,23,29
+6106306,2026-11-03T20:00:00.000Z,4,Champions League,Feyenoord,10235,Inter,8636,Big chances,1,1
+6106306,2026-11-03T20:00:00.000Z,4,Champions League,Feyenoord,10235,Inter,8636,Big chances missed,1,0
+6106306,2026-11-03T20:00:00.000Z,4,Champions League,Feyenoord,10235,Inter,8636,Accurate passes,530 (89%),455 (86%)
+6106306,2026-11-03T20:00:00.000Z,4,Champions League,Feyenoord,10235,Inter,8636,Yellow cards,1,2
+6106306,2026-11-03T20:00:00.000Z,4,Champions League,Feyenoord,10235,Inter,8636,Corners,5,4
+6106307,2026-11-24T20:00:00.000Z,5,Champions League,Feyenoord,10235,FC Porto,9773,Ball possession,57,43
+6106307,2026-11-24T20:00:00.000Z,5,Champions League,Feyenoord,10235,FC Porto,9773,Expected goals (xG),1.07,0.85
+6106307,2026-11-24T20:00:00.000Z,5,Champions League,Feyenoord,10235,FC Porto,9773,Total shots,21,9
+6106307,2026-11-24T20:00:00.000Z,5,Champions League,Feyenoord,10235,FC Porto,9773,Shots on target,7,3
+6106307,2026-11-24T20:00:00.000Z,5,Champions League,Feyenoord,10235,FC Porto,9773,Touches in opposition box,31,18
+6106307,2026-11-24T20:00:00.000Z,5,Champions League,Feyenoord,10235,FC Porto,9773,Big chances,1,1
+6106307,2026-11-24T20:00:00.000Z,5,Champions League,Feyenoord,10235,FC Porto,9773,Big chances missed,1,1
+6106307,2026-11-24T20:00:00.000Z,5,Champions League,Feyenoord,10235,FC Porto,9773,Accurate passes,435 (86%),332 (85%)
+6106307,2026-11-24T20:00:00.000Z,5,Champions League,Feyenoord,10235,FC Porto,9773,Yellow cards,2,4
+6106307,2026-11-24T20:00:00.000Z,5,Champions League,Feyenoord,10235,FC Porto,9773,Corners,8,4
+6106309,2026-10-14T16:45:00.000Z,2,Champions League,Feyenoord,10235,Como,10171,Ball possession,48,52
+6106309,2026-10-14T16:45:00.000Z,2,Champions League,Feyenoord,10235,Como,10171,Expected goals (xG),0.59,1.28
+6106309,2026-10-14T16:45:00.000Z,2,Champions League,Feyenoord,10235,Como,10171,Total shots,13,11
+6106309,2026-10-14T16:45:00.000Z,2,Champions League,Feyenoord,10235,Como,10171,Shots on target,5,5
+6106309,2026-10-14T16:45:00.000Z,2,Champions League,Feyenoord,10235,Como,10171,Touches in opposition box,20,9
+6106309,2026-10-14T16:45:00.000Z,2,Champions League,Feyenoord,10235,Como,10171,Big chances,0,3
+6106309,2026-10-14T16:45:00.000Z,2,Champions League,Feyenoord,10235,Como,10171,Big chances missed,0,1
+6106309,2026-10-14T16:45:00.000Z,2,Champions League,Feyenoord,10235,Como,10171,Accurate passes,450 (87%),511 (91%)
+6106309,2026-10-14T16:45:00.000Z,2,Champions League,Feyenoord,10235,Como,10171,Yellow cards,2,3
+6106309,2026-10-14T16:45:00.000Z,2,Champions League,Feyenoord,10235,Como,10171,Corners,4,1
+6106310,2026-11-25T20:00:00.000Z,5,Champions League,Lille,8639,Bayern München,9823,Ball possession,35,65
+6106310,2026-11-25T20:00:00.000Z,5,Champions League,Lille,8639,Bayern München,9823,Expected goals (xG),1.94,0.95
+6106310,2026-11-25T20:00:00.000Z,5,Champions League,Lille,8639,Bayern München,9823,Total shots,15,12
+6106310,2026-11-25T20:00:00.000Z,5,Champions League,Lille,8639,Bayern München,9823,Shots on target,3,7
+6106310,2026-11-25T20:00:00.000Z,5,Champions League,Lille,8639,Bayern München,9823,Touches in opposition box,25,22
+6106310,2026-11-25T20:00:00.000Z,5,Champions League,Lille,8639,Bayern München,9823,Big chances,4,2
+6106310,2026-11-25T20:00:00.000Z,5,Champions League,Lille,8639,Bayern München,9823,Big chances missed,3,1
+6106310,2026-11-25T20:00:00.000Z,5,Champions League,Lille,8639,Bayern München,9823,Accurate passes,328 (82%),679 (91%)
+6106310,2026-11-25T20:00:00.000Z,5,Champions League,Lille,8639,Bayern München,9823,Yellow cards,0,1
+6106310,2026-11-25T20:00:00.000Z,5,Champions League,Lille,8639,Bayern München,9823,Corners,3,4
+6106311,2026-09-08T19:00:00.000Z,1,Champions League,Lille,8639,Real Betis,8603,Ball possession,45,55
+6106311,2026-09-08T19:00:00.000Z,1,Champions League,Lille,8639,Real Betis,8603,Expected goals (xG),0.83,1.80
+6106311,2026-09-08T19:00:00.000Z,1,Champions League,Lille,8639,Real Betis,8603,Total shots,6,20
+6106311,2026-09-08T19:00:00.000Z,1,Champions League,Lille,8639,Real Betis,8603,Shots on target,2,5
+6106311,2026-09-08T19:00:00.000Z,1,Champions League,Lille,8639,Real Betis,8603,Touches in opposition box,13,31
+6106311,2026-09-08T19:00:00.000Z,1,Champions League,Lille,8639,Real Betis,8603,Big chances,1,3
+6106311,2026-09-08T19:00:00.000Z,1,Champions League,Lille,8639,Real Betis,8603,Big chances missed,0,1
+6106311,2026-09-08T19:00:00.000Z,1,Champions League,Lille,8639,Real Betis,8603,Accurate passes,392 (88%),494 (88%)
+6106311,2026-09-08T19:00:00.000Z,1,Champions League,Lille,8639,Real Betis,8603,Yellow cards,1,3
+6106311,2026-09-08T19:00:00.000Z,1,Champions League,Lille,8639,Real Betis,8603,Corners,5,5
+6106312,2026-10-21T16:45:00.000Z,3,Champions League,Lille,8639,Galatasaray,8637,Ball possession,56,44
+6106312,2026-10-21T16:45:00.000Z,3,Champions League,Lille,8639,Galatasaray,8637,Expected goals (xG),2.07,1.39
+6106312,2026-10-21T16:45:00.000Z,3,Champions League,Lille,8639,Galatasaray,8637,Total shots,15,10
+6106312,2026-10-21T16:45:00.000Z,3,Champions League,Lille,8639,Galatasaray,8637,Shots on target,5,4
+6106312,2026-10-21T16:45:00.000Z,3,Champions League,Lille,8639,Galatasaray,8637,Touches in opposition box,22,26
+6106312,2026-10-21T16:45:00.000Z,3,Champions League,Lille,8639,Galatasaray,8637,Big chances,4,5
+6106312,2026-10-21T16:45:00.000Z,3,Champions League,Lille,8639,Galatasaray,8637,Big chances missed,2,2
+6106312,2026-10-21T16:45:00.000Z,3,Champions League,Lille,8639,Galatasaray,8637,Accurate passes,450 (86%),331 (80%)
+6106312,2026-10-21T16:45:00.000Z,3,Champions League,Lille,8639,Galatasaray,8637,Yellow cards,3,1
+6106312,2026-10-21T16:45:00.000Z,3,Champions League,Lille,8639,Galatasaray,8637,Corners,3,3
+6106315,2026-10-14T19:00:00.000Z,League Stage - Round 2,UEFA Champions League,Bodø/Glimt,8402,Borussia Dortmund,9789,Ball possession,48,52
+6106315,2026-10-14T19:00:00.000Z,League Stage - Round 2,UEFA Champions League,Bodø/Glimt,8402,Borussia Dortmund,9789,Expected goals (xG),1.11,0.79
+6106315,2026-10-14T19:00:00.000Z,League Stage - Round 2,UEFA Champions League,Bodø/Glimt,8402,Borussia Dortmund,9789,Total shots,11,9
+6106315,2026-10-14T19:00:00.000Z,League Stage - Round 2,UEFA Champions League,Bodø/Glimt,8402,Borussia Dortmund,9789,Shots on target,3,4
+6106315,2026-10-14T19:00:00.000Z,League Stage - Round 2,UEFA Champions League,Bodø/Glimt,8402,Borussia Dortmund,9789,Touches in opposition box,23,24
+6106315,2026-10-14T19:00:00.000Z,League Stage - Round 2,UEFA Champions League,Bodø/Glimt,8402,Borussia Dortmund,9789,Big chances,3,1
+6106315,2026-10-14T19:00:00.000Z,League Stage - Round 2,UEFA Champions League,Bodø/Glimt,8402,Borussia Dortmund,9789,Big chances missed,2,1
+6106315,2026-10-14T19:00:00.000Z,League Stage - Round 2,UEFA Champions League,Bodø/Glimt,8402,Borussia Dortmund,9789,Accurate passes,467 (85%),504 (86%)
+6106315,2026-10-14T19:00:00.000Z,League Stage - Round 2,UEFA Champions League,Bodø/Glimt,8402,Borussia Dortmund,9789,Yellow cards,0,2
+6106315,2026-10-14T19:00:00.000Z,League Stage - Round 2,UEFA Champions League,Bodø/Glimt,8402,Borussia Dortmund,9789,Corners,4,9
+6106316,2026-11-03T20:00:00.000Z,4,Champions League,Bodø/Glimt,8402,Lille,8639,Ball possession,51,49
+6106316,2026-11-03T20:00:00.000Z,4,Champions League,Bodø/Glimt,8402,Lille,8639,Expected goals (xG),0.65,0.59
+6106316,2026-11-03T20:00:00.000Z,4,Champions League,Bodø/Glimt,8402,Lille,8639,Total shots,4,9
+6106316,2026-11-03T20:00:00.000Z,4,Champions League,Bodø/Glimt,8402,Lille,8639,Shots on target,4,2
+6106316,2026-11-03T20:00:00.000Z,4,Champions League,Bodø/Glimt,8402,Lille,8639,Touches in opposition box,17,19
+6106316,2026-11-03T20:00:00.000Z,4,Champions League,Bodø/Glimt,8402,Lille,8639,Big chances,2,0
+6106316,2026-11-03T20:00:00.000Z,4,Champions League,Bodø/Glimt,8402,Lille,8639,Big chances missed,2,0
+6106316,2026-11-03T20:00:00.000Z,4,Champions League,Bodø/Glimt,8402,Lille,8639,Accurate passes,492 (88%),473 (88%)
+6106316,2026-11-03T20:00:00.000Z,4,Champions League,Bodø/Glimt,8402,Lille,8639,Yellow cards,0,1
+6106316,2026-11-03T20:00:00.000Z,4,Champions League,Bodø/Glimt,8402,Lille,8639,Corners,3,4
+6106317,2026-11-24T17:45:00.000Z,5,Champions League,Bodø/Glimt,8402,LASK,9977,Ball possession,66,34
+6106317,2026-11-24T17:45:00.000Z,5,Champions League,Bodø/Glimt,8402,LASK,9977,Expected goals (xG),1.22,0.33
+6106317,2026-11-24T17:45:00.000Z,5,Champions League,Bodø/Glimt,8402,LASK,9977,Total shots,9,5
+6106317,2026-11-24T17:45:00.000Z,5,Champions League,Bodø/Glimt,8402,LASK,9977,Shots on target,2,0
+6106317,2026-11-24T17:45:00.000Z,5,Champions League,Bodø/Glimt,8402,LASK,9977,Touches in opposition box,34,13
+6106317,2026-11-24T17:45:00.000Z,5,Champions League,Bodø/Glimt,8402,LASK,9977,Big chances,1,1
+6106317,2026-11-24T17:45:00.000Z,5,Champions League,Bodø/Glimt,8402,LASK,9977,Big chances missed,1,1
+6106317,2026-11-24T17:45:00.000Z,5,Champions League,Bodø/Glimt,8402,LASK,9977,Accurate passes,728 (91%),336 (82%)
+6106317,2026-11-24T17:45:00.000Z,5,Champions League,Bodø/Glimt,8402,LASK,9977,Yellow cards,1,1
+6106317,2026-11-24T17:45:00.000Z,5,Champions League,Bodø/Glimt,8402,LASK,9977,Corners,4,0
+6106318,2026-09-09T19:00:00.000Z,1,Champions League,Napoli,9875,Arsenal,9825,Ball possession,42,58
+6106318,2026-09-09T19:00:00.000Z,1,Champions League,Napoli,9875,Arsenal,9825,Expected goals (xG),0.22,4.05
+6106318,2026-09-09T19:00:00.000Z,1,Champions League,Napoli,9875,Arsenal,9825,Total shots,5,26
+6106318,2026-09-09T19:00:00.000Z,1,Champions League,Napoli,9875,Arsenal,9825,Shots on target,3,8
+6106318,2026-09-09T19:00:00.000Z,1,Champions League,Napoli,9875,Arsenal,9825,Touches in opposition box,8,51
+6106318,2026-09-09T19:00:00.000Z,1,Champions League,Napoli,9875,Arsenal,9825,Big chances,0,5
+6106318,2026-09-09T19:00:00.000Z,1,Champions League,Napoli,9875,Arsenal,9825,Big chances missed,0,5
+6106318,2026-09-09T19:00:00.000Z,1,Champions League,Napoli,9875,Arsenal,9825,Accurate passes,383 (86%),559 (92%)
+6106318,2026-09-09T19:00:00.000Z,1,Champions League,Napoli,9875,Arsenal,9825,Yellow cards,2,1
+6106318,2026-09-09T19:00:00.000Z,1,Champions League,Napoli,9875,Arsenal,9825,Corners,0,6
+6106320,2026-10-20T19:00:00.000Z,3,Champions League,Napoli,9875,Bodø/Glimt,8402,Ball possession,43,57
+6106320,2026-10-20T19:00:00.000Z,3,Champions League,Napoli,9875,Bodø/Glimt,8402,Expected goals (xG),1.53,2.67
+6106320,2026-10-20T19:00:00.000Z,3,Champions League,Napoli,9875,Bodø/Glimt,8402,Total shots,17,15
+6106320,2026-10-20T19:00:00.000Z,3,Champions League,Napoli,9875,Bodø/Glimt,8402,Shots on target,8,6
+6106320,2026-10-20T19:00:00.000Z,3,Champions League,Napoli,9875,Bodø/Glimt,8402,Touches in opposition box,29,29
+6106320,2026-10-20T19:00:00.000Z,3,Champions League,Napoli,9875,Bodø/Glimt,8402,Big chances,3,5
+6106320,2026-10-20T19:00:00.000Z,3,Champions League,Napoli,9875,Bodø/Glimt,8402,Big chances missed,2,3
+6106320,2026-10-20T19:00:00.000Z,3,Champions League,Napoli,9875,Bodø/Glimt,8402,Accurate passes,441 (90%),601 (91%)
+6106320,2026-10-20T19:00:00.000Z,3,Champions League,Napoli,9875,Bodø/Glimt,8402,Yellow cards,3,0
+6106320,2026-10-20T19:00:00.000Z,3,Champions League,Napoli,9875,Bodø/Glimt,8402,Corners,2,5
+6106322,2026-11-04T20:00:00.000Z,4,Champions League,RB Leipzig,178475,Manchester City,8456,Ball possession,35,65
+6106322,2026-11-04T20:00:00.000Z,4,Champions League,RB Leipzig,178475,Manchester City,8456,Expected goals (xG),0.87,2.20
+6106322,2026-11-04T20:00:00.000Z,4,Champions League,RB Leipzig,178475,Manchester City,8456,Total shots,14,12
+6106322,2026-11-04T20:00:00.000Z,4,Champions League,RB Leipzig,178475,Manchester City,8456,Shots on target,6,5
+6106322,2026-11-04T20:00:00.000Z,4,Champions League,RB Leipzig,178475,Manchester City,8456,Touches in opposition box,19,29
+6106322,2026-11-04T20:00:00.000Z,4,Champions League,RB Leipzig,178475,Manchester City,8456,Big chances,2,4
+6106322,2026-11-04T20:00:00.000Z,4,Champions League,RB Leipzig,178475,Manchester City,8456,Big chances missed,1,2
+6106322,2026-11-04T20:00:00.000Z,4,Champions League,RB Leipzig,178475,Manchester City,8456,Accurate passes,305 (84%),611 (90%)
+6106322,2026-11-04T20:00:00.000Z,4,Champions League,RB Leipzig,178475,Manchester City,8456,Yellow cards,4,2
+6106322,2026-11-04T20:00:00.000Z,4,Champions League,RB Leipzig,178475,Manchester City,8456,Corners,5,3
+6106323,2026-10-13T19:00:00.000Z,2,Champions League,RB Leipzig,178475,PSV Eindhoven,8640,Ball possession,43,57
+6106323,2026-10-13T19:00:00.000Z,2,Champions League,RB Leipzig,178475,PSV Eindhoven,8640,Expected goals (xG),1.76,1.45
+6106323,2026-10-13T19:00:00.000Z,2,Champions League,RB Leipzig,178475,PSV Eindhoven,8640,Total shots,19,11
+6106323,2026-10-13T19:00:00.000Z,2,Champions League,RB Leipzig,178475,PSV Eindhoven,8640,Shots on target,7,5
+6106323,2026-10-13T19:00:00.000Z,2,Champions League,RB Leipzig,178475,PSV Eindhoven,8640,Touches in opposition box,33,22
+6106323,2026-10-13T19:00:00.000Z,2,Champions League,RB Leipzig,178475,PSV Eindhoven,8640,Big chances,3,1
+6106323,2026-10-13T19:00:00.000Z,2,Champions League,RB Leipzig,178475,PSV Eindhoven,8640,Big chances missed,3,1
+6106323,2026-10-13T19:00:00.000Z,2,Champions League,RB Leipzig,178475,PSV Eindhoven,8640,Accurate passes,289 (83%),387 (83%)
+6106323,2026-10-13T19:00:00.000Z,2,Champions League,RB Leipzig,178475,PSV Eindhoven,8640,Yellow cards,1,2
+6106323,2026-10-13T19:00:00.000Z,2,Champions League,RB Leipzig,178475,PSV Eindhoven,8640,Corners,6,12
+6106325,2026-11-24T20:00:00.000Z,5,Champions League,RB Leipzig,178475,Lens,8588,Ball possession,59,41
+6106325,2026-11-24T20:00:00.000Z,5,Champions League,RB Leipzig,178475,Lens,8588,Expected goals (xG),1.86,1.05
+6106325,2026-11-24T20:00:00.000Z,5,Champions League,RB Leipzig,178475,Lens,8588,Total shots,16,11
+6106325,2026-11-24T20:00:00.000Z,5,Champions League,RB Leipzig,178475,Lens,8588,Shots on target,7,3
+6106325,2026-11-24T20:00:00.000Z,5,Champions League,RB Leipzig,178475,Lens,8588,Touches in opposition box,31,19
+6106325,2026-11-24T20:00:00.000Z,5,Champions League,RB Leipzig,178475,Lens,8588,Big chances,3,3
+6106325,2026-11-24T20:00:00.000Z,5,Champions League,RB Leipzig,178475,Lens,8588,Big chances missed,1,2
+6106325,2026-11-24T20:00:00.000Z,5,Champions League,RB Leipzig,178475,Lens,8588,Accurate passes,492 (89%),310 (80%)
+6106325,2026-11-24T20:00:00.000Z,5,Champions League,RB Leipzig,178475,Lens,8588,Yellow cards,2,4
+6106325,2026-11-24T20:00:00.000Z,5,Champions League,RB Leipzig,178475,Lens,8588,Corners,10,4
+6106326,2026-11-03T20:00:00.000Z,4,Champions League,Villarreal,10205,Paris Saint-Germain,9847,Ball possession,30,70
+6106326,2026-11-03T20:00:00.000Z,4,Champions League,Villarreal,10205,Paris Saint-Germain,9847,Expected goals (xG),0.70,2.37
+6106326,2026-11-03T20:00:00.000Z,4,Champions League,Villarreal,10205,Paris Saint-Germain,9847,Total shots,14,22
+6106326,2026-11-03T20:00:00.000Z,4,Champions League,Villarreal,10205,Paris Saint-Germain,9847,Shots on target,2,12
+6106326,2026-11-03T20:00:00.000Z,4,Champions League,Villarreal,10205,Paris Saint-Germain,9847,Touches in opposition box,11,42
+6106326,2026-11-03T20:00:00.000Z,4,Champions League,Villarreal,10205,Paris Saint-Germain,9847,Big chances,0,3
+6106326,2026-11-03T20:00:00.000Z,4,Champions League,Villarreal,10205,Paris Saint-Germain,9847,Big chances missed,0,0
+6106326,2026-11-03T20:00:00.000Z,4,Champions League,Villarreal,10205,Paris Saint-Germain,9847,Accurate passes,237 (78%),677 (91%)
+6106326,2026-11-03T20:00:00.000Z,4,Champions League,Villarreal,10205,Paris Saint-Germain,9847,Yellow cards,4,0
+6106326,2026-11-03T20:00:00.000Z,4,Champions League,Villarreal,10205,Paris Saint-Germain,9847,Corners,4,8
+6106328,2026-10-13T19:00:00.000Z,2,Champions League,Villarreal,10205,Napoli,9875,Ball possession,52,48
+6106328,2026-10-13T19:00:00.000Z,2,Champions League,Villarreal,10205,Napoli,9875,Expected goals (xG),1.24,1.70
+6106328,2026-10-13T19:00:00.000Z,2,Champions League,Villarreal,10205,Napoli,9875,Total shots,16,11
+6106328,2026-10-13T19:00:00.000Z,2,Champions League,Villarreal,10205,Napoli,9875,Shots on target,4,3
+6106328,2026-10-13T19:00:00.000Z,2,Champions League,Villarreal,10205,Napoli,9875,Touches in opposition box,26,28
+6106328,2026-10-13T19:00:00.000Z,2,Champions League,Villarreal,10205,Napoli,9875,Big chances,2,3
+6106328,2026-10-13T19:00:00.000Z,2,Champions League,Villarreal,10205,Napoli,9875,Big chances missed,0,2
+6106328,2026-10-13T19:00:00.000Z,2,Champions League,Villarreal,10205,Napoli,9875,Accurate passes,418 (85%),369 (83%)
+6106328,2026-10-13T19:00:00.000Z,2,Champions League,Villarreal,10205,Napoli,9875,Yellow cards,2,3
+6106328,2026-10-13T19:00:00.000Z,2,Champions League,Villarreal,10205,Napoli,9875,Corners,4,4
+6106330,2026-11-04T17:45:00.000Z,4,Champions League,Fenerbahçe,8695,Liverpool,8650,Ball possession,32,68
+6106330,2026-11-04T17:45:00.000Z,4,Champions League,Fenerbahçe,8695,Liverpool,8650,Expected goals (xG),1.78,1.82
+6106330,2026-11-04T17:45:00.000Z,4,Champions League,Fenerbahçe,8695,Liverpool,8650,Total shots,17,22
+6106330,2026-11-04T17:45:00.000Z,4,Champions League,Fenerbahçe,8695,Liverpool,8650,Shots on target,6,6
+6106330,2026-11-04T17:45:00.000Z,4,Champions League,Fenerbahçe,8695,Liverpool,8650,Touches in opposition box,17,35
+6106330,2026-11-04T17:45:00.000Z,4,Champions League,Fenerbahçe,8695,Liverpool,8650,Big chances,4,4
+6106330,2026-11-04T17:45:00.000Z,4,Champions League,Fenerbahçe,8695,Liverpool,8650,Big chances missed,2,3
+6106330,2026-11-04T17:45:00.000Z,4,Champions League,Fenerbahçe,8695,Liverpool,8650,Accurate passes,186 (72%),473 (89%)
+6106330,2026-11-04T17:45:00.000Z,4,Champions League,Fenerbahçe,8695,Liverpool,8650,Yellow cards,1,1
+6106330,2026-11-04T17:45:00.000Z,4,Champions League,Fenerbahçe,8695,Liverpool,8650,Corners,4,12
+6106331,2026-09-10T16:45:00.000Z,1,Champions League,Fenerbahçe,8695,Roma,8686,Ball possession,42,58
+6106331,2026-09-10T16:45:00.000Z,1,Champions League,Fenerbahçe,8695,Roma,8686,Expected goals (xG),1.57,0.48
+6106331,2026-09-10T16:45:00.000Z,1,Champions League,Fenerbahçe,8695,Roma,8686,Total shots,11,8
+6106331,2026-09-10T16:45:00.000Z,1,Champions League,Fenerbahçe,8695,Roma,8686,Shots on target,5,3
+6106331,2026-09-10T16:45:00.000Z,1,Champions League,Fenerbahçe,8695,Roma,8686,Touches in opposition box,16,16
+6106331,2026-09-10T16:45:00.000Z,1,Champions League,Fenerbahçe,8695,Roma,8686,Big chances,3,1
+6106331,2026-09-10T16:45:00.000Z,1,Champions League,Fenerbahçe,8695,Roma,8686,Big chances missed,2,1
+6106331,2026-09-10T16:45:00.000Z,1,Champions League,Fenerbahçe,8695,Roma,8686,Accurate passes,368 (83%),554 (90%)
+6106331,2026-09-10T16:45:00.000Z,1,Champions League,Fenerbahçe,8695,Roma,8686,Yellow cards,4,2
+6106331,2026-09-10T16:45:00.000Z,1,Champions League,Fenerbahçe,8695,Roma,8686,Corners,1,3
+6106333,2026-10-20T16:45:00.000Z,3,Champions League,Fenerbahçe,8695,Slavia Prague,7787,Ball possession,49,51
+6106333,2026-10-20T16:45:00.000Z,3,Champions League,Fenerbahçe,8695,Slavia Prague,7787,Expected goals (xG),1.07,1.48
+6106333,2026-10-20T16:45:00.000Z,3,Champions League,Fenerbahçe,8695,Slavia Prague,7787,Total shots,15,15
+6106333,2026-10-20T16:45:00.000Z,3,Champions League,Fenerbahçe,8695,Slavia Prague,7787,Shots on target,4,4
+6106333,2026-10-20T16:45:00.000Z,3,Champions League,Fenerbahçe,8695,Slavia Prague,7787,Touches in opposition box,25,24
+6106333,2026-10-20T16:45:00.000Z,3,Champions League,Fenerbahçe,8695,Slavia Prague,7787,Big chances,2,3
+6106333,2026-10-20T16:45:00.000Z,3,Champions League,Fenerbahçe,8695,Slavia Prague,7787,Big chances missed,1,1
+6106333,2026-10-20T16:45:00.000Z,3,Champions League,Fenerbahçe,8695,Slavia Prague,7787,Accurate passes,341 (82%),353 (83%)
+6106333,2026-10-20T16:45:00.000Z,3,Champions League,Fenerbahçe,8695,Slavia Prague,7787,Yellow cards,3,1
+6106333,2026-10-20T16:45:00.000Z,3,Champions League,Fenerbahçe,8695,Slavia Prague,7787,Corners,3,5
+6106335,2026-11-03T17:45:00.000Z,4,Champions League,Shakhtar Donetsk,9728,Sporting CP,9768,Ball possession,54,46
+6106335,2026-11-03T17:45:00.000Z,4,Champions League,Shakhtar Donetsk,9728,Sporting CP,9768,Expected goals (xG),1.60,1.52
+6106335,2026-11-03T17:45:00.000Z,4,Champions League,Shakhtar Donetsk,9728,Sporting CP,9768,Total shots,14,11
+6106335,2026-11-03T17:45:00.000Z,4,Champions League,Shakhtar Donetsk,9728,Sporting CP,9768,Shots on target,4,3
+6106335,2026-11-03T17:45:00.000Z,4,Champions League,Shakhtar Donetsk,9728,Sporting CP,9768,Touches in opposition box,27,17
+6106335,2026-11-03T17:45:00.000Z,4,Champions League,Shakhtar Donetsk,9728,Sporting CP,9768,Big chances,4,3
+6106335,2026-11-03T17:45:00.000Z,4,Champions League,Shakhtar Donetsk,9728,Sporting CP,9768,Big chances missed,4,2
+6106335,2026-11-03T17:45:00.000Z,4,Champions League,Shakhtar Donetsk,9728,Sporting CP,9768,Accurate passes,381 (86%),318 (85%)
+6106335,2026-11-03T17:45:00.000Z,4,Champions League,Shakhtar Donetsk,9728,Sporting CP,9768,Yellow cards,1,1
+6106335,2026-11-03T17:45:00.000Z,4,Champions League,Shakhtar Donetsk,9728,Sporting CP,9768,Corners,7,2
+6106336,2026-11-25T20:00:00.000Z,5,Champions League,Shakhtar Donetsk,9728,Fenerbahçe,8695,Ball possession,54,46
+6106336,2026-11-25T20:00:00.000Z,5,Champions League,Shakhtar Donetsk,9728,Fenerbahçe,8695,Expected goals (xG),0.60,1.75
+6106336,2026-11-25T20:00:00.000Z,5,Champions League,Shakhtar Donetsk,9728,Fenerbahçe,8695,Total shots,8,13
+6106336,2026-11-25T20:00:00.000Z,5,Champions League,Shakhtar Donetsk,9728,Fenerbahçe,8695,Shots on target,2,5
+6106336,2026-11-25T20:00:00.000Z,5,Champions League,Shakhtar Donetsk,9728,Fenerbahçe,8695,Touches in opposition box,12,18
+6106336,2026-11-25T20:00:00.000Z,5,Champions League,Shakhtar Donetsk,9728,Fenerbahçe,8695,Big chances,1,2
+6106336,2026-11-25T20:00:00.000Z,5,Champions League,Shakhtar Donetsk,9728,Fenerbahçe,8695,Big chances missed,1,1
+6106336,2026-11-25T20:00:00.000Z,5,Champions League,Shakhtar Donetsk,9728,Fenerbahçe,8695,Accurate passes,428 (89%),335 (85%)
+6106336,2026-11-25T20:00:00.000Z,5,Champions League,Shakhtar Donetsk,9728,Fenerbahçe,8695,Yellow cards,2,1
+6106336,2026-11-25T20:00:00.000Z,5,Champions League,Shakhtar Donetsk,9728,Fenerbahçe,8695,Corners,3,5
+6106337,2026-10-14T19:00:00.000Z,2,Champions League,Shakhtar Donetsk,9728,AEK Athens,8563,Ball possession,54,46
+6106337,2026-10-14T19:00:00.000Z,2,Champions League,Shakhtar Donetsk,9728,AEK Athens,8563,Expected goals (xG),1.37,1.35
+6106337,2026-10-14T19:00:00.000Z,2,Champions League,Shakhtar Donetsk,9728,AEK Athens,8563,Total shots,12,13
+6106337,2026-10-14T19:00:00.000Z,2,Champions League,Shakhtar Donetsk,9728,AEK Athens,8563,Shots on target,4,3
+6106337,2026-10-14T19:00:00.000Z,2,Champions League,Shakhtar Donetsk,9728,AEK Athens,8563,Touches in opposition box,12,19
+6106337,2026-10-14T19:00:00.000Z,2,Champions League,Shakhtar Donetsk,9728,AEK Athens,8563,Big chances,2,5
+6106337,2026-10-14T19:00:00.000Z,2,Champions League,Shakhtar Donetsk,9728,AEK Athens,8563,Big chances missed,1,4
+6106337,2026-10-14T19:00:00.000Z,2,Champions League,Shakhtar Donetsk,9728,AEK Athens,8563,Accurate passes,403 (90%),318 (86%)
+6106337,2026-10-14T19:00:00.000Z,2,Champions League,Shakhtar Donetsk,9728,AEK Athens,8563,Yellow cards,1,4
+6106337,2026-10-14T19:00:00.000Z,2,Champions League,Shakhtar Donetsk,9728,AEK Athens,8563,Corners,5,2
+6106338,2026-10-13T19:00:00.000Z,2,Champions League,Galatasaray,8637,Barcelona,8634,Ball possession,29,71
+6106338,2026-10-13T19:00:00.000Z,2,Champions League,Galatasaray,8637,Barcelona,8634,Expected goals (xG),0.42,2.73
+6106338,2026-10-13T19:00:00.000Z,2,Champions League,Galatasaray,8637,Barcelona,8634,Total shots,5,22
+6106338,2026-10-13T19:00:00.000Z,2,Champions League,Galatasaray,8637,Barcelona,8634,Shots on target,3,11
+6106338,2026-10-13T19:00:00.000Z,2,Champions League,Galatasaray,8637,Barcelona,8634,Touches in opposition box,9,35
+6106338,2026-10-13T19:00:00.000Z,2,Champions League,Galatasaray,8637,Barcelona,8634,Big chances,0,10
+6106338,2026-10-13T19:00:00.000Z,2,Champions League,Galatasaray,8637,Barcelona,8634,Big chances missed,0,7
+6106338,2026-10-13T19:00:00.000Z,2,Champions League,Galatasaray,8637,Barcelona,8634,Accurate passes,203 (74%),627 (91%)
+6106338,2026-10-13T19:00:00.000Z,2,Champions League,Galatasaray,8637,Barcelona,8634,Yellow cards,2,0
+6106338,2026-10-13T19:00:00.000Z,2,Champions League,Galatasaray,8637,Barcelona,8634,Corners,1,6
+6106339,2026-11-24T17:45:00.000Z,5,Champions League,Galatasaray,8637,Aston Villa,10252,Ball possession,45,55
+6106339,2026-11-24T17:45:00.000Z,5,Champions League,Galatasaray,8637,Aston Villa,10252,Expected goals (xG),0.49,0.59
+6106339,2026-11-24T17:45:00.000Z,5,Champions League,Galatasaray,8637,Aston Villa,10252,Total shots,9,4
+6106339,2026-11-24T17:45:00.000Z,5,Champions League,Galatasaray,8637,Aston Villa,10252,Shots on target,2,0
+6106339,2026-11-24T17:45:00.000Z,5,Champions League,Galatasaray,8637,Aston Villa,10252,Touches in opposition box,16,12
+6106339,2026-11-24T17:45:00.000Z,5,Champions League,Galatasaray,8637,Aston Villa,10252,Big chances,1,0
+6106339,2026-11-24T17:45:00.000Z,5,Champions League,Galatasaray,8637,Aston Villa,10252,Big chances missed,0,0
+6106339,2026-11-24T17:45:00.000Z,5,Champions League,Galatasaray,8637,Aston Villa,10252,Accurate passes,290 (81%),387 (87%)
+6106339,2026-11-24T17:45:00.000Z,5,Champions League,Galatasaray,8637,Aston Villa,10252,Yellow cards,2,4
+6106339,2026-11-24T17:45:00.000Z,5,Champions League,Galatasaray,8637,Aston Villa,10252,Corners,5,1
+6106341,2026-11-03T17:45:00.000Z,4,Champions League,Galatasaray,8637,VfB Stuttgart,10269,Ball possession,52,48
+6106341,2026-11-03T17:45:00.000Z,4,Champions League,Galatasaray,8637,VfB Stuttgart,10269,Expected goals (xG),0.98,2.20
+6106341,2026-11-03T17:45:00.000Z,4,Champions League,Galatasaray,8637,VfB Stuttgart,10269,Total shots,13,13
+6106341,2026-11-03T17:45:00.000Z,4,Champions League,Galatasaray,8637,VfB Stuttgart,10269,Shots on target,4,5
+6106341,2026-11-03T17:45:00.000Z,4,Champions League,Galatasaray,8637,VfB Stuttgart,10269,Touches in opposition box,24,24
+6106341,2026-11-03T17:45:00.000Z,4,Champions League,Galatasaray,8637,VfB Stuttgart,10269,Big chances,2,4
+6106341,2026-11-03T17:45:00.000Z,4,Champions League,Galatasaray,8637,VfB Stuttgart,10269,Big chances missed,1,4
+6106341,2026-11-03T17:45:00.000Z,4,Champions League,Galatasaray,8637,VfB Stuttgart,10269,Accurate passes,286 (76%),266 (79%)
+6106341,2026-11-03T17:45:00.000Z,4,Champions League,Galatasaray,8637,VfB Stuttgart,10269,Yellow cards,3,5
+6106341,2026-11-03T17:45:00.000Z,4,Champions League,Galatasaray,8637,VfB Stuttgart,10269,Corners,6,4
+6106389,2026-11-04T20:00:00.000Z,4,Champions League,Slavia Prague,7787,Arsenal,9825,Ball possession,44,56
+6106389,2026-11-04T20:00:00.000Z,4,Champions League,Slavia Prague,7787,Arsenal,9825,Expected goals (xG),2.11,1.49
+6106389,2026-11-04T20:00:00.000Z,4,Champions League,Slavia Prague,7787,Arsenal,9825,Total shots,18,12
+6106389,2026-11-04T20:00:00.000Z,4,Champions League,Slavia Prague,7787,Arsenal,9825,Shots on target,6,5
+6106389,2026-11-04T20:00:00.000Z,4,Champions League,Slavia Prague,7787,Arsenal,9825,Touches in opposition box,21,29
+6106389,2026-11-04T20:00:00.000Z,4,Champions League,Slavia Prague,7787,Arsenal,9825,Big chances,4,6
+6106389,2026-11-04T20:00:00.000Z,4,Champions League,Slavia Prague,7787,Arsenal,9825,Big chances missed,3,4
+6106389,2026-11-04T20:00:00.000Z,4,Champions League,Slavia Prague,7787,Arsenal,9825,Accurate passes,300 (83%),398 (83%)
+6106389,2026-11-04T20:00:00.000Z,4,Champions League,Slavia Prague,7787,Arsenal,9825,Yellow cards,1,2
+6106389,2026-11-04T20:00:00.000Z,4,Champions League,Slavia Prague,7787,Arsenal,9825,Corners,4,2
+6106391,2026-11-25T17:45:00.000Z,5,Champions League,Slavia Prague,7787,Villarreal,10205,Ball possession,52,48
+6106391,2026-11-25T17:45:00.000Z,5,Champions League,Slavia Prague,7787,Villarreal,10205,Expected goals (xG),0.97,1.05
+6106391,2026-11-25T17:45:00.000Z,5,Champions League,Slavia Prague,7787,Villarreal,10205,Total shots,13,7
+6106391,2026-11-25T17:45:00.000Z,5,Champions League,Slavia Prague,7787,Villarreal,10205,Shots on target,1,5
+6106391,2026-11-25T17:45:00.000Z,5,Champions League,Slavia Prague,7787,Villarreal,10205,Touches in opposition box,39,15
+6106391,2026-11-25T17:45:00.000Z,5,Champions League,Slavia Prague,7787,Villarreal,10205,Big chances,1,3
+6106391,2026-11-25T17:45:00.000Z,5,Champions League,Slavia Prague,7787,Villarreal,10205,Big chances missed,1,2
+6106391,2026-11-25T17:45:00.000Z,5,Champions League,Slavia Prague,7787,Villarreal,10205,Accurate passes,313 (78%),320 (78%)
+6106391,2026-11-25T17:45:00.000Z,5,Champions League,Slavia Prague,7787,Villarreal,10205,Yellow cards,2,4
+6106391,2026-11-25T17:45:00.000Z,5,Champions League,Slavia Prague,7787,Villarreal,10205,Corners,13,0
+6106392,2026-09-10T19:00:00.000Z,1,Champions League,Slavia Prague,7787,Lens,8588,Ball possession,37,63
+6106392,2026-09-10T19:00:00.000Z,1,Champions League,Slavia Prague,7787,Lens,8588,Expected goals (xG),1.58,1.78
+6106392,2026-09-10T19:00:00.000Z,1,Champions League,Slavia Prague,7787,Lens,8588,Total shots,17,26
+6106392,2026-09-10T19:00:00.000Z,1,Champions League,Slavia Prague,7787,Lens,8588,Shots on target,5,8
+6106392,2026-09-10T19:00:00.000Z,1,Champions League,Slavia Prague,7787,Lens,8588,Touches in opposition box,27,42
+6106392,2026-09-10T19:00:00.000Z,1,Champions League,Slavia Prague,7787,Lens,8588,Big chances,2,4
+6106392,2026-09-10T19:00:00.000Z,1,Champions League,Slavia Prague,7787,Lens,8588,Big chances missed,2,2
+6106392,2026-09-10T19:00:00.000Z,1,Champions League,Slavia Prague,7787,Lens,8588,Accurate passes,190 (72%),360 (82%)
+6106392,2026-09-10T19:00:00.000Z,1,Champions League,Slavia Prague,7787,Lens,8588,Yellow cards,0,1
+6106392,2026-09-10T19:00:00.000Z,1,Champions League,Slavia Prague,7787,Lens,8588,Corners,6,9
+6106394,2026-11-24T20:00:00.000Z,5,Champions League,Slovan Bratislava,6019,Real Betis,8603,Ball possession,31,69
+6106394,2026-11-24T20:00:00.000Z,5,Champions League,Slovan Bratislava,6019,Real Betis,8603,Expected goals (xG),0.65,1.56
+6106394,2026-11-24T20:00:00.000Z,5,Champions League,Slovan Bratislava,6019,Real Betis,8603,Total shots,12,18
+6106394,2026-11-24T20:00:00.000Z,5,Champions League,Slovan Bratislava,6019,Real Betis,8603,Shots on target,2,6
+6106394,2026-11-24T20:00:00.000Z,5,Champions League,Slovan Bratislava,6019,Real Betis,8603,Touches in opposition box,16,34
+6106394,2026-11-24T20:00:00.000Z,5,Champions League,Slovan Bratislava,6019,Real Betis,8603,Big chances,1,4
+6106394,2026-11-24T20:00:00.000Z,5,Champions League,Slovan Bratislava,6019,Real Betis,8603,Big chances missed,1,3
+6106394,2026-11-24T20:00:00.000Z,5,Champions League,Slovan Bratislava,6019,Real Betis,8603,Accurate passes,265 (79%),673 (91%)
+6106394,2026-11-24T20:00:00.000Z,5,Champions League,Slovan Bratislava,6019,Real Betis,8603,Yellow cards,1,1
+6106394,2026-11-24T20:00:00.000Z,5,Champions League,Slovan Bratislava,6019,Real Betis,8603,Corners,1,4
+6106396,2026-10-14T19:00:00.000Z,2,Champions League,Slovan Bratislava,6019,VfB Stuttgart,10269,Ball possession,36,64
+6106396,2026-10-14T19:00:00.000Z,2,Champions League,Slovan Bratislava,6019,VfB Stuttgart,10269,Expected goals (xG),0.78,2.19
+6106396,2026-10-14T19:00:00.000Z,2,Champions League,Slovan Bratislava,6019,VfB Stuttgart,10269,Total shots,15,16
+6106396,2026-10-14T19:00:00.000Z,2,Champions League,Slovan Bratislava,6019,VfB Stuttgart,10269,Shots on target,1,8
+6106396,2026-10-14T19:00:00.000Z,2,Champions League,Slovan Bratislava,6019,VfB Stuttgart,10269,Touches in opposition box,20,34
+6106396,2026-10-14T19:00:00.000Z,2,Champions League,Slovan Bratislava,6019,VfB Stuttgart,10269,Big chances,1,7
+6106396,2026-10-14T19:00:00.000Z,2,Champions League,Slovan Bratislava,6019,VfB Stuttgart,10269,Big chances missed,1,6
+6106396,2026-10-14T19:00:00.000Z,2,Champions League,Slovan Bratislava,6019,VfB Stuttgart,10269,Accurate passes,288 (81%),561 (89%)
+6106396,2026-10-14T19:00:00.000Z,2,Champions League,Slovan Bratislava,6019,VfB Stuttgart,10269,Yellow cards,1,3
+6106396,2026-10-14T19:00:00.000Z,2,Champions League,Slovan Bratislava,6019,VfB Stuttgart,10269,Corners,1,8
+6106397,2026-10-20T19:00:00.000Z,3,Champions League,VfB Stuttgart,10269,Atlético Madrid,9906,Ball possession,54,46
+6106397,2026-10-20T19:00:00.000Z,3,Champions League,VfB Stuttgart,10269,Atlético Madrid,9906,Expected goals (xG),1.59,0.90
+6106397,2026-10-20T19:00:00.000Z,3,Champions League,VfB Stuttgart,10269,Atlético Madrid,9906,Total shots,18,10
+6106397,2026-10-20T19:00:00.000Z,3,Champions League,VfB Stuttgart,10269,Atlético Madrid,9906,Shots on target,5,3
+6106397,2026-10-20T19:00:00.000Z,3,Champions League,VfB Stuttgart,10269,Atlético Madrid,9906,Touches in opposition box,39,21
+6106397,2026-10-20T19:00:00.000Z,3,Champions League,VfB Stuttgart,10269,Atlético Madrid,9906,Big chances,2,0
+6106397,2026-10-20T19:00:00.000Z,3,Champions League,VfB Stuttgart,10269,Atlético Madrid,9906,Big chances missed,2,0
+6106397,2026-10-20T19:00:00.000Z,3,Champions League,VfB Stuttgart,10269,Atlético Madrid,9906,Accurate passes,454 (89%),379 (83%)
+6106397,2026-10-20T19:00:00.000Z,3,Champions League,VfB Stuttgart,10269,Atlético Madrid,9906,Yellow cards,1,0
+6106397,2026-10-20T19:00:00.000Z,3,Champions League,VfB Stuttgart,10269,Atlético Madrid,9906,Corners,9,4
+6106400,2026-09-09T16:45:00.000Z,1,Champions League,VfB Stuttgart,10269,Viking,8478,Ball possession,62,38
+6106400,2026-09-09T16:45:00.000Z,1,Champions League,VfB Stuttgart,10269,Viking,8478,Expected goals (xG),2.18,0.63
+6106400,2026-09-09T16:45:00.000Z,1,Champions League,VfB Stuttgart,10269,Viking,8478,Total shots,17,9
+6106400,2026-09-09T16:45:00.000Z,1,Champions League,VfB Stuttgart,10269,Viking,8478,Shots on target,3,3
+6106400,2026-09-09T16:45:00.000Z,1,Champions League,VfB Stuttgart,10269,Viking,8478,Touches in opposition box,29,21
+6106400,2026-09-09T16:45:00.000Z,1,Champions League,VfB Stuttgart,10269,Viking,8478,Big chances,4,0
+6106400,2026-09-09T16:45:00.000Z,1,Champions League,VfB Stuttgart,10269,Viking,8478,Big chances missed,1,0
+6106400,2026-09-09T16:45:00.000Z,1,Champions League,VfB Stuttgart,10269,Viking,8478,Accurate passes,540 (86%),274 (71%)
+6106400,2026-09-09T16:45:00.000Z,1,Champions League,VfB Stuttgart,10269,Viking,8478,Yellow cards,0,3
+6106400,2026-09-09T16:45:00.000Z,1,Champions League,VfB Stuttgart,10269,Viking,8478,Corners,3,5
+6106401,2026-11-04T17:45:00.000Z,4,Champions League,AEK Athens,8563,Real Madrid,8633,Ball possession,30,70
+6106401,2026-11-04T17:45:00.000Z,4,Champions League,AEK Athens,8563,Real Madrid,8633,Expected goals (xG),0.78,3.39
+6106401,2026-11-04T17:45:00.000Z,4,Champions League,AEK Athens,8563,Real Madrid,8633,Total shots,9,24
+6106401,2026-11-04T17:45:00.000Z,4,Champions League,AEK Athens,8563,Real Madrid,8633,Shots on target,5,8
+6106401,2026-11-04T17:45:00.000Z,4,Champions League,AEK Athens,8563,Real Madrid,8633,Touches in opposition box,15,44
+6106401,2026-11-04T17:45:00.000Z,4,Champions League,AEK Athens,8563,Real Madrid,8633,Big chances,3,4
+6106401,2026-11-04T17:45:00.000Z,4,Champions League,AEK Athens,8563,Real Madrid,8633,Big chances missed,2,3
+6106401,2026-11-04T17:45:00.000Z,4,Champions League,AEK Athens,8563,Real Madrid,8633,Accurate passes,233 (85%),582 (92%)
+6106401,2026-11-04T17:45:00.000Z,4,Champions League,AEK Athens,8563,Real Madrid,8633,Yellow cards,1,1
+6106401,2026-11-04T17:45:00.000Z,4,Champions League,AEK Athens,8563,Real Madrid,8633,Corners,0,7
+6106404,2026-09-08T16:45:00.000Z,1,Champions League,AEK Athens,8563,LASK,9977,Ball possession,49,51
+6106404,2026-09-08T16:45:00.000Z,1,Champions League,AEK Athens,8563,LASK,9977,Expected goals (xG),1.71,0.72
+6106404,2026-09-08T16:45:00.000Z,1,Champions League,AEK Athens,8563,LASK,9977,Total shots,18,11
+6106404,2026-09-08T16:45:00.000Z,1,Champions League,AEK Athens,8563,LASK,9977,Shots on target,4,3
+6106404,2026-09-08T16:45:00.000Z,1,Champions League,AEK Athens,8563,LASK,9977,Touches in opposition box,26,15
+6106404,2026-09-08T16:45:00.000Z,1,Champions League,AEK Athens,8563,LASK,9977,Big chances,4,3
+6106404,2026-09-08T16:45:00.000Z,1,Champions League,AEK Athens,8563,LASK,9977,Big chances missed,4,3
+6106404,2026-09-08T16:45:00.000Z,1,Champions League,AEK Athens,8563,LASK,9977,Accurate passes,341 (84%),345 (81%)
+6106404,2026-09-08T16:45:00.000Z,1,Champions League,AEK Athens,8563,LASK,9977,Yellow cards,1,2
+6106404,2026-09-08T16:45:00.000Z,1,Champions League,AEK Athens,8563,LASK,9977,Corners,7,3
+6106405,2026-10-14T16:45:00.000Z,2,Champions League,LASK,9977,Liverpool,8650,Ball possession,36,64
+6106405,2026-10-14T16:45:00.000Z,2,Champions League,LASK,9977,Liverpool,8650,Expected goals (xG),2.04,3.25
+6106405,2026-10-14T16:45:00.000Z,2,Champions League,LASK,9977,Liverpool,8650,Total shots,12,26
+6106405,2026-10-14T16:45:00.000Z,2,Champions League,LASK,9977,Liverpool,8650,Shots on target,4,9
+6106405,2026-10-14T16:45:00.000Z,2,Champions League,LASK,9977,Liverpool,8650,Touches in opposition box,24,52
+6106405,2026-10-14T16:45:00.000Z,2,Champions League,LASK,9977,Liverpool,8650,Big chances,5,5
+6106405,2026-10-14T16:45:00.000Z,2,Champions League,LASK,9977,Liverpool,8650,Big chances missed,2,2
+6106405,2026-10-14T16:45:00.000Z,2,Champions League,LASK,9977,Liverpool,8650,Accurate passes,251 (81%),523 (91%)
+6106405,2026-10-14T16:45:00.000Z,2,Champions League,LASK,9977,Liverpool,8650,Yellow cards,1,0
+6106405,2026-10-14T16:45:00.000Z,2,Champions League,LASK,9977,Liverpool,8650,Corners,3,11
+6106408,2026-11-03T20:00:00.000Z,4,Champions League,LASK,9977,Slovan Bratislava,6019,Ball possession,60,40
+6106408,2026-11-03T20:00:00.000Z,4,Champions League,LASK,9977,Slovan Bratislava,6019,Expected goals (xG),4.45,0.47
+6106408,2026-11-03T20:00:00.000Z,4,Champions League,LASK,9977,Slovan Bratislava,6019,Total shots,29,7
+6106408,2026-11-03T20:00:00.000Z,4,Champions League,LASK,9977,Slovan Bratislava,6019,Shots on target,10,5
+6106408,2026-11-03T20:00:00.000Z,4,Champions League,LASK,9977,Slovan Bratislava,6019,Touches in opposition box,44,11
+6106408,2026-11-03T20:00:00.000Z,4,Champions League,LASK,9977,Slovan Bratislava,6019,Big chances,6,2
+6106408,2026-11-03T20:00:00.000Z,4,Champions League,LASK,9977,Slovan Bratislava,6019,Big chances missed,4,2
+6106408,2026-11-03T20:00:00.000Z,4,Champions League,LASK,9977,Slovan Bratislava,6019,Accurate passes,473 (86%),291 (79%)
+6106408,2026-11-03T20:00:00.000Z,4,Champions League,LASK,9977,Slovan Bratislava,6019,Yellow cards,0,2
+6106408,2026-11-03T20:00:00.000Z,4,Champions League,LASK,9977,Slovan Bratislava,6019,Corners,8,2
+6106410,2026-10-21T16:45:00.000Z,3,Champions League,Como,10171,Manchester United,10260,Ball possession,55,45
+6106410,2026-10-21T16:45:00.000Z,3,Champions League,Como,10171,Manchester United,10260,Expected goals (xG),2.11,0.99
+6106410,2026-10-21T16:45:00.000Z,3,Champions League,Como,10171,Manchester United,10260,Total shots,11,13
+6106410,2026-10-21T16:45:00.000Z,3,Champions League,Como,10171,Manchester United,10260,Shots on target,8,4
+6106410,2026-10-21T16:45:00.000Z,3,Champions League,Como,10171,Manchester United,10260,Touches in opposition box,20,18
+6106410,2026-10-21T16:45:00.000Z,3,Champions League,Como,10171,Manchester United,10260,Big chances,4,1
+6106410,2026-10-21T16:45:00.000Z,3,Champions League,Como,10171,Manchester United,10260,Big chances missed,1,0
+6106410,2026-10-21T16:45:00.000Z,3,Champions League,Como,10171,Manchester United,10260,Accurate passes,600 (89%),473 (87%)
+6106410,2026-10-21T16:45:00.000Z,3,Champions League,Como,10171,Manchester United,10260,Yellow cards,1,3
+6106410,2026-10-21T16:45:00.000Z,3,Champions League,Como,10171,Manchester United,10260,Corners,1,4
+6106411,2026-09-10T19:00:00.000Z,1,Champions League,Como,10171,RB Leipzig,178475,Ball possession,50,50
+6106411,2026-09-10T19:00:00.000Z,1,Champions League,Como,10171,RB Leipzig,178475,Expected goals (xG),2.98,1.36
+6106411,2026-09-10T19:00:00.000Z,1,Champions League,Como,10171,RB Leipzig,178475,Total shots,14,14
+6106411,2026-09-10T19:00:00.000Z,1,Champions League,Como,10171,RB Leipzig,178475,Shots on target,6,4
+6106411,2026-09-10T19:00:00.000Z,1,Champions League,Como,10171,RB Leipzig,178475,Touches in opposition box,23,24
+6106411,2026-09-10T19:00:00.000Z,1,Champions League,Como,10171,RB Leipzig,178475,Big chances,7,3
+6106411,2026-09-10T19:00:00.000Z,1,Champions League,Como,10171,RB Leipzig,178475,Big chances missed,4,3
+6106411,2026-09-10T19:00:00.000Z,1,Champions League,Como,10171,RB Leipzig,178475,Accurate passes,467 (90%),444 (89%)
+6106411,2026-09-10T19:00:00.000Z,1,Champions League,Como,10171,RB Leipzig,178475,Yellow cards,2,3
+6106411,2026-09-10T19:00:00.000Z,1,Champions League,Como,10171,RB Leipzig,178475,Corners,1,5
+6106412,2026-11-24T20:00:00.000Z,5,Champions League,Como,10171,AEK Athens,8563,Ball possession,61,39
+6106412,2026-11-24T20:00:00.000Z,5,Champions League,Como,10171,AEK Athens,8563,Expected goals (xG),1.83,0.54
+6106412,2026-11-24T20:00:00.000Z,5,Champions League,Como,10171,AEK Athens,8563,Total shots,19,7
+6106412,2026-11-24T20:00:00.000Z,5,Champions League,Como,10171,AEK Athens,8563,Shots on target,4,3
+6106412,2026-11-24T20:00:00.000Z,5,Champions League,Como,10171,AEK Athens,8563,Touches in opposition box,30,10
+6106412,2026-11-24T20:00:00.000Z,5,Champions League,Como,10171,AEK Athens,8563,Big chances,2,0
+6106412,2026-11-24T20:00:00.000Z,5,Champions League,Como,10171,AEK Athens,8563,Big chances missed,2,0
+6106412,2026-11-24T20:00:00.000Z,5,Champions League,Como,10171,AEK Athens,8563,Accurate passes,519 (91%),311 (84%)
+6106412,2026-11-24T20:00:00.000Z,5,Champions League,Como,10171,AEK Athens,8563,Yellow cards,2,3
+6106412,2026-11-24T20:00:00.000Z,5,Champions League,Como,10171,AEK Athens,8563,Corners,2,1
+6106414,2026-10-13T16:45:00.000Z,2,Champions League,Lens,8588,Sporting CP,9768,Ball possession,56,44
+6106414,2026-10-13T16:45:00.000Z,2,Champions League,Lens,8588,Sporting CP,9768,Expected goals (xG),1.52,1.67
+6106414,2026-10-13T16:45:00.000Z,2,Champions League,Lens,8588,Sporting CP,9768,Total shots,21,11
+6106414,2026-10-13T16:45:00.000Z,2,Champions League,Lens,8588,Sporting CP,9768,Shots on target,6,5
+6106414,2026-10-13T16:45:00.000Z,2,Champions League,Lens,8588,Sporting CP,9768,Touches in opposition box,30,26
+6106414,2026-10-13T16:45:00.000Z,2,Champions League,Lens,8588,Sporting CP,9768,Big chances,1,3
+6106414,2026-10-13T16:45:00.000Z,2,Champions League,Lens,8588,Sporting CP,9768,Big chances missed,1,1
+6106414,2026-10-13T16:45:00.000Z,2,Champions League,Lens,8588,Sporting CP,9768,Accurate passes,481 (88%),366 (85%)
+6106414,2026-10-13T16:45:00.000Z,2,Champions League,Lens,8588,Sporting CP,9768,Yellow cards,2,0
+6106414,2026-10-13T16:45:00.000Z,2,Champions League,Lens,8588,Sporting CP,9768,Corners,6,3
+6106416,2026-11-04T20:00:00.000Z,4,Champions League,Lens,8588,Como,10171,Ball possession,43,57
+6106416,2026-11-04T20:00:00.000Z,4,Champions League,Lens,8588,Como,10171,Expected goals (xG),0.98,4.18
+6106416,2026-11-04T20:00:00.000Z,4,Champions League,Lens,8588,Como,10171,Total shots,11,18
+6106416,2026-11-04T20:00:00.000Z,4,Champions League,Lens,8588,Como,10171,Shots on target,3,12
+6106416,2026-11-04T20:00:00.000Z,4,Champions League,Lens,8588,Como,10171,Touches in opposition box,10,31
+6106416,2026-11-04T20:00:00.000Z,4,Champions League,Lens,8588,Como,10171,Big chances,1,9
+6106416,2026-11-04T20:00:00.000Z,4,Champions League,Lens,8588,Como,10171,Big chances missed,1,3
+6106416,2026-11-04T20:00:00.000Z,4,Champions League,Lens,8588,Como,10171,Accurate passes,409 (87%),588 (91%)
+6106416,2026-11-04T20:00:00.000Z,4,Champions League,Lens,8588,Como,10171,Yellow cards,2,0
+6106416,2026-11-04T20:00:00.000Z,4,Champions League,Lens,8588,Como,10171,Corners,5,5
+6106417,2026-10-13T19:00:00.000Z,2,Champions League,Viking,8478,Bayern München,9823,Ball possession,34,66
+6106417,2026-10-13T19:00:00.000Z,2,Champions League,Viking,8478,Bayern München,9823,Expected goals (xG),0.72,3.29
+6106417,2026-10-13T19:00:00.000Z,2,Champions League,Viking,8478,Bayern München,9823,Total shots,8,25
+6106417,2026-10-13T19:00:00.000Z,2,Champions League,Viking,8478,Bayern München,9823,Shots on target,5,8
+6106417,2026-10-13T19:00:00.000Z,2,Champions League,Viking,8478,Bayern München,9823,Touches in opposition box,14,51
+6106417,2026-10-13T19:00:00.000Z,2,Champions League,Viking,8478,Bayern München,9823,Big chances,1,3
+6106417,2026-10-13T19:00:00.000Z,2,Champions League,Viking,8478,Bayern München,9823,Big chances missed,0,1
+6106417,2026-10-13T19:00:00.000Z,2,Champions League,Viking,8478,Bayern München,9823,Accurate passes,210 (74%),498 (88%)
+6106417,2026-10-13T19:00:00.000Z,2,Champions League,Viking,8478,Bayern München,9823,Yellow cards,2,2
+6106417,2026-10-13T19:00:00.000Z,2,Champions League,Viking,8478,Bayern München,9823,Corners,7,15
+6106420,2026-11-04T20:00:00.000Z,4,Champions League,Viking,8478,Sabah FK,951893,Ball possession,50,50
+6106420,2026-11-04T20:00:00.000Z,4,Champions League,Viking,8478,Sabah FK,951893,Expected goals (xG),2.59,1.59
+6106420,2026-11-04T20:00:00.000Z,4,Champions League,Viking,8478,Sabah FK,951893,Total shots,21,16
+6106420,2026-11-04T20:00:00.000Z,4,Champions League,Viking,8478,Sabah FK,951893,Shots on target,8,4
+6106420,2026-11-04T20:00:00.000Z,4,Champions League,Viking,8478,Sabah FK,951893,Touches in opposition box,41,14
+6106420,2026-11-04T20:00:00.000Z,4,Champions League,Viking,8478,Sabah FK,951893,Big chances,4,1
+6106420,2026-11-04T20:00:00.000Z,4,Champions League,Viking,8478,Sabah FK,951893,Big chances missed,2,0
+6106420,2026-11-04T20:00:00.000Z,4,Champions League,Viking,8478,Sabah FK,951893,Accurate passes,372 (81%),370 (80%)
+6106420,2026-11-04T20:00:00.000Z,4,Champions League,Viking,8478,Sabah FK,951893,Yellow cards,2,2
+6106420,2026-11-04T20:00:00.000Z,4,Champions League,Viking,8478,Sabah FK,951893,Corners,10,6
+6106421,2026-11-25T17:45:00.000Z,5,Champions League,Sabah FK,951893,Barcelona,8634,Ball possession,29,71
+6106421,2026-11-25T17:45:00.000Z,5,Champions League,Sabah FK,951893,Barcelona,8634,Expected goals (xG),1.14,4.13
+6106421,2026-11-25T17:45:00.000Z,5,Champions League,Sabah FK,951893,Barcelona,8634,Total shots,8,25
+6106421,2026-11-25T17:45:00.000Z,5,Champions League,Sabah FK,951893,Barcelona,8634,Shots on target,3,14
+6106421,2026-11-25T17:45:00.000Z,5,Champions League,Sabah FK,951893,Barcelona,8634,Touches in opposition box,18,42
+6106421,2026-11-25T17:45:00.000Z,5,Champions League,Sabah FK,951893,Barcelona,8634,Big chances,3,9
+6106421,2026-11-25T17:45:00.000Z,5,Champions League,Sabah FK,951893,Barcelona,8634,Big chances missed,2,5
+6106421,2026-11-25T17:45:00.000Z,5,Champions League,Sabah FK,951893,Barcelona,8634,Accurate passes,215 (80%),634 (93%)
+6106421,2026-11-25T17:45:00.000Z,5,Champions League,Sabah FK,951893,Barcelona,8634,Yellow cards,1,0
+6106421,2026-11-25T17:45:00.000Z,5,Champions League,Sabah FK,951893,Barcelona,8634,Corners,4,6
+6106422,2026-10-20T16:45:00.000Z,3,Champions League,Sabah FK,951893,Borussia Dortmund,9789,Ball possession,45,55
+6106422,2026-10-20T16:45:00.000Z,3,Champions League,Sabah FK,951893,Borussia Dortmund,9789,Expected goals (xG),1.49,3.73
+6106422,2026-10-20T16:45:00.000Z,3,Champions League,Sabah FK,951893,Borussia Dortmund,9789,Total shots,13,22
+6106422,2026-10-20T16:45:00.000Z,3,Champions League,Sabah FK,951893,Borussia Dortmund,9789,Shots on target,4,9
+6106422,2026-10-20T16:45:00.000Z,3,Champions League,Sabah FK,951893,Borussia Dortmund,9789,Touches in opposition box,24,38
+6106422,2026-10-20T16:45:00.000Z,3,Champions League,Sabah FK,951893,Borussia Dortmund,9789,Big chances,3,7
+6106422,2026-10-20T16:45:00.000Z,3,Champions League,Sabah FK,951893,Borussia Dortmund,9789,Big chances missed,2,5
+6106422,2026-10-20T16:45:00.000Z,3,Champions League,Sabah FK,951893,Borussia Dortmund,9789,Accurate passes,332 (81%),416 (83%)
+6106422,2026-10-20T16:45:00.000Z,3,Champions League,Sabah FK,951893,Borussia Dortmund,9789,Yellow cards,4,0
+6106422,2026-10-20T16:45:00.000Z,3,Champions League,Sabah FK,951893,Borussia Dortmund,9789,Corners,4,9
+6106424,2026-10-13T16:45:00.000Z,2,Champions League,Sabah FK,951893,Slavia Prague,7787,Ball possession,45,55
+6106424,2026-10-13T16:45:00.000Z,2,Champions League,Sabah FK,951893,Slavia Prague,7787,Expected goals (xG),1.35,2.14
+6106424,2026-10-13T16:45:00.000Z,2,Champions League,Sabah FK,951893,Slavia Prague,7787,Total shots,13,18
+6106424,2026-10-13T16:45:00.000Z,2,Champions League,Sabah FK,951893,Slavia Prague,7787,Shots on target,6,8
+6106424,2026-10-13T16:45:00.000Z,2,Champions League,Sabah FK,951893,Slavia Prague,7787,Touches in opposition box,16,34
+6106424,2026-10-13T16:45:00.000Z,2,Champions League,Sabah FK,951893,Slavia Prague,7787,Big chances,1,5
+6106424,2026-10-13T16:45:00.000Z,2,Champions League,Sabah FK,951893,Slavia Prague,7787,Big chances missed,0,5
+6106424,2026-10-13T16:45:00.000Z,2,Champions League,Sabah FK,951893,Slavia Prague,7787,Accurate passes,252 (74%),315 (78%)
+6106424,2026-10-13T16:45:00.000Z,2,Champions League,Sabah FK,951893,Slavia Prague,7787,Yellow cards,3,2
+6106424,2026-10-13T16:45:00.000Z,2,Champions League,Sabah FK,951893,Slavia Prague,7787,Corners,3,6

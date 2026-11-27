@@ -1,0 +1,451 @@
+match_id,match_date,match_round,league_name,home_team,home_team_id,away_team,away_team_id,stat,home,away
+6112242,2026-11-05T20:00:00.000Z,4,Europa League,Bayer Leverkusen,8178,Marseille,8592,Tackles,15,16
+6112242,2026-11-05T20:00:00.000Z,4,Europa League,Bayer Leverkusen,8178,Marseille,8592,Interceptions,3,10
+6112242,2026-11-05T20:00:00.000Z,4,Europa League,Bayer Leverkusen,8178,Marseille,8592,Blocks,2,2
+6112242,2026-11-05T20:00:00.000Z,4,Europa League,Bayer Leverkusen,8178,Marseille,8592,Clearances,5,29
+6112242,2026-11-05T20:00:00.000Z,4,Europa League,Bayer Leverkusen,8178,Marseille,8592,Keeper saves,1,3
+6112244,2026-09-16T19:00:00.000Z,1,Europa League,Bayer Leverkusen,8178,NK Celje,4622,Tackles,16,14
+6112244,2026-09-16T19:00:00.000Z,1,Europa League,Bayer Leverkusen,8178,NK Celje,4622,Interceptions,8,17
+6112244,2026-09-16T19:00:00.000Z,1,Europa League,Bayer Leverkusen,8178,NK Celje,4622,Blocks,1,4
+6112244,2026-09-16T19:00:00.000Z,1,Europa League,Bayer Leverkusen,8178,NK Celje,4622,Clearances,11,33
+6112244,2026-09-16T19:00:00.000Z,1,Europa League,Bayer Leverkusen,8178,NK Celje,4622,Keeper saves,3,7
+6112247,2026-10-15T19:00:00.000Z,2,Europa League,Benfica,9772,Celtic,9925,Tackles,15,14
+6112247,2026-10-15T19:00:00.000Z,2,Europa League,Benfica,9772,Celtic,9925,Interceptions,11,7
+6112247,2026-10-15T19:00:00.000Z,2,Europa League,Benfica,9772,Celtic,9925,Blocks,2,7
+6112247,2026-10-15T19:00:00.000Z,2,Europa League,Benfica,9772,Celtic,9925,Clearances,13,18
+6112247,2026-10-15T19:00:00.000Z,2,Europa League,Benfica,9772,Celtic,9925,Keeper saves,6,3
+6112248,2026-11-05T20:00:00.000Z,4,Europa League,Benfica,9772,Lech Poznań,2182,Tackles,10,11
+6112248,2026-11-05T20:00:00.000Z,4,Europa League,Benfica,9772,Lech Poznań,2182,Interceptions,6,10
+6112248,2026-11-05T20:00:00.000Z,4,Europa League,Benfica,9772,Lech Poznań,2182,Blocks,0,4
+6112248,2026-11-05T20:00:00.000Z,4,Europa League,Benfica,9772,Lech Poznań,2182,Clearances,20,24
+6112248,2026-11-05T20:00:00.000Z,4,Europa League,Benfica,9772,Lech Poznań,2182,Keeper saves,4,9
+6112251,2026-10-22T16:45:00.000Z,3,Europa League,Juventus,9885,Rennes,9851,Tackles,16,12
+6112251,2026-10-22T16:45:00.000Z,3,Europa League,Juventus,9885,Rennes,9851,Interceptions,9,12
+6112251,2026-10-22T16:45:00.000Z,3,Europa League,Juventus,9885,Rennes,9851,Blocks,3,5
+6112251,2026-10-22T16:45:00.000Z,3,Europa League,Juventus,9885,Rennes,9851,Clearances,17,30
+6112251,2026-10-22T16:45:00.000Z,3,Europa League,Juventus,9885,Rennes,9851,Keeper saves,3,2
+6112252,2026-11-26T20:00:00.000Z,5,Europa League,Juventus,9885,Omonia Nicosia,8044,Tackles,11,10
+6112252,2026-11-26T20:00:00.000Z,5,Europa League,Juventus,9885,Omonia Nicosia,8044,Interceptions,7,7
+6112252,2026-11-26T20:00:00.000Z,5,Europa League,Juventus,9885,Omonia Nicosia,8044,Blocks,3,5
+6112252,2026-11-26T20:00:00.000Z,5,Europa League,Juventus,9885,Omonia Nicosia,8044,Clearances,11,26
+6112252,2026-11-26T20:00:00.000Z,5,Europa League,Juventus,9885,Omonia Nicosia,8044,Keeper saves,4,5
+6112253,2026-09-17T19:00:00.000Z,1,Europa League,Juventus,9885,NEC Nijmegen,8464,Tackles,21,15
+6112253,2026-09-17T19:00:00.000Z,1,Europa League,Juventus,9885,NEC Nijmegen,8464,Interceptions,8,5
+6112253,2026-09-17T19:00:00.000Z,1,Europa League,Juventus,9885,NEC Nijmegen,8464,Blocks,1,2
+6112253,2026-09-17T19:00:00.000Z,1,Europa League,Juventus,9885,NEC Nijmegen,8464,Clearances,11,10
+6112253,2026-09-17T19:00:00.000Z,1,Europa League,Juventus,9885,NEC Nijmegen,8464,Keeper saves,3,2
+6112254,2026-09-16T19:00:00.000Z,1,Europa League,Milan,8564,Benfica,9772,Tackles,9,23
+6112254,2026-09-16T19:00:00.000Z,1,Europa League,Milan,8564,Benfica,9772,Interceptions,4,9
+6112254,2026-09-16T19:00:00.000Z,1,Europa League,Milan,8564,Benfica,9772,Blocks,4,3
+6112254,2026-09-16T19:00:00.000Z,1,Europa League,Milan,8564,Benfica,9772,Clearances,6,27
+6112254,2026-09-16T19:00:00.000Z,1,Europa League,Milan,8564,Benfica,9772,Keeper saves,2,4
+6112255,2026-11-05T17:45:00.000Z,4,Europa League,Milan,8564,Ferencváros,8222,Tackles,12,19
+6112255,2026-11-05T17:45:00.000Z,4,Europa League,Milan,8564,Ferencváros,8222,Interceptions,10,13
+6112255,2026-11-05T17:45:00.000Z,4,Europa League,Milan,8564,Ferencváros,8222,Blocks,1,4
+6112255,2026-11-05T17:45:00.000Z,4,Europa League,Milan,8564,Ferencváros,8222,Clearances,24,41
+6112255,2026-11-05T17:45:00.000Z,4,Europa League,Milan,8564,Ferencváros,8222,Keeper saves,6,2
+6112260,2026-10-15T16:45:00.000Z,2,Europa League,Lyon,9748,Crystal Palace,9826,Tackles,9,14
+6112260,2026-10-15T16:45:00.000Z,2,Europa League,Lyon,9748,Crystal Palace,9826,Interceptions,15,8
+6112260,2026-10-15T16:45:00.000Z,2,Europa League,Lyon,9748,Crystal Palace,9826,Blocks,4,4
+6112260,2026-10-15T16:45:00.000Z,2,Europa League,Lyon,9748,Crystal Palace,9826,Clearances,20,13
+6112260,2026-10-15T16:45:00.000Z,2,Europa League,Lyon,9748,Crystal Palace,9826,Keeper saves,2,1
+6112261,2026-11-26T20:00:00.000Z,5,Europa League,Lyon,9748,Lillestrøm,8476,Tackles,15,17
+6112261,2026-11-26T20:00:00.000Z,5,Europa League,Lyon,9748,Lillestrøm,8476,Interceptions,7,6
+6112261,2026-11-26T20:00:00.000Z,5,Europa League,Lyon,9748,Lillestrøm,8476,Blocks,3,7
+6112261,2026-11-26T20:00:00.000Z,5,Europa League,Lyon,9748,Lillestrøm,8476,Clearances,22,26
+6112261,2026-11-26T20:00:00.000Z,5,Europa League,Lyon,9748,Lillestrøm,8476,Keeper saves,1,7
+6112262,2026-11-05T20:00:00.000Z,4,Europa League,AZ Alkmaar,10229,Juventus,9885,Tackles,19,16
+6112262,2026-11-05T20:00:00.000Z,4,Europa League,AZ Alkmaar,10229,Juventus,9885,Interceptions,10,10
+6112262,2026-11-05T20:00:00.000Z,4,Europa League,AZ Alkmaar,10229,Juventus,9885,Blocks,4,10
+6112262,2026-11-05T20:00:00.000Z,4,Europa League,AZ Alkmaar,10229,Juventus,9885,Clearances,17,23
+6112262,2026-11-05T20:00:00.000Z,4,Europa League,AZ Alkmaar,10229,Juventus,9885,Keeper saves,0,2
+6112265,2026-10-15T16:45:00.000Z,2,Europa League,AZ Alkmaar,10229,Hapoel Beer Sheva,9754,Tackles,24,20
+6112265,2026-10-15T16:45:00.000Z,2,Europa League,AZ Alkmaar,10229,Hapoel Beer Sheva,9754,Interceptions,9,13
+6112265,2026-10-15T16:45:00.000Z,2,Europa League,AZ Alkmaar,10229,Hapoel Beer Sheva,9754,Blocks,1,6
+6112265,2026-10-15T16:45:00.000Z,2,Europa League,AZ Alkmaar,10229,Hapoel Beer Sheva,9754,Clearances,12,18
+6112265,2026-10-15T16:45:00.000Z,2,Europa League,AZ Alkmaar,10229,Hapoel Beer Sheva,9754,Keeper saves,3,5
+6112266,2026-11-26T17:45:00.000Z,5,Europa League,Olympiacos,8638,Milan,8564,Tackles,21,8
+6112266,2026-11-26T17:45:00.000Z,5,Europa League,Olympiacos,8638,Milan,8564,Interceptions,16,8
+6112266,2026-11-26T17:45:00.000Z,5,Europa League,Olympiacos,8638,Milan,8564,Blocks,1,5
+6112266,2026-11-26T17:45:00.000Z,5,Europa League,Olympiacos,8638,Milan,8564,Clearances,16,29
+6112266,2026-11-26T17:45:00.000Z,5,Europa League,Olympiacos,8638,Milan,8564,Keeper saves,1,4
+6112267,2026-10-22T19:00:00.000Z,3,Europa League,Olympiacos,8638,Sparta Prague,10247,Tackles,18,19
+6112267,2026-10-22T19:00:00.000Z,3,Europa League,Olympiacos,8638,Sparta Prague,10247,Interceptions,17,5
+6112267,2026-10-22T19:00:00.000Z,3,Europa League,Olympiacos,8638,Sparta Prague,10247,Blocks,7,8
+6112267,2026-10-22T19:00:00.000Z,3,Europa League,Olympiacos,8638,Sparta Prague,10247,Clearances,19,29
+6112267,2026-10-22T19:00:00.000Z,3,Europa League,Olympiacos,8638,Sparta Prague,10247,Keeper saves,1,2
+6112268,2026-09-16T19:00:00.000Z,1,Europa League,Olympiacos,8638,Jagiellonia Białystok,1957,Tackles,13,20
+6112268,2026-09-16T19:00:00.000Z,1,Europa League,Olympiacos,8638,Jagiellonia Białystok,1957,Interceptions,12,10
+6112268,2026-09-16T19:00:00.000Z,1,Europa League,Olympiacos,8638,Jagiellonia Białystok,1957,Blocks,0,9
+6112268,2026-09-16T19:00:00.000Z,1,Europa League,Olympiacos,8638,Jagiellonia Białystok,1957,Clearances,13,50
+6112268,2026-09-16T19:00:00.000Z,1,Europa League,Olympiacos,8638,Jagiellonia Białystok,1957,Keeper saves,2,4
+6112270,2026-11-05T17:45:00.000Z,4,Europa League,Real Sociedad,8560,Lyon,9748,Tackles,16,10
+6112270,2026-11-05T17:45:00.000Z,4,Europa League,Real Sociedad,8560,Lyon,9748,Interceptions,12,10
+6112270,2026-11-05T17:45:00.000Z,4,Europa League,Real Sociedad,8560,Lyon,9748,Blocks,6,2
+6112270,2026-11-05T17:45:00.000Z,4,Europa League,Real Sociedad,8560,Lyon,9748,Clearances,23,18
+6112270,2026-11-05T17:45:00.000Z,4,Europa League,Real Sociedad,8560,Lyon,9748,Keeper saves,3,3
+6112272,2026-09-17T19:00:00.000Z,1,Europa League,Real Sociedad,8560,AFC Bournemouth,8678,Tackles,16,17
+6112272,2026-09-17T19:00:00.000Z,1,Europa League,Real Sociedad,8560,AFC Bournemouth,8678,Interceptions,7,9
+6112272,2026-09-17T19:00:00.000Z,1,Europa League,Real Sociedad,8560,AFC Bournemouth,8678,Blocks,2,4
+6112272,2026-09-17T19:00:00.000Z,1,Europa League,Real Sociedad,8560,AFC Bournemouth,8678,Clearances,13,30
+6112272,2026-09-17T19:00:00.000Z,1,Europa League,Real Sociedad,8560,AFC Bournemouth,8678,Keeper saves,1,4
+6112274,2026-10-15T19:00:00.000Z,2,Europa League,Marseille,8592,Olympiacos,8638,Tackles,15,12
+6112274,2026-10-15T19:00:00.000Z,2,Europa League,Marseille,8592,Olympiacos,8638,Interceptions,10,10
+6112274,2026-10-15T19:00:00.000Z,2,Europa League,Marseille,8592,Olympiacos,8638,Blocks,4,4
+6112274,2026-10-15T19:00:00.000Z,2,Europa League,Marseille,8592,Olympiacos,8638,Clearances,17,33
+6112274,2026-10-15T19:00:00.000Z,2,Europa League,Marseille,8592,Olympiacos,8638,Keeper saves,3,5
+6112277,2026-11-26T17:45:00.000Z,5,Europa League,Marseille,8592,Levski Sofia,8632,Tackles,15,21
+6112277,2026-11-26T17:45:00.000Z,5,Europa League,Marseille,8592,Levski Sofia,8632,Interceptions,9,8
+6112277,2026-11-26T17:45:00.000Z,5,Europa League,Marseille,8592,Levski Sofia,8632,Blocks,1,2
+6112277,2026-11-26T17:45:00.000Z,5,Europa League,Marseille,8592,Levski Sofia,8632,Clearances,9,17
+6112277,2026-11-26T17:45:00.000Z,5,Europa League,Marseille,8592,Levski Sofia,8632,Keeper saves,1,4
+6112279,2026-10-15T19:00:00.000Z,2,Europa League,Ferencváros,8222,Viktoria Plzeň,6033,Tackles,18,14
+6112279,2026-10-15T19:00:00.000Z,2,Europa League,Ferencváros,8222,Viktoria Plzeň,6033,Interceptions,6,8
+6112279,2026-10-15T19:00:00.000Z,2,Europa League,Ferencváros,8222,Viktoria Plzeň,6033,Blocks,4,3
+6112279,2026-10-15T19:00:00.000Z,2,Europa League,Ferencváros,8222,Viktoria Plzeň,6033,Clearances,15,37
+6112279,2026-10-15T19:00:00.000Z,2,Europa League,Ferencváros,8222,Viktoria Plzeň,6033,Keeper saves,6,4
+6112280,2026-11-26T20:00:00.000Z,5,Europa League,Ferencváros,8222,NK Celje,4622,Tackles,11,12
+6112280,2026-11-26T20:00:00.000Z,5,Europa League,Ferencváros,8222,NK Celje,4622,Interceptions,7,11
+6112280,2026-11-26T20:00:00.000Z,5,Europa League,Ferencváros,8222,NK Celje,4622,Blocks,2,8
+6112280,2026-11-26T20:00:00.000Z,5,Europa League,Ferencváros,8222,NK Celje,4622,Clearances,11,39
+6112280,2026-11-26T20:00:00.000Z,5,Europa League,Ferencváros,8222,NK Celje,4622,Keeper saves,2,6
+6112281,2026-10-22T16:45:00.000Z,3,Europa League,Ferencváros,8222,Torreense,212820,Tackles,9,12
+6112281,2026-10-22T16:45:00.000Z,3,Europa League,Ferencváros,8222,Torreense,212820,Interceptions,16,10
+6112281,2026-10-22T16:45:00.000Z,3,Europa League,Ferencváros,8222,Torreense,212820,Blocks,1,2
+6112281,2026-10-22T16:45:00.000Z,3,Europa League,Ferencváros,8222,Torreense,212820,Clearances,16,34
+6112281,2026-10-22T16:45:00.000Z,3,Europa League,Ferencváros,8222,Torreense,212820,Keeper saves,3,2
+6112282,2026-11-26T17:45:00.000Z,5,Europa League,Viktoria Plzeň,6033,Benfica,9772,Tackles,14,22
+6112282,2026-11-26T17:45:00.000Z,5,Europa League,Viktoria Plzeň,6033,Benfica,9772,Interceptions,20,5
+6112282,2026-11-26T17:45:00.000Z,5,Europa League,Viktoria Plzeň,6033,Benfica,9772,Blocks,6,1
+6112282,2026-11-26T17:45:00.000Z,5,Europa League,Viktoria Plzeň,6033,Benfica,9772,Clearances,32,8
+6112282,2026-11-26T17:45:00.000Z,5,Europa League,Viktoria Plzeň,6033,Benfica,9772,Keeper saves,2,7
+6112283,2026-09-17T19:00:00.000Z,1,Europa League,Viktoria Plzeň,6033,Union St.Gilloise,7978,Tackles,12,23
+6112283,2026-09-17T19:00:00.000Z,1,Europa League,Viktoria Plzeň,6033,Union St.Gilloise,7978,Interceptions,11,11
+6112283,2026-09-17T19:00:00.000Z,1,Europa League,Viktoria Plzeň,6033,Union St.Gilloise,7978,Blocks,3,5
+6112283,2026-09-17T19:00:00.000Z,1,Europa League,Viktoria Plzeň,6033,Union St.Gilloise,7978,Clearances,23,43
+6112283,2026-09-17T19:00:00.000Z,1,Europa League,Viktoria Plzeň,6033,Union St.Gilloise,7978,Keeper saves,10,4
+6112285,2026-10-22T19:00:00.000Z,3,Europa League,Viktoria Plzeň,6033,Levski Sofia,8632,Tackles,20,16
+6112285,2026-10-22T19:00:00.000Z,3,Europa League,Viktoria Plzeň,6033,Levski Sofia,8632,Interceptions,8,9
+6112285,2026-10-22T19:00:00.000Z,3,Europa League,Viktoria Plzeň,6033,Levski Sofia,8632,Blocks,2,5
+6112285,2026-10-22T19:00:00.000Z,3,Europa League,Viktoria Plzeň,6033,Levski Sofia,8632,Clearances,11,25
+6112285,2026-10-22T19:00:00.000Z,3,Europa League,Viktoria Plzeň,6033,Levski Sofia,8632,Keeper saves,1,1
+6112286,2026-10-15T16:45:00.000Z,2,Europa League,Union St.Gilloise,7978,Real Sociedad,8560,Tackles,27,12
+6112286,2026-10-15T16:45:00.000Z,2,Europa League,Union St.Gilloise,7978,Real Sociedad,8560,Interceptions,10,10
+6112286,2026-10-15T16:45:00.000Z,2,Europa League,Union St.Gilloise,7978,Real Sociedad,8560,Blocks,1,5
+6112286,2026-10-15T16:45:00.000Z,2,Europa League,Union St.Gilloise,7978,Real Sociedad,8560,Clearances,27,30
+6112286,2026-10-15T16:45:00.000Z,2,Europa League,Union St.Gilloise,7978,Real Sociedad,8560,Keeper saves,1,4
+6112288,2026-11-26T17:45:00.000Z,5,Europa League,Union St.Gilloise,7978,Lech Poznań,2182,Tackles,21,18
+6112288,2026-11-26T17:45:00.000Z,5,Europa League,Union St.Gilloise,7978,Lech Poznań,2182,Interceptions,8,9
+6112288,2026-11-26T17:45:00.000Z,5,Europa League,Union St.Gilloise,7978,Lech Poznań,2182,Blocks,1,4
+6112288,2026-11-26T17:45:00.000Z,5,Europa League,Union St.Gilloise,7978,Lech Poznań,2182,Clearances,29,52
+6112288,2026-11-26T17:45:00.000Z,5,Europa League,Union St.Gilloise,7978,Lech Poznań,2182,Keeper saves,0,8
+6112289,2026-10-22T16:45:00.000Z,3,Europa League,Union St.Gilloise,7978,Hapoel Beer Sheva,9754,Tackles,23,29
+6112289,2026-10-22T16:45:00.000Z,3,Europa League,Union St.Gilloise,7978,Hapoel Beer Sheva,9754,Interceptions,19,10
+6112289,2026-10-22T16:45:00.000Z,3,Europa League,Union St.Gilloise,7978,Hapoel Beer Sheva,9754,Blocks,1,4
+6112289,2026-10-22T16:45:00.000Z,3,Europa League,Union St.Gilloise,7978,Hapoel Beer Sheva,9754,Clearances,10,49
+6112289,2026-10-22T16:45:00.000Z,3,Europa League,Union St.Gilloise,7978,Hapoel Beer Sheva,9754,Keeper saves,4,11
+6112290,2026-11-26T17:45:00.000Z,5,Europa League,Dinamo Zagreb,10156,Bayer Leverkusen,8178,Tackles,25,17
+6112290,2026-11-26T17:45:00.000Z,5,Europa League,Dinamo Zagreb,10156,Bayer Leverkusen,8178,Interceptions,21,3
+6112290,2026-11-26T17:45:00.000Z,5,Europa League,Dinamo Zagreb,10156,Bayer Leverkusen,8178,Blocks,4,5
+6112290,2026-11-26T17:45:00.000Z,5,Europa League,Dinamo Zagreb,10156,Bayer Leverkusen,8178,Clearances,27,25
+6112290,2026-11-26T17:45:00.000Z,5,Europa League,Dinamo Zagreb,10156,Bayer Leverkusen,8178,Keeper saves,0,3
+6112291,2026-10-15T19:00:00.000Z,2,Europa League,Dinamo Zagreb,10156,Anderlecht,8635,Tackles,18,16
+6112291,2026-10-15T19:00:00.000Z,2,Europa League,Dinamo Zagreb,10156,Anderlecht,8635,Interceptions,5,12
+6112291,2026-10-15T19:00:00.000Z,2,Europa League,Dinamo Zagreb,10156,Anderlecht,8635,Blocks,0,1
+6112291,2026-10-15T19:00:00.000Z,2,Europa League,Dinamo Zagreb,10156,Anderlecht,8635,Clearances,19,12
+6112291,2026-10-15T19:00:00.000Z,2,Europa League,Dinamo Zagreb,10156,Anderlecht,8635,Keeper saves,6,2
+6112293,2026-10-22T16:45:00.000Z,3,Europa League,Dinamo Zagreb,10156,NEC Nijmegen,8464,Tackles,15,25
+6112293,2026-10-22T16:45:00.000Z,3,Europa League,Dinamo Zagreb,10156,NEC Nijmegen,8464,Interceptions,4,9
+6112293,2026-10-22T16:45:00.000Z,3,Europa League,Dinamo Zagreb,10156,NEC Nijmegen,8464,Blocks,5,3
+6112293,2026-10-22T16:45:00.000Z,3,Europa League,Dinamo Zagreb,10156,NEC Nijmegen,8464,Clearances,29,31
+6112293,2026-10-22T16:45:00.000Z,3,Europa League,Dinamo Zagreb,10156,NEC Nijmegen,8464,Keeper saves,1,7
+6112294,2026-10-15T16:45:00.000Z,2,Europa League,Salzburg,10013,Milan,8564,Tackles,17,25
+6112294,2026-10-15T16:45:00.000Z,2,Europa League,Salzburg,10013,Milan,8564,Interceptions,9,17
+6112294,2026-10-15T16:45:00.000Z,2,Europa League,Salzburg,10013,Milan,8564,Blocks,1,4
+6112294,2026-10-15T16:45:00.000Z,2,Europa League,Salzburg,10013,Milan,8564,Clearances,2,16
+6112294,2026-10-15T16:45:00.000Z,2,Europa League,Salzburg,10013,Milan,8564,Keeper saves,5,2
+6112297,2026-11-26T17:45:00.000Z,5,Europa League,Salzburg,10013,Ararat Armenia,866109,Tackles,18,22
+6112297,2026-11-26T17:45:00.000Z,5,Europa League,Salzburg,10013,Ararat Armenia,866109,Interceptions,10,17
+6112297,2026-11-26T17:45:00.000Z,5,Europa League,Salzburg,10013,Ararat Armenia,866109,Blocks,4,4
+6112297,2026-11-26T17:45:00.000Z,5,Europa League,Salzburg,10013,Ararat Armenia,866109,Clearances,12,30
+6112297,2026-11-26T17:45:00.000Z,5,Europa League,Salzburg,10013,Ararat Armenia,866109,Keeper saves,1,7
+6112299,2026-09-17T19:00:00.000Z,1,Europa League,Celtic,9925,Ferencváros,8222,Tackles,18,9
+6112299,2026-09-17T19:00:00.000Z,1,Europa League,Celtic,9925,Ferencváros,8222,Interceptions,11,13
+6112299,2026-09-17T19:00:00.000Z,1,Europa League,Celtic,9925,Ferencváros,8222,Blocks,3,8
+6112299,2026-09-17T19:00:00.000Z,1,Europa League,Celtic,9925,Ferencváros,8222,Clearances,17,40
+6112299,2026-09-17T19:00:00.000Z,1,Europa League,Celtic,9925,Ferencváros,8222,Keeper saves,3,3
+6112300,2026-10-22T19:00:00.000Z,3,Europa League,Celtic,9925,Celta Vigo,9910,Tackles,18,9
+6112300,2026-10-22T19:00:00.000Z,3,Europa League,Celtic,9925,Celta Vigo,9910,Interceptions,13,14
+6112300,2026-10-22T19:00:00.000Z,3,Europa League,Celtic,9925,Celta Vigo,9910,Blocks,11,1
+6112300,2026-10-22T19:00:00.000Z,3,Europa League,Celtic,9925,Celta Vigo,9910,Clearances,21,16
+6112300,2026-10-22T19:00:00.000Z,3,Europa League,Celtic,9925,Celta Vigo,9910,Keeper saves,2,3
+6112301,2026-11-05T20:00:00.000Z,4,Europa League,Celtic,9925,Beşiktaş,10188,Tackles,31,14
+6112301,2026-11-05T20:00:00.000Z,4,Europa League,Celtic,9925,Beşiktaş,10188,Interceptions,17,13
+6112301,2026-11-05T20:00:00.000Z,4,Europa League,Celtic,9925,Beşiktaş,10188,Blocks,5,0
+6112301,2026-11-05T20:00:00.000Z,4,Europa League,Celtic,9925,Beşiktaş,10188,Clearances,35,13
+6112301,2026-11-05T20:00:00.000Z,4,Europa League,Celtic,9925,Beşiktaş,10188,Keeper saves,2,3
+6112302,2026-11-26T20:00:00.000Z,5,Europa League,Sparta Prague,10247,AZ Alkmaar,10229,Tackles,17,22
+6112302,2026-11-26T20:00:00.000Z,5,Europa League,Sparta Prague,10247,AZ Alkmaar,10229,Interceptions,5,11
+6112302,2026-11-26T20:00:00.000Z,5,Europa League,Sparta Prague,10247,AZ Alkmaar,10229,Blocks,6,2
+6112302,2026-11-26T20:00:00.000Z,5,Europa League,Sparta Prague,10247,AZ Alkmaar,10229,Clearances,14,21
+6112302,2026-11-26T20:00:00.000Z,5,Europa League,Sparta Prague,10247,AZ Alkmaar,10229,Keeper saves,2,3
+6112304,2026-11-05T17:45:00.000Z,4,Europa League,Sparta Prague,10247,AFC Bournemouth,8678,Tackles,15,22
+6112304,2026-11-05T17:45:00.000Z,4,Europa League,Sparta Prague,10247,AFC Bournemouth,8678,Interceptions,14,12
+6112304,2026-11-05T17:45:00.000Z,4,Europa League,Sparta Prague,10247,AFC Bournemouth,8678,Blocks,5,3
+6112304,2026-11-05T17:45:00.000Z,4,Europa League,Sparta Prague,10247,AFC Bournemouth,8678,Clearances,35,22
+6112304,2026-11-05T17:45:00.000Z,4,Europa League,Sparta Prague,10247,AFC Bournemouth,8678,Keeper saves,6,2
+6112305,2026-10-15T16:45:00.000Z,2,Europa League,Sparta Prague,10247,Lillestrøm,8476,Tackles,13,23
+6112305,2026-10-15T16:45:00.000Z,2,Europa League,Sparta Prague,10247,Lillestrøm,8476,Interceptions,10,11
+6112305,2026-10-15T16:45:00.000Z,2,Europa League,Sparta Prague,10247,Lillestrøm,8476,Blocks,1,4
+6112305,2026-10-15T16:45:00.000Z,2,Europa League,Sparta Prague,10247,Lillestrøm,8476,Clearances,11,28
+6112305,2026-10-15T16:45:00.000Z,2,Europa League,Sparta Prague,10247,Lillestrøm,8476,Keeper saves,1,6
+6112306,2026-11-04T15:30:00.000Z,4,Europa League,Rennes,9851,Olympiacos,8638,Tackles,14,25
+6112306,2026-11-04T15:30:00.000Z,4,Europa League,Rennes,9851,Olympiacos,8638,Interceptions,11,14
+6112306,2026-11-04T15:30:00.000Z,4,Europa League,Rennes,9851,Olympiacos,8638,Blocks,1,1
+6112306,2026-11-04T15:30:00.000Z,4,Europa League,Rennes,9851,Olympiacos,8638,Clearances,27,17
+6112306,2026-11-04T15:30:00.000Z,4,Europa League,Rennes,9851,Olympiacos,8638,Keeper saves,3,4
+6112309,2026-10-15T19:00:00.000Z,2,Europa League,Rennes,9851,OFI Crete,7753,Tackles,20,17
+6112309,2026-10-15T19:00:00.000Z,2,Europa League,Rennes,9851,OFI Crete,7753,Interceptions,17,11
+6112309,2026-10-15T19:00:00.000Z,2,Europa League,Rennes,9851,OFI Crete,7753,Blocks,0,6
+6112309,2026-10-15T19:00:00.000Z,2,Europa League,Rennes,9851,OFI Crete,7753,Clearances,28,45
+6112309,2026-10-15T19:00:00.000Z,2,Europa League,Rennes,9851,OFI Crete,7753,Keeper saves,0,7
+6112310,2026-09-16T19:00:00.000Z,1,Europa League,Anderlecht,8635,Lyon,9748,Tackles,17,18
+6112310,2026-09-16T19:00:00.000Z,1,Europa League,Anderlecht,8635,Lyon,9748,Interceptions,10,12
+6112310,2026-09-16T19:00:00.000Z,1,Europa League,Anderlecht,8635,Lyon,9748,Blocks,2,5
+6112310,2026-09-16T19:00:00.000Z,1,Europa League,Anderlecht,8635,Lyon,9748,Clearances,17,36
+6112310,2026-09-16T19:00:00.000Z,1,Europa League,Anderlecht,8635,Lyon,9748,Keeper saves,8,3
+6112311,2026-11-05T17:45:00.000Z,4,Europa League,Anderlecht,8635,Salzburg,10013,Tackles,11,22
+6112311,2026-11-05T17:45:00.000Z,4,Europa League,Anderlecht,8635,Salzburg,10013,Interceptions,3,14
+6112311,2026-11-05T17:45:00.000Z,4,Europa League,Anderlecht,8635,Salzburg,10013,Blocks,2,3
+6112311,2026-11-05T17:45:00.000Z,4,Europa League,Anderlecht,8635,Salzburg,10013,Clearances,23,15
+6112311,2026-11-05T17:45:00.000Z,4,Europa League,Anderlecht,8635,Salzburg,10013,Keeper saves,3,5
+6112314,2026-10-22T16:45:00.000Z,3,Europa League,Sturm Graz,10014,Marseille,8592,Tackles,12,19
+6112314,2026-10-22T16:45:00.000Z,3,Europa League,Sturm Graz,10014,Marseille,8592,Interceptions,7,13
+6112314,2026-10-22T16:45:00.000Z,3,Europa League,Sturm Graz,10014,Marseille,8592,Blocks,3,2
+6112314,2026-10-22T16:45:00.000Z,3,Europa League,Sturm Graz,10014,Marseille,8592,Clearances,30,21
+6112314,2026-10-22T16:45:00.000Z,3,Europa League,Sturm Graz,10014,Marseille,8592,Keeper saves,1,4
+6112315,2026-09-16T19:00:00.000Z,1,Europa League,Sturm Graz,10014,Rennes,9851,Tackles,23,17
+6112315,2026-09-16T19:00:00.000Z,1,Europa League,Sturm Graz,10014,Rennes,9851,Interceptions,9,8
+6112315,2026-09-16T19:00:00.000Z,1,Europa League,Sturm Graz,10014,Rennes,9851,Blocks,6,2
+6112315,2026-09-16T19:00:00.000Z,1,Europa League,Sturm Graz,10014,Rennes,9851,Clearances,29,38
+6112315,2026-09-16T19:00:00.000Z,1,Europa League,Sturm Graz,10014,Rennes,9851,Keeper saves,5,4
+6112316,2026-11-05T20:00:00.000Z,4,Europa League,Sturm Graz,10014,NK Celje,4622,Tackles,12,17
+6112316,2026-11-05T20:00:00.000Z,4,Europa League,Sturm Graz,10014,NK Celje,4622,Interceptions,7,15
+6112316,2026-11-05T20:00:00.000Z,4,Europa League,Sturm Graz,10014,NK Celje,4622,Blocks,0,13
+6112316,2026-11-05T20:00:00.000Z,4,Europa League,Sturm Graz,10014,NK Celje,4622,Clearances,2,54
+6112316,2026-11-05T20:00:00.000Z,4,Europa League,Sturm Graz,10014,NK Celje,4622,Keeper saves,4,5
+6112318,2026-10-15T16:45:00.000Z,2,Europa League,Lech Poznań,2182,Bayer Leverkusen,8178,Tackles,13,15
+6112318,2026-10-15T16:45:00.000Z,2,Europa League,Lech Poznań,2182,Bayer Leverkusen,8178,Interceptions,3,13
+6112318,2026-10-15T16:45:00.000Z,2,Europa League,Lech Poznań,2182,Bayer Leverkusen,8178,Blocks,3,3
+6112318,2026-10-15T16:45:00.000Z,2,Europa League,Lech Poznań,2182,Bayer Leverkusen,8178,Clearances,18,19
+6112318,2026-10-15T16:45:00.000Z,2,Europa League,Lech Poznań,2182,Bayer Leverkusen,8178,Keeper saves,7,3
+6112320,2026-10-22T16:45:00.000Z,3,Europa League,Lech Poznań,2182,Sunderland,8472,Tackles,9,11
+6112320,2026-10-22T16:45:00.000Z,3,Europa League,Lech Poznań,2182,Sunderland,8472,Interceptions,5,12
+6112320,2026-10-22T16:45:00.000Z,3,Europa League,Lech Poznań,2182,Sunderland,8472,Blocks,3,2
+6112320,2026-10-22T16:45:00.000Z,3,Europa League,Lech Poznań,2182,Sunderland,8472,Clearances,34,17
+6112320,2026-10-22T16:45:00.000Z,3,Europa League,Lech Poznań,2182,Sunderland,8472,Keeper saves,11,5
+6112322,2026-11-26T20:00:00.000Z,5,Europa League,Crystal Palace,9826,Real Sociedad,8560,Tackles,17,14
+6112322,2026-11-26T20:00:00.000Z,5,Europa League,Crystal Palace,9826,Real Sociedad,8560,Interceptions,15,7
+6112322,2026-11-26T20:00:00.000Z,5,Europa League,Crystal Palace,9826,Real Sociedad,8560,Blocks,4,0
+6112322,2026-11-26T20:00:00.000Z,5,Europa League,Crystal Palace,9826,Real Sociedad,8560,Clearances,28,26
+6112322,2026-11-26T20:00:00.000Z,5,Europa League,Crystal Palace,9826,Real Sociedad,8560,Keeper saves,6,1
+6112324,2026-09-17T19:00:00.000Z,1,Europa League,Crystal Palace,9826,Lech Poznań,2182,Tackles,20,11
+6112324,2026-09-17T19:00:00.000Z,1,Europa League,Crystal Palace,9826,Lech Poznań,2182,Interceptions,21,8
+6112324,2026-09-17T19:00:00.000Z,1,Europa League,Crystal Palace,9826,Lech Poznań,2182,Blocks,4,3
+6112324,2026-09-17T19:00:00.000Z,1,Europa League,Crystal Palace,9826,Lech Poznań,2182,Clearances,19,15
+6112324,2026-09-17T19:00:00.000Z,1,Europa League,Crystal Palace,9826,Lech Poznań,2182,Keeper saves,6,2
+6112325,2026-11-05T17:45:00.000Z,4,Europa League,Crystal Palace,9826,Hoffenheim,8226,Tackles,16,23
+6112325,2026-11-05T17:45:00.000Z,4,Europa League,Crystal Palace,9826,Hoffenheim,8226,Interceptions,9,12
+6112325,2026-11-05T17:45:00.000Z,4,Europa League,Crystal Palace,9826,Hoffenheim,8226,Blocks,4,3
+6112325,2026-11-05T17:45:00.000Z,4,Europa League,Crystal Palace,9826,Hoffenheim,8226,Clearances,32,41
+6112325,2026-11-05T17:45:00.000Z,4,Europa League,Crystal Palace,9826,Hoffenheim,8226,Keeper saves,4,4
+6112326,2026-10-22T19:00:00.000Z,3,Europa League,AFC Bournemouth,8678,Milan,8564,Tackles,20,16
+6112326,2026-10-22T19:00:00.000Z,3,Europa League,AFC Bournemouth,8678,Milan,8564,Interceptions,8,8
+6112326,2026-10-22T19:00:00.000Z,3,Europa League,AFC Bournemouth,8678,Milan,8564,Blocks,0,3
+6112326,2026-10-22T19:00:00.000Z,3,Europa League,AFC Bournemouth,8678,Milan,8564,Clearances,12,29
+6112326,2026-10-22T19:00:00.000Z,3,Europa League,AFC Bournemouth,8678,Milan,8564,Keeper saves,0,4
+6112328,2026-10-15T19:00:00.000Z,2,Europa League,AFC Bournemouth,8678,Sturm Graz,10014,Tackles,13,13
+6112328,2026-10-15T19:00:00.000Z,2,Europa League,AFC Bournemouth,8678,Sturm Graz,10014,Interceptions,6,6
+6112328,2026-10-15T19:00:00.000Z,2,Europa League,AFC Bournemouth,8678,Sturm Graz,10014,Blocks,0,6
+6112328,2026-10-15T19:00:00.000Z,2,Europa League,AFC Bournemouth,8678,Sturm Graz,10014,Clearances,22,31
+6112328,2026-10-15T19:00:00.000Z,2,Europa League,AFC Bournemouth,8678,Sturm Graz,10014,Keeper saves,1,3
+6112330,2026-09-16T19:00:00.000Z,1,Europa League,Sunderland,8472,AZ Alkmaar,10229,Tackles,16,11
+6112330,2026-09-16T19:00:00.000Z,1,Europa League,Sunderland,8472,AZ Alkmaar,10229,Interceptions,9,10
+6112330,2026-09-16T19:00:00.000Z,1,Europa League,Sunderland,8472,AZ Alkmaar,10229,Blocks,5,5
+6112330,2026-09-16T19:00:00.000Z,1,Europa League,Sunderland,8472,AZ Alkmaar,10229,Clearances,21,32
+6112330,2026-09-16T19:00:00.000Z,1,Europa League,Sunderland,8472,AZ Alkmaar,10229,Keeper saves,2,4
+6112331,2026-11-05T20:00:00.000Z,4,Europa League,Sunderland,8472,Dinamo Zagreb,10156,Tackles,19,19
+6112331,2026-11-05T20:00:00.000Z,4,Europa League,Sunderland,8472,Dinamo Zagreb,10156,Interceptions,6,11
+6112331,2026-11-05T20:00:00.000Z,4,Europa League,Sunderland,8472,Dinamo Zagreb,10156,Blocks,2,4
+6112331,2026-11-05T20:00:00.000Z,4,Europa League,Sunderland,8472,Dinamo Zagreb,10156,Clearances,24,40
+6112331,2026-11-05T20:00:00.000Z,4,Europa League,Sunderland,8472,Dinamo Zagreb,10156,Keeper saves,1,7
+6112332,2026-11-26T20:00:00.000Z,5,Europa League,Sunderland,8472,Jagiellonia Białystok,1957,Tackles,15,16
+6112332,2026-11-26T20:00:00.000Z,5,Europa League,Sunderland,8472,Jagiellonia Białystok,1957,Interceptions,6,10
+6112332,2026-11-26T20:00:00.000Z,5,Europa League,Sunderland,8472,Jagiellonia Białystok,1957,Blocks,2,5
+6112332,2026-11-26T20:00:00.000Z,5,Europa League,Sunderland,8472,Jagiellonia Białystok,1957,Clearances,29,30
+6112332,2026-11-26T20:00:00.000Z,5,Europa League,Sunderland,8472,Jagiellonia Białystok,1957,Keeper saves,4,5
+6112335,2026-10-22T19:00:00.000Z,3,Europa League,NK Celje,4622,Salzburg,10013,Tackles,21,17
+6112335,2026-10-22T19:00:00.000Z,3,Europa League,NK Celje,4622,Salzburg,10013,Interceptions,17,10
+6112335,2026-10-22T19:00:00.000Z,3,Europa League,NK Celje,4622,Salzburg,10013,Blocks,3,2
+6112335,2026-10-22T19:00:00.000Z,3,Europa League,NK Celje,4622,Salzburg,10013,Clearances,16,24
+6112335,2026-10-22T19:00:00.000Z,3,Europa League,NK Celje,4622,Salzburg,10013,Keeper saves,2,1
+6112336,2026-10-15T16:45:00.000Z,2,Europa League,NK Celje,4622,Omonia Nicosia,8044,Tackles,15,11
+6112336,2026-10-15T16:45:00.000Z,2,Europa League,NK Celje,4622,Omonia Nicosia,8044,Interceptions,12,18
+6112336,2026-10-15T16:45:00.000Z,2,Europa League,NK Celje,4622,Omonia Nicosia,8044,Blocks,1,3
+6112336,2026-10-15T16:45:00.000Z,2,Europa League,NK Celje,4622,Omonia Nicosia,8044,Clearances,14,29
+6112336,2026-10-15T16:45:00.000Z,2,Europa League,NK Celje,4622,Omonia Nicosia,8044,Keeper saves,3,2
+6112339,2026-10-22T19:00:00.000Z,3,Europa League,Jagiellonia Białystok,1957,Anderlecht,8635,Tackles,11,15
+6112339,2026-10-22T19:00:00.000Z,3,Europa League,Jagiellonia Białystok,1957,Anderlecht,8635,Interceptions,13,10
+6112339,2026-10-22T19:00:00.000Z,3,Europa League,Jagiellonia Białystok,1957,Anderlecht,8635,Blocks,2,3
+6112339,2026-10-22T19:00:00.000Z,3,Europa League,Jagiellonia Białystok,1957,Anderlecht,8635,Clearances,23,15
+6112339,2026-10-22T19:00:00.000Z,3,Europa League,Jagiellonia Białystok,1957,Anderlecht,8635,Keeper saves,5,1
+6112341,2026-10-15T19:00:00.000Z,2,Europa League,Jagiellonia Białystok,1957,Ararat Armenia,866109,Tackles,23,20
+6112341,2026-10-15T19:00:00.000Z,2,Europa League,Jagiellonia Białystok,1957,Ararat Armenia,866109,Interceptions,14,15
+6112341,2026-10-15T19:00:00.000Z,2,Europa League,Jagiellonia Białystok,1957,Ararat Armenia,866109,Blocks,4,3
+6112341,2026-10-15T19:00:00.000Z,2,Europa League,Jagiellonia Białystok,1957,Ararat Armenia,866109,Clearances,22,10
+6112341,2026-10-15T19:00:00.000Z,2,Europa League,Jagiellonia Białystok,1957,Ararat Armenia,866109,Keeper saves,3,2
+6112342,2026-10-22T19:00:00.000Z,3,Europa League,Omonia Nicosia,8044,Benfica,9772,Tackles,14,20
+6112342,2026-10-22T19:00:00.000Z,3,Europa League,Omonia Nicosia,8044,Benfica,9772,Interceptions,20,4
+6112342,2026-10-22T19:00:00.000Z,3,Europa League,Omonia Nicosia,8044,Benfica,9772,Blocks,7,0
+6112342,2026-10-22T19:00:00.000Z,3,Europa League,Omonia Nicosia,8044,Benfica,9772,Clearances,26,14
+6112342,2026-10-22T19:00:00.000Z,3,Europa League,Omonia Nicosia,8044,Benfica,9772,Keeper saves,7,4
+6112344,2026-09-16T16:45:00.000Z,1,Europa League,Omonia Nicosia,8044,Celta Vigo,9910,Tackles,6,7
+6112344,2026-09-16T16:45:00.000Z,1,Europa League,Omonia Nicosia,8044,Celta Vigo,9910,Interceptions,11,5
+6112344,2026-09-16T16:45:00.000Z,1,Europa League,Omonia Nicosia,8044,Celta Vigo,9910,Blocks,10,1
+6112344,2026-09-16T16:45:00.000Z,1,Europa League,Omonia Nicosia,8044,Celta Vigo,9910,Clearances,24,17
+6112344,2026-09-16T16:45:00.000Z,1,Europa League,Omonia Nicosia,8044,Celta Vigo,9910,Keeper saves,4,3
+6112346,2026-10-15T19:00:00.000Z,2,Europa League,Celta Vigo,9910,Juventus,9885,Tackles,19,19
+6112346,2026-10-15T19:00:00.000Z,2,Europa League,Celta Vigo,9910,Juventus,9885,Interceptions,13,15
+6112346,2026-10-15T19:00:00.000Z,2,Europa League,Celta Vigo,9910,Juventus,9885,Blocks,7,2
+6112346,2026-10-15T19:00:00.000Z,2,Europa League,Celta Vigo,9910,Juventus,9885,Clearances,20,11
+6112346,2026-10-15T19:00:00.000Z,2,Europa League,Celta Vigo,9910,Juventus,9885,Keeper saves,4,1
+6112347,2026-11-05T20:00:00.000Z,4,Europa League,Celta Vigo,9910,Union St.Gilloise,7978,Tackles,15,19
+6112347,2026-11-05T20:00:00.000Z,4,Europa League,Celta Vigo,9910,Union St.Gilloise,7978,Interceptions,8,13
+6112347,2026-11-05T20:00:00.000Z,4,Europa League,Celta Vigo,9910,Union St.Gilloise,7978,Blocks,3,4
+6112347,2026-11-05T20:00:00.000Z,4,Europa League,Celta Vigo,9910,Union St.Gilloise,7978,Clearances,24,37
+6112347,2026-11-05T20:00:00.000Z,4,Europa League,Celta Vigo,9910,Union St.Gilloise,7978,Keeper saves,1,3
+6112348,2026-11-26T17:45:00.000Z,5,Europa League,Celta Vigo,9910,AFC Bournemouth,8678,Tackles,9,13
+6112348,2026-11-26T17:45:00.000Z,5,Europa League,Celta Vigo,9910,AFC Bournemouth,8678,Interceptions,7,9
+6112348,2026-11-26T17:45:00.000Z,5,Europa League,Celta Vigo,9910,AFC Bournemouth,8678,Blocks,2,7
+6112348,2026-11-26T17:45:00.000Z,5,Europa League,Celta Vigo,9910,AFC Bournemouth,8678,Clearances,20,30
+6112348,2026-11-26T17:45:00.000Z,5,Europa League,Celta Vigo,9910,AFC Bournemouth,8678,Keeper saves,4,4
+6112350,2026-10-22T19:00:00.000Z,3,Europa League,Hoffenheim,8226,Lyon,9748,Tackles,19,12
+6112350,2026-10-22T19:00:00.000Z,3,Europa League,Hoffenheim,8226,Lyon,9748,Interceptions,12,14
+6112350,2026-10-22T19:00:00.000Z,3,Europa League,Hoffenheim,8226,Lyon,9748,Blocks,3,4
+6112350,2026-10-22T19:00:00.000Z,3,Europa League,Hoffenheim,8226,Lyon,9748,Clearances,23,28
+6112350,2026-10-22T19:00:00.000Z,3,Europa League,Hoffenheim,8226,Lyon,9748,Keeper saves,2,5
+6112352,2026-11-26T20:00:00.000Z,5,Europa League,Hoffenheim,8226,Sturm Graz,10014,Tackles,28,24
+6112352,2026-11-26T20:00:00.000Z,5,Europa League,Hoffenheim,8226,Sturm Graz,10014,Interceptions,9,11
+6112352,2026-11-26T20:00:00.000Z,5,Europa League,Hoffenheim,8226,Sturm Graz,10014,Blocks,2,7
+6112352,2026-11-26T20:00:00.000Z,5,Europa League,Hoffenheim,8226,Sturm Graz,10014,Clearances,21,34
+6112352,2026-11-26T20:00:00.000Z,5,Europa League,Hoffenheim,8226,Sturm Graz,10014,Keeper saves,5,4
+6112353,2026-10-15T19:00:00.000Z,2,Europa League,Hoffenheim,8226,Beşiktaş,10188,Tackles,16,17
+6112353,2026-10-15T19:00:00.000Z,2,Europa League,Hoffenheim,8226,Beşiktaş,10188,Interceptions,15,8
+6112353,2026-10-15T19:00:00.000Z,2,Europa League,Hoffenheim,8226,Beşiktaş,10188,Blocks,7,4
+6112353,2026-10-15T19:00:00.000Z,2,Europa League,Hoffenheim,8226,Beşiktaş,10188,Clearances,24,29
+6112353,2026-10-15T19:00:00.000Z,2,Europa League,Hoffenheim,8226,Beşiktaş,10188,Keeper saves,2,1
+6112354,2026-09-17T19:00:00.000Z,1,Europa League,Beşiktaş,10188,Marseille,8592,Tackles,15,15
+6112354,2026-09-17T19:00:00.000Z,1,Europa League,Beşiktaş,10188,Marseille,8592,Interceptions,10,16
+6112354,2026-09-17T19:00:00.000Z,1,Europa League,Beşiktaş,10188,Marseille,8592,Blocks,2,2
+6112354,2026-09-17T19:00:00.000Z,1,Europa League,Beşiktaş,10188,Marseille,8592,Clearances,17,19
+6112354,2026-09-17T19:00:00.000Z,1,Europa League,Beşiktaş,10188,Marseille,8592,Keeper saves,2,3
+6112356,2026-10-22T19:00:00.000Z,3,Europa League,Beşiktaş,10188,Crystal Palace,9826,Tackles,15,20
+6112356,2026-10-22T19:00:00.000Z,3,Europa League,Beşiktaş,10188,Crystal Palace,9826,Interceptions,9,14
+6112356,2026-10-22T19:00:00.000Z,3,Europa League,Beşiktaş,10188,Crystal Palace,9826,Blocks,1,0
+6112356,2026-10-22T19:00:00.000Z,3,Europa League,Beşiktaş,10188,Crystal Palace,9826,Clearances,23,23
+6112356,2026-10-22T19:00:00.000Z,3,Europa League,Beşiktaş,10188,Crystal Palace,9826,Keeper saves,1,0
+6112357,2026-11-26T17:45:00.000Z,5,Europa League,Beşiktaş,10188,Hapoel Beer Sheva,9754,Tackles,27,13
+6112357,2026-11-26T17:45:00.000Z,5,Europa League,Beşiktaş,10188,Hapoel Beer Sheva,9754,Interceptions,10,9
+6112357,2026-11-26T17:45:00.000Z,5,Europa League,Beşiktaş,10188,Hapoel Beer Sheva,9754,Blocks,0,9
+6112357,2026-11-26T17:45:00.000Z,5,Europa League,Beşiktaş,10188,Hapoel Beer Sheva,9754,Clearances,13,38
+6112357,2026-11-26T17:45:00.000Z,5,Europa League,Beşiktaş,10188,Hapoel Beer Sheva,9754,Keeper saves,8,8
+6112359,2026-11-26T20:00:00.000Z,5,Europa League,Torreense,212820,Celtic,9925,Tackles,18,14
+6112359,2026-11-26T20:00:00.000Z,5,Europa League,Torreense,212820,Celtic,9925,Interceptions,13,9
+6112359,2026-11-26T20:00:00.000Z,5,Europa League,Torreense,212820,Celtic,9925,Blocks,5,1
+6112359,2026-11-26T20:00:00.000Z,5,Europa League,Torreense,212820,Celtic,9925,Clearances,28,18
+6112359,2026-11-26T20:00:00.000Z,5,Europa League,Torreense,212820,Celtic,9925,Keeper saves,5,2
+6112360,2026-10-15T16:45:00.000Z,2,Europa League,Torreense,212820,Sunderland,8472,Tackles,11,10
+6112360,2026-10-15T16:45:00.000Z,2,Europa League,Torreense,212820,Sunderland,8472,Interceptions,5,7
+6112360,2026-10-15T16:45:00.000Z,2,Europa League,Torreense,212820,Sunderland,8472,Blocks,6,1
+6112360,2026-10-15T16:45:00.000Z,2,Europa League,Torreense,212820,Sunderland,8472,Clearances,41,12
+6112360,2026-10-15T16:45:00.000Z,2,Europa League,Torreense,212820,Sunderland,8472,Keeper saves,3,0
+6112361,2026-11-05T20:00:00.000Z,4,Europa League,Torreense,212820,Ararat Armenia,866109,Tackles,10,11
+6112361,2026-11-05T20:00:00.000Z,4,Europa League,Torreense,212820,Ararat Armenia,866109,Interceptions,7,10
+6112361,2026-11-05T20:00:00.000Z,4,Europa League,Torreense,212820,Ararat Armenia,866109,Blocks,5,1
+6112361,2026-11-05T20:00:00.000Z,4,Europa League,Torreense,212820,Ararat Armenia,866109,Clearances,24,17
+6112361,2026-11-05T20:00:00.000Z,4,Europa League,Torreense,212820,Ararat Armenia,866109,Keeper saves,6,2
+6112363,2026-09-16T19:00:00.000Z,1,Europa League,Hapoel Beer Sheva,9754,Dinamo Zagreb,10156,Tackles,8,16
+6112363,2026-09-16T19:00:00.000Z,1,Europa League,Hapoel Beer Sheva,9754,Dinamo Zagreb,10156,Interceptions,13,9
+6112363,2026-09-16T19:00:00.000Z,1,Europa League,Hapoel Beer Sheva,9754,Dinamo Zagreb,10156,Blocks,1,8
+6112363,2026-09-16T19:00:00.000Z,1,Europa League,Hapoel Beer Sheva,9754,Dinamo Zagreb,10156,Clearances,15,28
+6112363,2026-09-16T19:00:00.000Z,1,Europa League,Hapoel Beer Sheva,9754,Dinamo Zagreb,10156,Keeper saves,1,2
+6112365,2026-11-05T20:00:00.000Z,4,Europa League,Hapoel Beer Sheva,9754,OFI Crete,7753,Tackles,20,12
+6112365,2026-11-05T20:00:00.000Z,4,Europa League,Hapoel Beer Sheva,9754,OFI Crete,7753,Interceptions,7,7
+6112365,2026-11-05T20:00:00.000Z,4,Europa League,Hapoel Beer Sheva,9754,OFI Crete,7753,Blocks,1,4
+6112365,2026-11-05T20:00:00.000Z,4,Europa League,Hapoel Beer Sheva,9754,OFI Crete,7753,Clearances,15,28
+6112365,2026-11-05T20:00:00.000Z,4,Europa League,Hapoel Beer Sheva,9754,OFI Crete,7753,Keeper saves,1,4
+6112367,2026-11-26T20:00:00.000Z,5,Europa League,NEC Nijmegen,8464,Rennes,9851,Tackles,22,18
+6112367,2026-11-26T20:00:00.000Z,5,Europa League,NEC Nijmegen,8464,Rennes,9851,Interceptions,19,11
+6112367,2026-11-26T20:00:00.000Z,5,Europa League,NEC Nijmegen,8464,Rennes,9851,Blocks,7,3
+6112367,2026-11-26T20:00:00.000Z,5,Europa League,NEC Nijmegen,8464,Rennes,9851,Clearances,21,24
+6112367,2026-11-26T20:00:00.000Z,5,Europa League,NEC Nijmegen,8464,Rennes,9851,Keeper saves,8,1
+6112368,2026-11-05T17:45:00.000Z,4,Europa League,NEC Nijmegen,8464,Omonia Nicosia,8044,Tackles,15,25
+6112368,2026-11-05T17:45:00.000Z,4,Europa League,NEC Nijmegen,8464,Omonia Nicosia,8044,Interceptions,12,16
+6112368,2026-11-05T17:45:00.000Z,4,Europa League,NEC Nijmegen,8464,Omonia Nicosia,8044,Blocks,2,3
+6112368,2026-11-05T17:45:00.000Z,4,Europa League,NEC Nijmegen,8464,Omonia Nicosia,8044,Clearances,18,33
+6112368,2026-11-05T17:45:00.000Z,4,Europa League,NEC Nijmegen,8464,Omonia Nicosia,8044,Keeper saves,2,6
+6112369,2026-10-15T19:00:00.000Z,2,Europa League,NEC Nijmegen,8464,Levski Sofia,8632,Tackles,23,21
+6112369,2026-10-15T19:00:00.000Z,2,Europa League,NEC Nijmegen,8464,Levski Sofia,8632,Interceptions,7,10
+6112369,2026-10-15T19:00:00.000Z,2,Europa League,NEC Nijmegen,8464,Levski Sofia,8632,Blocks,2,5
+6112369,2026-10-15T19:00:00.000Z,2,Europa League,NEC Nijmegen,8464,Levski Sofia,8632,Clearances,15,45
+6112369,2026-10-15T19:00:00.000Z,2,Europa League,NEC Nijmegen,8464,Levski Sofia,8632,Keeper saves,1,8
+6112370,2026-10-22T16:45:00.000Z,3,Europa League,OFI Crete,7753,Bayer Leverkusen,8178,Tackles,7,7
+6112370,2026-10-22T16:45:00.000Z,3,Europa League,OFI Crete,7753,Bayer Leverkusen,8178,Interceptions,12,9
+6112370,2026-10-22T16:45:00.000Z,3,Europa League,OFI Crete,7753,Bayer Leverkusen,8178,Blocks,8,1
+6112370,2026-10-22T16:45:00.000Z,3,Europa League,OFI Crete,7753,Bayer Leverkusen,8178,Clearances,24,16
+6112370,2026-10-22T16:45:00.000Z,3,Europa League,OFI Crete,7753,Bayer Leverkusen,8178,Keeper saves,12,2
+6112371,2026-11-26T20:00:00.000Z,5,Europa League,OFI Crete,7753,Anderlecht,8635,Tackles,12,11
+6112371,2026-11-26T20:00:00.000Z,5,Europa League,OFI Crete,7753,Anderlecht,8635,Interceptions,8,8
+6112371,2026-11-26T20:00:00.000Z,5,Europa League,OFI Crete,7753,Anderlecht,8635,Blocks,4,0
+6112371,2026-11-26T20:00:00.000Z,5,Europa League,OFI Crete,7753,Anderlecht,8635,Clearances,21,16
+6112371,2026-11-26T20:00:00.000Z,5,Europa League,OFI Crete,7753,Anderlecht,8635,Keeper saves,5,1
+6112373,2026-09-17T16:45:00.000Z,1,Europa League,OFI Crete,7753,Hoffenheim,8226,Tackles,21,17
+6112373,2026-09-17T16:45:00.000Z,1,Europa League,OFI Crete,7753,Hoffenheim,8226,Interceptions,14,9
+6112373,2026-09-17T16:45:00.000Z,1,Europa League,OFI Crete,7753,Hoffenheim,8226,Blocks,5,2
+6112373,2026-09-17T16:45:00.000Z,1,Europa League,OFI Crete,7753,Hoffenheim,8226,Clearances,39,10
+6112373,2026-09-17T16:45:00.000Z,1,Europa League,OFI Crete,7753,Hoffenheim,8226,Keeper saves,5,1
+6112374,2026-10-22T19:00:00.000Z,3,Europa League,Lillestrøm,8476,Real Sociedad,8560,Tackles,20,20
+6112374,2026-10-22T19:00:00.000Z,3,Europa League,Lillestrøm,8476,Real Sociedad,8560,Interceptions,14,8
+6112374,2026-10-22T19:00:00.000Z,3,Europa League,Lillestrøm,8476,Real Sociedad,8560,Blocks,3,4
+6112374,2026-10-22T19:00:00.000Z,3,Europa League,Lillestrøm,8476,Real Sociedad,8560,Clearances,22,15
+6112374,2026-10-22T19:00:00.000Z,3,Europa League,Lillestrøm,8476,Real Sociedad,8560,Keeper saves,2,2
+6112375,2026-11-05T17:45:00.000Z,4,Europa League,Lillestrøm,8476,Viktoria Plzeň,6033,Tackles,17,13
+6112375,2026-11-05T17:45:00.000Z,4,Europa League,Lillestrøm,8476,Viktoria Plzeň,6033,Interceptions,11,15
+6112375,2026-11-05T17:45:00.000Z,4,Europa League,Lillestrøm,8476,Viktoria Plzeň,6033,Blocks,2,5
+6112375,2026-11-05T17:45:00.000Z,4,Europa League,Lillestrøm,8476,Viktoria Plzeň,6033,Clearances,26,32
+6112375,2026-11-05T17:45:00.000Z,4,Europa League,Lillestrøm,8476,Viktoria Plzeň,6033,Keeper saves,9,4
+6112377,2026-09-17T19:00:00.000Z,1,Europa League,Lillestrøm,8476,Torreense,212820,Tackles,12,16
+6112377,2026-09-17T19:00:00.000Z,1,Europa League,Lillestrøm,8476,Torreense,212820,Interceptions,6,10
+6112377,2026-09-17T19:00:00.000Z,1,Europa League,Lillestrøm,8476,Torreense,212820,Blocks,5,10
+6112377,2026-09-17T19:00:00.000Z,1,Europa League,Lillestrøm,8476,Torreense,212820,Clearances,13,49
+6112377,2026-09-17T19:00:00.000Z,1,Europa League,Lillestrøm,8476,Torreense,212820,Keeper saves,1,4
+6112379,2026-09-17T16:45:00.000Z,1,Europa League,Levski Sofia,8632,Salzburg,10013,Tackles,12,19
+6112379,2026-09-17T16:45:00.000Z,1,Europa League,Levski Sofia,8632,Salzburg,10013,Interceptions,10,8
+6112379,2026-09-17T16:45:00.000Z,1,Europa League,Levski Sofia,8632,Salzburg,10013,Blocks,2,8
+6112379,2026-09-17T16:45:00.000Z,1,Europa League,Levski Sofia,8632,Salzburg,10013,Clearances,25,17
+6112379,2026-09-17T16:45:00.000Z,1,Europa League,Levski Sofia,8632,Salzburg,10013,Keeper saves,6,0
+6112380,2026-11-05T17:45:00.000Z,4,Europa League,Levski Sofia,8632,Jagiellonia Białystok,1957,Tackles,19,24
+6112380,2026-11-05T17:45:00.000Z,4,Europa League,Levski Sofia,8632,Jagiellonia Białystok,1957,Interceptions,13,6
+6112380,2026-11-05T17:45:00.000Z,4,Europa League,Levski Sofia,8632,Jagiellonia Białystok,1957,Blocks,2,5
+6112380,2026-11-05T17:45:00.000Z,4,Europa League,Levski Sofia,8632,Jagiellonia Białystok,1957,Clearances,23,12
+6112380,2026-11-05T17:45:00.000Z,4,Europa League,Levski Sofia,8632,Jagiellonia Białystok,1957,Keeper saves,2,4
+6112382,2026-10-22T16:45:00.000Z,3,Europa League,Ararat Armenia,866109,AZ Alkmaar,10229,Tackles,21,12
+6112382,2026-10-22T16:45:00.000Z,3,Europa League,Ararat Armenia,866109,AZ Alkmaar,10229,Interceptions,17,15
+6112382,2026-10-22T16:45:00.000Z,3,Europa League,Ararat Armenia,866109,AZ Alkmaar,10229,Blocks,0,1
+6112382,2026-10-22T16:45:00.000Z,3,Europa League,Ararat Armenia,866109,AZ Alkmaar,10229,Clearances,25,14
+6112382,2026-10-22T16:45:00.000Z,3,Europa League,Ararat Armenia,866109,AZ Alkmaar,10229,Keeper saves,5,4
+6112383,2026-09-16T16:45:00.000Z,1,Europa League,Ararat Armenia,866109,Sparta Prague,10247,Tackles,15,9
+6112383,2026-09-16T16:45:00.000Z,1,Europa League,Ararat Armenia,866109,Sparta Prague,10247,Interceptions,12,6
+6112383,2026-09-16T16:45:00.000Z,1,Europa League,Ararat Armenia,866109,Sparta Prague,10247,Blocks,9,4
+6112383,2026-09-16T16:45:00.000Z,1,Europa League,Ararat Armenia,866109,Sparta Prague,10247,Clearances,34,12
+6112383,2026-09-16T16:45:00.000Z,1,Europa League,Ararat Armenia,866109,Sparta Prague,10247,Keeper saves,3,1
