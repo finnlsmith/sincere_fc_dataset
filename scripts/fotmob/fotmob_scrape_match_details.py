@@ -77,7 +77,7 @@ def scrape_match_details(fixtures_filename: str, output_dir: str, league_name: s
             page.on("request", handle_request)
             print(f"Opening {sample_page_url} to intercept token ...")
             try:
-                page.goto(sample_page_url, wait_until="networkidle", timeout=30000)
+                page.goto(sample_page_url, wait_until="domcontentloaded", timeout=30000)
             except Exception as e:
                 print(f"  (page load issue: {e.__class__.__name__}; checking for token anyway)")
             page.close()
@@ -108,6 +108,38 @@ def scrape_match_details(fixtures_filename: str, output_dir: str, league_name: s
             "sec-fetch-site":     "same-origin",
         }
 
+    # ─── Browser fetch: FotMob signs each token for one match, so load each ───
+    # match's own page and keep the matchDetails response it receives.
+    import json as _json, atexit
+    _pw      = sync_playwright().start()
+    _browser = _pw.chromium.launch(headless=True)
+    _context = _browser.new_context()
+    atexit.register(lambda: (_browser.close(), _pw.stop()))
+
+    class _Resp:
+        def __init__(self, status, body):
+            self.status_code = status
+            self.text        = body
+            self.content     = body.encode("utf-8")
+        def json(self):
+            return _json.loads(self.text)
+
+    def fetch_via_page(match_page_url, match_id):
+        page = _context.new_page()
+        try:
+            with page.expect_response(
+                lambda r: "api/data/matchDetails" in r.url and f"matchId={match_id}" in r.url,
+                timeout=30000,
+            ) as info:
+                page.goto(match_page_url, wait_until="domcontentloaded", timeout=30000)
+            resp = info.value
+            return _Resp(resp.status, resp.text())
+        except Exception as e:
+            print(f"  (browser fetch issue: {e.__class__.__name__})")
+            return _Resp(0, "")
+        finally:
+            page.close()
+
     # ─── Step 3: Scrape match details ──────────────────────────────────────────
     total   = len(finished)
     success = 0
@@ -131,7 +163,7 @@ def scrape_match_details(fixtures_filename: str, output_dir: str, league_name: s
         match_page_url = f"https://www.fotmob.com{match['pageUrl'].split('#')[0]}"
 
         try:
-            r = requests.get(url, headers=build_headers(match_page_url), timeout=10)
+            r = fetch_via_page(f"https://www.fotmob.com{match['pageUrl']}", match_id)  # keep #matchId so rematches load the right game
 
             if r.status_code != 200:
                 print(f"[{i+1}/{total}] ✗ HTTP {r.status_code}: {match_id} — {home} vs {away}")

@@ -100,7 +100,9 @@ def fetch_fixtures(league_name: str, season: str) -> Path:
             h = request.headers
             if "x-mas" in h and not captured.get("x-mas"):
                 print("✓ Intercepted x-mas token")
+                print("   browser URL:", request.url)
                 captured["x-mas"]      = h["x-mas"]
+                captured["url"]        = request.url
                 captured["cookie"]     = h.get("cookie", "")
                 captured["user-agent"] = h.get("user-agent", "")
 
@@ -110,7 +112,11 @@ def fetch_fixtures(league_name: str, season: str) -> Path:
         page    = context.new_page()
         page.on("request", handle_request)
         print(f"Navigating to {page_url} ...")
-        page.goto(page_url, wait_until="networkidle", timeout=30000)
+        page.goto(page_url, wait_until="domcontentloaded", timeout=30000)
+        for _ in range(30):  # wait up to 15s for the token request
+            if captured.get("x-mas"):
+                break
+            page.wait_for_timeout(500)
         browser.close()
 
     if not captured.get("x-mas"):
@@ -133,6 +139,8 @@ def fetch_fixtures(league_name: str, season: str) -> Path:
     }
 
     print("Fetching fixtures from API ...")
+    print("   script URL: ", api_url)
+    api_url = captured.get("url", api_url)  # use the exact URL the token was signed for
     r = requests.get(api_url, headers=headers, timeout=15)
 
     if r.status_code != 200:
