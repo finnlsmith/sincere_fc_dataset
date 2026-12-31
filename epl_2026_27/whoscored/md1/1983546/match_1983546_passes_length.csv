@@ -1,0 +1,32 @@
+playerId,playerName,teamId,h_a,matchId,passLongBallAccurate,passLongBallInaccurate,shortPassAccurate,shortPassInaccurate,passTotal
+138584.0,Matt Grimes,17,a,1983546,0,3,50,3,59
+238916.0,Mikel Merino,13,h,1983546,0,1,11,0,12
+247454.0,Martin Ødegaard,13,h,1983546,2,0,50,4,58
+276366.0,David Raya,13,h,1983546,5,4,9,0,25
+281049.0,Taiwo Awoniyi,17,a,1983546,0,0,4,2,6
+318767.0,Jay Dasilva,17,a,1983546,1,1,21,5,33
+322036.0,Ben White,13,h,1983546,2,2,72,2,84
+326413.0,Kai Havertz,13,h,1983546,0,0,20,5,25
+331235.0,Brandon Thomas-Asante,17,a,1983546,0,1,6,3,11
+332143.0,Gustavo Hamer,17,a,1983546,0,0,5,2,7
+332325.0,Declan Rice,13,h,1983546,6,1,65,3,80
+332403.0,Eberechi Eze,13,h,1983546,0,0,6,1,7
+334087.0,Gabriel Magalhães,13,h,1983546,1,1,53,2,57
+367185.0,Bukayo Saka,13,h,1983546,0,1,30,3,39
+372424.0,Martín Zubimendi,13,h,1983546,1,0,25,2,28
+379760.0,Milan van Ewijk,17,a,1983546,0,2,14,3,23
+381107.0,Jack Rudoni,17,a,1983546,1,0,8,4,13
+386519.0,Riccardo Calafiori,13,h,1983546,0,0,20,4,28
+389935.0,Noni Madueke,13,h,1983546,0,0,13,2,16
+395615.0,Bobby Thomas,17,a,1983546,0,3,35,1,39
+396483.0,Ellis Simms,17,a,1983546,0,1,9,3,13
+399296.0,Christos Tzolis,13,h,1983546,1,0,29,6,40
+404109.0,Frank Onyeka,17,a,1983546,4,0,12,6,22
+404832.0,Piero Hincapié,13,h,1983546,0,0,5,0,8
+409424.0,Victor Torp,17,a,1983546,0,0,12,1,15
+421944.0,Carl Rushworth,17,a,1983546,18,16,11,0,48
+425118.0,Loum Tchaouna,17,a,1983546,0,2,22,6,32
+425591.0,Cristhian Mosquera,13,h,1983546,0,1,62,2,65
+450271.0,Aurèle Amenda,17,a,1983546,8,3,20,2,33
+467918.0,Myles Lewis-Skelly,13,h,1983546,3,0,74,4,81
+561984.0,Caleb Yirenkyi,17,a,1983546,0,0,10,3,13

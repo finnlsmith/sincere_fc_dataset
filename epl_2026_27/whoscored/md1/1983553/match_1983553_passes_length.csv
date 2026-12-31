@@ -1,0 +1,33 @@
+playerId,playerName,teamId,h_a,matchId,passLongBallAccurate,passLongBallInaccurate,shortPassAccurate,shortPassInaccurate,passTotal
+115726.0,Andy Robertson,30,a,1983553,0,2,47,7,65
+134115.0,Callum Wilson,189,h,1983553,0,0,1,0,1
+136459.0,Dominic Solanke,30,a,1983553,0,0,0,1,1
+137015.0,James Maddison,30,a,1983553,0,0,15,1,17
+298689.0,Vitaly Janelt,189,h,1983553,2,0,31,4,42
+303657.0,Rodrigo Bentancur,30,a,1983553,0,0,37,4,41
+317804.0,Richarlison,30,a,1983553,0,0,8,1,9
+321085.0,Kristoffer Ajer,189,h,1983553,1,3,27,3,34
+322176.0,Caoimhín Kelleher,189,h,1983553,9,7,18,0,37
+328330.0,Marcos Senesi,30,a,1983553,5,2,70,6,84
+339674.0,Mathias Jensen,189,h,1983553,2,0,24,1,32
+343501.0,Sandro Tonali,30,a,1983553,1,1,55,6,65
+365402.0,Jan Paul van Hecke,30,a,1983553,2,2,57,0,62
+368512.0,Keane Lewis-Potter,189,h,1983553,1,3,28,1,39
+372724.0,Nathan Collins,189,h,1983553,6,6,47,3,62
+375621.0,Conor Gallagher,30,a,1983553,0,0,16,3,19
+400610.0,Jaidon Anthony,189,h,1983553,0,0,6,1,10
+401044.0,Destiny Udogie,30,a,1983553,0,0,8,0,11
+401168.0,Mikkel Damsgaard,189,h,1983553,1,1,11,1,16
+402367.0,Aaron Hickey,189,h,1983553,0,1,3,1,5
+407260.0,Kevin Schade,189,h,1983553,1,0,10,9,20
+422183.0,Dango Ouattara,189,h,1983553,0,1,6,4,12
+422885.0,Mathys Tel,30,a,1983553,0,0,34,5,41
+429922.0,Archie Gray,30,a,1983553,0,1,33,6,43
+442971.0,Mamadou Sangaré,189,h,1983553,0,1,28,6,36
+443784.0,Igor Thiago,189,h,1983553,2,0,15,3,20
+444304.0,Yehor Yarmoliuk,189,h,1983553,0,0,7,3,11
+447231.0,Mateus Fernandes,30,a,1983553,2,0,32,3,38
+457006.0,Antonín Kinsky,30,a,1983553,4,11,27,1,51
+470031.0,Michael Kayode,189,h,1983553,0,0,9,1,18
+505295.0,Lucas Bergvall,30,a,1983553,0,0,18,2,21
+526481.0,Mikey Moore,30,a,1983553,0,0,11,2,14
