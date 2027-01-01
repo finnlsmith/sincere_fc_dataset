@@ -90,7 +90,6 @@ fm_743381,Alexander Meyer,Borussia Dortmund,Bundesliga,118451,345363,743381,new_
 521052,Daniel Svensson,Borussia Dortmund,Bundesliga,521052,418584,1209228,existing,2026-10-23,2026-12-28
 fm_1729839,Enzo Duarte,Borussia Dortmund,Bundesliga,,,1729839,new_unverified,2026-10-29,2026-12-28
 677449,Enzo dos Santos,Borussia Dortmund,Bundesliga,677449,,,new_unverified,2026-10-29,2026-12-28
-499175,Ethan Nwaneri,Borussia Dortmund,Bundesliga,499175,456771,1254234,existing,2026-10-23,2026-12-28
 219265,Felix Nmecha,Borussia Dortmund,Bundesliga,219265,367783,966019,existing,2026-10-23,2026-12-28
 571642,Filippo Mane,Borussia Dortmund,Bundesliga,571642,536128,1663094,existing,2026-10-23,2026-12-28
 449988,Fábio Silva,Borussia Dortmund,Bundesliga,449988,380655,1050158,existing,2026-10-23,2026-12-28
@@ -181,7 +180,6 @@ ws_405380,Lion Schweers,Borussia Mönchengladbach,Bundesliga,212581,405380,65879
 554087,Can Uzun,Eintracht Frankfurt,Bundesliga,554087,467776,1367924,existing,2026-10-23,2026-12-28
 547216,Elias Baum,Eintracht Frankfurt,Bundesliga,547216,503382,1421821,existing,2026-10-23,2026-12-28
 573379,Farès Chaïbi,Eintracht Frankfurt,Bundesliga,573379,444725,1345875,existing,2026-10-23,2026-12-28
-587982,Jean-Mattéo Bahoya,Eintracht Frankfurt,Bundesliga,587982,444748,1393672,existing,2026-10-23,2026-12-28
 fm_97746,Jens Grahl,Eintracht Frankfurt,Bundesliga,,,97746,new_unverified,2026-12-28,2026-12-28
 700073,Jeremiaha Maluze,Eintracht Frankfurt,Bundesliga,700073,568298,1671553,new_linked_full,2026-10-23,2026-12-28
 225485,Jonathan Burkardt,Eintracht Frankfurt,Bundesliga,225485,363037,947901,existing,2026-10-23,2026-12-28
@@ -316,7 +314,6 @@ fm_1667992,Fernando Dickes,Hamburger SV,Bundesliga,,,1667992,new_unverified,2026
 570616,Yasin Zor,Hoffenheim,Bundesliga,570616,642014,1804095,new_linked_full,2026-11-05,2026-12-28
 226858,Alessio Castro-Montes,Koln,Bundesliga,226858,317306,748620,existing,2026-10-23,2026-12-28
 685741,Assad Kotya-Fofana,Koln,Bundesliga,685741,,1829439,new_linked_partial,2026-10-23,2026-12-28
-218364,Borna Sosa,Koln,Bundesliga,218364,270829,622091,existing,2026-10-23,2026-12-28
 195430,Ellyes Skhiri,Koln,Bundesliga,195430,238903,574642,existing,2026-10-23,2026-12-28
 229670,Gideon Mensah,Koln,Bundesliga,229670,402749,771630,existing,2026-10-23,2026-12-28
 430502,Imad Rondic,Koln,Bundesliga,430502,401632,916092,new_linked_full,2026-10-23,2026-12-28
@@ -331,7 +328,6 @@ fm_1667992,Fernando Dickes,Hamburger SV,Bundesliga,,,1667992,new_unverified,2026
 656156,Malek El Mala,Koln,Bundesliga,656156,525732,1640790,new_linked_full,2026-10-29,2026-12-28
 449343,Marius Bülter,Koln,Bundesliga,449343,361419,626890,existing,2026-10-23,2026-12-28
 183095,Marvin Schwäbe,Koln,Bundesliga,183095,249897,573465,existing,2026-10-23,2026-12-28
-499721,Mikey Moore,Koln,Bundesliga,499721,526481,1407250,new_linked_full,2026-10-23,2026-12-28
 629023,Nilas Yacubi,Koln,Bundesliga,629023,666271,1842888,new_linked_full,2026-12-18,2026-12-28
 550966,Paul Okon-Engstler,Koln,Bundesliga,550966,570078,1527363,new_linked_full,2026-10-23,2026-12-28
 233325,Ragnar Ache,Koln,Bundesliga,233325,335756,772193,existing,2026-10-23,2026-12-28
@@ -456,7 +452,6 @@ fm_556503,Jannik Huth,Sport-Club Freiburg,Bundesliga,,,556503,new_unverified,202
 428181,Atakan Karazor,Stuttgart,Bundesliga,428181,347884,684983,existing,2026-10-23,2026-12-28
 492949,Badredine Bouanani,Stuttgart,Bundesliga,492949,,1388070,existing,2026-10-23,2026-12-28
 513527,Bilal El Khannouss,Stuttgart,Bundesliga,513527,433572,1340895,existing,2026-10-23,2026-12-28
-592984,Chema Andrés,Stuttgart,Bundesliga,592984,539663,1586552,existing,2026-10-23,2026-12-28
 442218,Chris Führich,Stuttgart,Bundesliga,442218,349888,892679,existing,2026-10-23,2026-12-28
 225895,Dan-Axel Zagadou,Stuttgart,Bundesliga,225895,342548,852347,existing,2026-12-12,2026-12-28
 450434,Deniz Undav,Stuttgart,Bundesliga,450434,357091,661519,existing,2026-10-23,2026-12-28
@@ -511,563 +506,585 @@ fm_659086,Marius Funk,VfB Stuttgart,Bundesliga,,,659086,new_unverified,2026-10-2
 104542,Loris Karius,,Bundesliga,104542,,,new_unverified,2026-10-23,2026-12-28
 515210,Nahuel Noll,,Bundesliga,515210,,,new_unverified,2026-10-23,2026-12-28
 545755,Nicolas Kristof,,Bundesliga,545755,,,new_unverified,2026-10-23,2026-12-28
-198869,Ben White,Arsenal,EPL,198869,322036,776151,existing,2026-10-23,2026-12-28
-208706,Bruno Guimarães,Arsenal,EPL,208706,338780,850354,existing,2026-10-23,2026-12-28
-223340,Bukayo Saka,Arsenal,EPL,223340,367185,961995,existing,2026-10-23,2026-12-28
-439509,Christos Tzolis,Arsenal,EPL,439509,399296,1157237,new_linked_full,2026-10-23,2026-12-28
-500040,Cristhian Mosquera,Arsenal,EPL,500040,425591,1298907,existing,2026-10-23,2026-12-28
-154561,David Raya,Arsenal,EPL,154561,276366,562727,existing,2026-10-23,2026-12-28
-204480,Declan Rice,Arsenal,EPL,204480,332325,654096,existing,2026-10-23,2026-12-28
-232413,Eberechi Eze,Arsenal,EPL,232413,332403,818975,existing,2026-10-23,2026-12-28
-199798,Ezri Konsa,Arsenal,EPL,199798,301440,710159,existing,2026-10-23,2026-12-28
-226597,Gabriel Magalhães,Arsenal,EPL,226597,334087,795179,existing,2026-10-23,2026-12-28
-fm_952029,Illan Meslier,Arsenal,EPL,,,952029,new_unverified,2026-10-23,2026-12-28
-445122,Jurriën Timber,Arsenal,EPL,445122,388650,942381,existing,2026-10-23,2026-12-28
-219847,Kai Havertz,Arsenal,EPL,219847,326413,749736,existing,2026-10-23,2026-12-28
-109745,Kepa Arrizabalaga,Arsenal,EPL,,113880,317564,existing,2026-10-23,2026-12-28
-184029,Martin Ødegaard,Arsenal,EPL,184029,247454,534670,existing,2026-10-23,2026-12-28
-481655,Martín Zubimendi,Arsenal,EPL,481655,372424,1031325,existing,2026-10-23,2026-12-28
-616077,Max Dowman,Arsenal,EPL,616077,571994,1635773,existing,2026-10-23,2026-12-28
-195384,Mikel Merino,Arsenal,EPL,195384,238916,574645,existing,2026-10-23,2026-12-28
-499169,Myles Lewis-Skelly,Arsenal,EPL,499169,467918,1406436,existing,2026-10-23,2026-12-28
-248857,Noni Madueke,Arsenal,EPL,248857,389935,1084981,existing,2026-10-23,2026-12-28
-448104,Piero Hincapié,Arsenal,EPL,448104,404832,1137667,existing,2026-10-23,2026-12-28
-466075,Riccardo Calafiori,Arsenal,EPL,466075,386519,1105912,existing,2026-10-23,2026-12-28
-224117,Viktor Gyökeres,Arsenal,EPL,224117,362815,664500,existing,2026-10-23,2026-12-28
-462424,William Saliba,Arsenal,EPL,462424,361822,955406,existing,2026-11-27,2026-12-28
-214590,Aaron Wan-Bissaka,Aston Villa,EPL,214590,331924,760320,existing,2026-10-23,2026-12-28
-493105,Alejandro Garnacho,Aston Villa,EPL,493105,437022,1203665,existing,2026-10-23,2026-12-28
-653481,Alysson,Aston Villa,EPL,653481,520919,1656860,existing,2026-10-23,2026-12-28
-226944,Boubacar Kamara,Aston Villa,EPL,226944,331790,816325,existing,2026-10-23,2026-12-28
-645618,Bradley Burrowes,Aston Villa,EPL,645618,,1639163,existing,2026-10-23,2026-12-28
-690838,Brian Madjo,Aston Villa,EPL,690838,555332,1729841,existing,2026-10-23,2026-12-28
-195546,Emiliano Buendía,Aston Villa,EPL,195546,260592,610184,existing,2026-10-23,2026-12-28
-577285,George Hemmings,Aston Villa,EPL,577285,576066,1607333,existing,2026-10-23,2026-12-28
-441302,Ian Maatsen,Aston Villa,EPL,441302,384134,966026,existing,2026-10-23,2026-12-28
-638987,Ibrahim Mbaye,Aston Villa,EPL,638987,535536,1593857,existing,2026-10-23,2026-12-28
-fm_1340673,James Wright,Aston Villa,EPL,,,1340673,new_unverified,2026-10-23,2026-12-28
-614071,Johan Manzambi,Aston Villa,EPL,614071,532577,1520063,existing,2026-10-23,2026-12-28
-122806,John McGinn,Aston Villa,EPL,122806,318449,356406,existing,2026-10-23,2026-12-28
-448089,João Gomes,Aston Villa,EPL,448089,403693,1174672,existing,2026-10-23,2026-12-28
-515597,Lamare Bogarde,Aston Villa,EPL,515597,408946,1190033,existing,2026-10-23,2026-12-28
-119090,Leon Goretzka,Aston Villa,EPL,119090,115519,343748,existing,2026-10-23,2026-12-28
-571380,Luka Lynch,Aston Villa,EPL,571380,,1553189,new_linked_partial,2026-10-23,2026-12-28
-72147,Marco Bizot,Aston Villa,EPL,72147,83824,195782,existing,2026-10-23,2026-12-28
-487992,Matteo Ruggeri,Aston Villa,EPL,487992,402046,1051097,existing,2026-10-23,2026-12-28
-199796,Matty Cash,Aston Villa,EPL,199796,322043,729731,existing,2026-10-23,2026-12-28
-671103,Modou Kéba Cissé,Aston Villa,EPL,671103,,1714552,new_linked_partial,2026-11-11,2026-12-28
-517052,Nicolas Jackson,Aston Villa,EPL,517052,426050,1197347,existing,2026-10-23,2026-12-28
-244954,Pau Torres,Aston Villa,EPL,244954,344259,792645,existing,2026-10-23,2026-12-28
-88894,Ross Barkley,Aston Villa,EPL,88894,92547,215384,existing,2026-10-23,2026-12-28
-173879,Tammy Abraham,Aston Villa,EPL,173879,317506,749661,existing,2026-10-23,2026-12-28
-245719,Taylor Harwood-Bellis,Aston Villa,EPL,245719,384061,966021,new_linked_full,2026-10-23,2026-12-28
-569577,Triston Rowe,Aston Villa,EPL,569577,,1442496,existing,2026-10-23,2026-12-28
-149484,Tyrone Mings,Aston Villa,EPL,149484,123167,419664,existing,2026-10-23,2026-12-28
-184667,Victor Lindelöf,Aston Villa,EPL,184667,100008,258269,existing,2026-10-23,2026-12-28
-433969,Zion Suzuki,Aston Villa,EPL,433969,447570,1053679,existing,2026-10-23,2026-12-28
-54469,Adam Smith,Bournemouth,EPL,54469,69877,160447,existing,2026-10-23,2026-12-28
-494521,Adrien Truffert,Bournemouth,EPL,494521,398301,1177358,existing,2026-10-23,2026-12-28
-503139,Alex Scott,Bournemouth,EPL,503139,410998,1233655,existing,2026-10-23,2026-12-28
-614574,Alex Tóth,Bournemouth,EPL,614574,476166,1449690,existing,2026-10-23,2026-12-28
-489888,Amine Adli,Bournemouth,EPL,489888,389409,1079557,existing,2026-10-23,2026-12-28
-483067,António Silva,Bournemouth,EPL,483067,443613,1292092,new_linked_full,2026-10-23,2026-12-28
-242882,Bafodé Diakité,Bournemouth,EPL,242882,366875,979752,existing,2026-10-23,2026-12-28
-496208,Ben Gannon-Doak,Bournemouth,EPL,496208,430350,1324871,existing,2026-10-23,2026-12-28
-523700,Daniel Jebbison,Bournemouth,EPL,523700,415163,1253827,new_linked_full,2026-10-23,2026-12-28
-111317,David Brooks,Bournemouth,EPL,111317,295084,674014,existing,2026-10-23,2026-12-28
-457569,Djordje Petrovic,Bournemouth,EPL,457569,406564,1067256,existing,2026-10-23,2026-12-28
-444102,Evanilson,Bournemouth,EPL,444102,384430,1098096,existing,2026-10-23,2026-12-28
-463981,James Hill,Bournemouth,EPL,463981,362837,959407,existing,2026-10-23,2026-12-28
-494928,Juanlu Sánchez,Bournemouth,EPL,494928,395187,1158512,existing,2026-10-23,2026-12-28
-575901,Julio Soler,Bournemouth,EPL,575901,437310,1358655,existing,2026-10-23,2026-12-28
-560262,Junior Kroupi,Bournemouth,EPL,560262,479170,1460534,existing,2026-10-29,2026-12-28
-222683,Justin Kluivert,Bournemouth,EPL,222683,331579,794253,existing,2026-10-23,2026-12-28
-155408,Lewis Cook,Bournemouth,EPL,155408,136456,562724,existing,2026-10-23,2026-12-28
-201658,Marcus Tavernier,Bournemouth,EPL,201658,344314,789630,existing,2026-10-23,2026-12-28
-230650,Michele Di Gregorio,Bournemouth,EPL,,,766062,existing,2026-10-23,2026-12-28
-499604,Rayan,Bournemouth,EPL,499604,472122,1478295,existing,2026-10-23,2026-12-28
-158499,Ryan Christie,Bournemouth,EPL,158499,128882,439369,existing,2026-10-23,2026-12-28
-200785,Tyler Adams,Bournemouth,EPL,200785,315275,729769,existing,2026-10-23,2026-12-28
-fm_1096635,Will Dennis,Bournemouth,EPL,,,1096635,new_unverified,2026-10-23,2026-12-28
-561245,Álvaro Rodríguez,Bournemouth,EPL,561245,460772,1327406,existing,2026-10-23,2026-12-28
-472713,Aaron Hickey,Brentford,EPL,472713,402367,1002039,existing,2026-10-23,2026-12-28
-543295,Antoni Milambo,Brentford,EPL,543295,,1276312,existing,2026-12-18,2026-12-28
-612534,Benjamin Fredrick,Brentford,EPL,612534,,1478706,new_linked_partial,2026-10-23,2026-12-28
-75115,Callum Wilson,Brentford,EPL,75115,134115,184321,existing,2026-10-23,2026-12-28
-200720,Caoimhín Kelleher,Brentford,EPL,200720,322176,776689,existing,2026-10-23,2026-12-28
-533463,Dango Ouattara,Brentford,EPL,533463,422183,1250253,existing,2026-10-23,2026-12-28
-613804,El Hadji Malick Diouf,Brentford,EPL,613804,479288,1451265,existing,2026-10-23,2026-12-28
-fm_806579,Ellery Balcombe,Brentford,EPL,235448,329831,806579,new_linked_full,2026-10-23,2026-12-28
-244858,Fábio Carvalho,Brentford,EPL,244858,401385,963965,existing,2026-10-23,2026-12-28
-626464,Gustavo Nunes,Brentford,EPL,626464,492869,1516030,existing,2026-10-23,2026-12-28
-507433,Hákon Rafn Valdimarsson,Brentford,EPL,507433,412313,850962,existing,2026-10-23,2026-12-28
-502500,Igor Thiago,Brentford,EPL,502500,443784,1302005,existing,2026-10-23,2026-12-28
-444180,Jaidon Anthony,Brentford,EPL,444180,400610,1171140,existing,2026-10-23,2026-12-28
-513086,Jannik Schuster,Brentford,EPL,513086,533784,1572340,new_linked_full,2026-10-23,2026-12-28
-fm_1341538,Ji-Soo Kim,Brentford,EPL,,,1341538,new_unverified,2026-12-18,2026-12-28
-183656,Josh Dasilva,Brentford,EPL,183656,,759566,existing,2026-12-02,2026-12-28
-249231,Keane Lewis-Potter,Brentford,EPL,249231,368512,1010426,existing,2026-10-23,2026-12-28
-513418,Kevin Schade,Brentford,EPL,513418,407260,1083796,existing,2026-10-23,2026-12-28
-570241,Kim Ji-Soo,Brentford,EPL,570241,,,new_unverified,2026-12-18,2026-12-28
-191866,Kristoffer Ajer,Brentford,EPL,191866,321085,552718,existing,2026-10-23,2026-12-28
-513545,Mamadou Sangaré,Brentford,EPL,513545,442971,1185211,existing,2026-10-23,2026-12-28
-207283,Mathias Jensen,Brentford,EPL,207283,339674,650616,existing,2026-10-23,2026-12-28
-607464,Michael Kayode,Brentford,EPL,607464,470031,1429912,existing,2026-10-23,2026-12-28
-440089,Mikkel Damsgaard,Brentford,EPL,440089,401168,888912,existing,2026-10-23,2026-12-28
-432830,Nathan Collins,Brentford,EPL,432830,372724,961306,existing,2026-10-23,2026-12-28
-194010,Rico Henry,Brentford,EPL,194010,229562,562892,existing,2026-10-23,2026-12-28
-444765,Sepp van den Berg,Brentford,EPL,444765,351705,919435,existing,2026-10-23,2026-12-28
-204580,Vitaly Janelt,Brentford,EPL,204580,298689,688273,existing,2026-10-23,2026-12-28
-508395,Yehor Yarmoliuk,Brentford,EPL,508395,444304,1157236,existing,2026-10-23,2026-12-28
-519324,Amario Cozier-Duberry,Brighton,EPL,519324,,1254170,new_linked_partial,2026-10-23,2026-12-28
-489639,Bart Verbruggen,Brighton,EPL,489639,400138,1131987,existing,2026-10-23,2026-12-28
-647850,Charalampos Kostoulas,Brighton,EPL,647850,533923,1561249,existing,2026-10-23,2026-12-28
-451490,Costinha,Brighton,EPL,451490,395954,1079456,new_linked_full,2026-10-23,2026-12-28
-514254,Diego Gómez,Brighton,EPL,514254,446133,1354561,existing,2026-10-23,2026-12-28
-471551,Femi Azeez,Brighton,EPL,471551,402779,1083185,new_linked_full,2026-12-02,2026-12-28
-231416,Ferdi Kadioglu,Brighton,EPL,231416,321958,774448,existing,2026-10-23,2026-12-28
-463067,Georginio Rutter,Brighton,EPL,463067,362433,956925,existing,2026-10-23,2026-12-28
-612855,Ibrahim Osman,Brighton,EPL,612855,519755,1215410,existing,2026-10-23,2026-12-28
-532529,Jack Hinshelwood,Brighton,EPL,532529,469629,1251334,existing,2026-10-23,2026-12-28
-512123,Jaouen Hadjam,Brighton,EPL,512123,438657,1178324,new_linked_full,2026-10-23,2026-12-28
-83299,Lewis Dunk,Brighton,EPL,83299,86441,201690,existing,2026-10-23,2026-12-28
-610799,Luka Vuskovic,Brighton,EPL,610799,533010,1413996,existing,2026-10-23,2026-12-28
-611695,Malick Yalcouyé,Brighton,EPL,611695,533015,,new_linked_partial,2026-10-23,2026-12-28
-467779,Mats Wieffer,Brighton,EPL,467779,445059,970243,existing,2026-10-23,2026-12-28
-219249,Matt O'Riley,Brighton,EPL,219249,342889,866686,existing,2026-10-23,2026-12-28
-465730,Maxim De Cuyper,Brighton,EPL,465730,392647,1134871,existing,2026-10-23,2026-12-28
-454490,Michael Svoboda,Brighton,EPL,454490,423518,951921,new_linked_full,2026-10-23,2026-12-28
-556637,Nehemiah Oriola,Brighton,EPL,556637,,1526697,existing,2026-10-23,2026-12-28
-204120,Olivier Boscagli,Brighton,EPL,204120,260809,613715,existing,2026-10-23,2026-12-28
-60307,Pascal Groß,Brighton,EPL,60307,71824,167008,existing,2026-10-23,2026-12-28
-222694,Pascal Struijk,Brighton,EPL,222694,355609,796974,existing,2026-10-23,2026-12-28
-538007,Promise David,Brighton,EPL,538007,532188,1252132,new_linked_full,2026-10-23,2026-12-28
-592031,Yankuba Minteh,Brighton,EPL,592031,484175,1400227,existing,2026-11-05,2026-12-28
-509416,Yasin Ayari,Brighton,EPL,509416,470690,1168311,existing,2026-10-23,2026-12-28
-661016,Younes Ibrahim,Brighton,EPL,661016,,1720273,new_linked_partial,2026-10-23,2026-12-28
-700308,Zadok Yohanna,Brighton,EPL,700308,623567,1782648,new_linked_full,2026-10-23,2026-12-28
-fm_107917,Jason Steele,Brighton and Hove Albion,EPL,,,107917,new_unverified,2026-10-23,2026-12-28
-fm_1602352,Malick Junior Yalcouyé,Brighton and Hove Albion,EPL,,,1602352,new_unverified,2026-10-23,2026-12-28
-622758,Aaron Anselmino,Chelsea,EPL,622758,,1494947,existing,2026-11-11,2026-12-28
-244851,Cole Palmer,Chelsea,EPL,244851,395692,1096353,existing,2026-10-23,2026-12-28
-50175,Danny Welbeck,Chelsea,EPL,50175,39308,113836,existing,2026-10-23,2026-12-28
-98980,Emiliano Martínez,Chelsea,EPL,98980,102248,268375,existing,2026-10-23,2026-12-28
-503037,Emmanuel Emegha,Chelsea,EPL,503037,400163,1183148,existing,2026-11-05,2026-12-28
-624773,Estêvão,Chelsea,EPL,624773,510728,1580774,existing,2026-10-23,2026-12-28
-593117,Geovany Quenda,Chelsea,EPL,593117,509068,1530314,new_linked_full,2026-10-23,2026-12-28
-463936,Jamie Gittens,Chelsea,EPL,463936,,1113692,existing,2026-10-23,2026-12-28
-56979,Jordan Henderson,Chelsea,EPL,56979,68659,156008,existing,2026-10-23,2026-12-28
-551210,Jorrel Hato,Chelsea,EPL,551210,467715,1413846,existing,2026-10-23,2026-12-28
-577016,Josh Acheampong,Chelsea,EPL,577016,518604,1400216,existing,2026-10-23,2026-12-28
-475168,João Pedro,Chelsea,EPL,475168,373525,1021382,existing,2026-10-23,2026-12-28
-460028,Levi Colwill,Chelsea,EPL,460028,421351,1096400,existing,2026-10-23,2026-12-28
-636846,Mahdi Nicoll-Jazuli,Chelsea,EPL,636846,640690,1720243,new_linked_full,2026-10-23,2026-12-28
-482609,Malo Gusto,Chelsea,EPL,482609,403850,1197250,existing,2026-10-23,2026-12-28
-620109,Marco Palestra,Chelsea,EPL,620109,481154,1473806,existing,2026-10-23,2026-12-28
-437499,Maxence Lacroix,Chelsea,EPL,437499,401130,950485,existing,2026-10-23,2026-12-28
-549939,Mike Penders,Chelsea,EPL,549939,429427,1319972,existing,2026-10-23,2026-12-28
-486672,Moisés Caicedo,Chelsea,EPL,486672,410175,1137668,existing,2026-10-23,2026-12-28
-244850,Morgan Rogers,Chelsea,EPL,244850,362824,883080,existing,2026-10-23,2026-12-28
-616109,Olutayo Subuloye,Chelsea,EPL,616109,,1682325,new_linked_partial,2026-11-05,2026-12-28
-247632,Pedro Neto,Chelsea,EPL,247632,337916,843040,existing,2026-10-23,2026-12-28
-498444,Pep Chavarría,Chelsea,EPL,498444,448468,988805,existing,2026-10-23,2026-12-28
-225796,Reece James,Chelsea,EPL,225796,361330,807729,existing,2026-10-23,2026-12-28
-666276,Reggie Watson,Chelsea,EPL,666276,,1837929,new_linked_partial,2026-12-28,2026-12-28
-514356,Roméo Lavia,Chelsea,EPL,514356,425319,1190867,existing,2026-10-23,2026-12-28
-fm_1117871,Teddy Sharman-Lowe,Chelsea,EPL,,,1117871,new_unverified,2026-10-29,2026-12-28
-543158,Valentín Barco,Chelsea,EPL,543158,419341,1272440,existing,2026-10-23,2026-12-28
-444463,Wesley Fofana,Chelsea,EPL,444463,373946,917802,existing,2026-10-23,2026-12-28
-539142,Aurèle Amenda,Coventry City,EPL,539142,450271,1257648,existing,2026-10-23,2026-12-28
-fm_302783,Ben Wilson,Coventry City,EPL,,,302783,new_unverified,2026-10-23,2026-12-28
-461102,Bobby Thomas,Coventry City,EPL,461102,395615,1161885,new_linked_full,2026-10-23,2026-12-28
-230730,Brandon Thomas-Asante,Coventry City,EPL,230730,331235,776184,new_linked_full,2026-10-23,2026-12-28
-661888,Caleb Yirenkyi,Coventry City,EPL,661888,561984,1615927,new_linked_full,2026-10-23,2026-12-28
-ws_421944,Carl Rushworth,Coventry City,EPL,,421944,1187236,new_linked_partial,2026-10-23,2026-12-28
-fm_189103,Daniel Bentley,Coventry City,EPL,,,189103,new_unverified,2026-10-23,2026-12-28
-218997,Ellis Simms,Coventry City,EPL,218997,396483,982284,new_linked_full,2026-10-23,2026-12-28
-241293,Ephron Mason-Clark,Coventry City,EPL,241293,342899,798654,new_linked_full,2026-10-23,2026-12-28
-231065,Ethan Pinnock,Coventry City,EPL,231065,342499,711357,existing,2026-10-23,2026-12-28
-428580,Frank Onyeka,Coventry City,EPL,428580,404109,856685,existing,2026-10-23,2026-12-28
-196100,Gustavo Hamer,Coventry City,EPL,196100,332143,775355,new_linked_full,2026-10-23,2026-12-28
-480457,Jack Rudoni,Coventry City,EPL,480457,381107,1030830,new_linked_full,2026-10-23,2026-12-28
-173878,Jay Dasilva,Coventry City,EPL,173878,318767,759814,new_linked_full,2026-10-23,2026-12-28
-204813,Joel Latibeaudiere,Coventry City,EPL,204813,383605,863822,new_linked_full,2026-10-23,2026-12-28
-439668,Josh Eccles,Coventry City,EPL,439668,,962000,new_linked_partial,2026-10-23,2026-12-28
-465390,Kaine Kesler-Hayden,Coventry City,EPL,465390,411201,1089686,new_linked_full,2026-10-23,2026-12-28
-436761,Liam Kitching,Coventry City,EPL,436761,,914399,new_linked_partial,2026-10-23,2026-12-28
-469272,Loum Tchaouna,Coventry City,EPL,469272,425118,1283034,existing,2026-10-23,2026-12-28
-168144,Matt Grimes,Coventry City,EPL,168144,138584,478357,new_linked_full,2026-10-23,2026-12-28
-451284,Milan van Ewijk,Coventry City,EPL,451284,379760,1074750,new_linked_full,2026-10-23,2026-12-28
-627221,Sidiki Cherif,Coventry City,EPL,627221,511378,1524069,existing,2026-10-23,2026-12-28
-566213,Stephen Mfuni,Coventry City,EPL,566213,534073,1613300,existing,2026-10-23,2026-12-28
-210156,Taiwo Awoniyi,Coventry City,EPL,210156,281049,643717,existing,2026-10-23,2026-12-28
-501459,Tatsuhiro Sakamoto,Coventry City,EPL,501459,431539,1025603,new_linked_full,2026-10-23,2026-12-28
-226965,Victor Torp,Coventry City,EPL,226965,409424,845985,new_linked_full,2026-10-23,2026-12-28
-242893,Yann Gboho,Coventry City,EPL,242893,361815,955411,existing,2026-10-23,2026-12-28
-496221,Adam Wharton,Crystal Palace,EPL,496221,430774,1296650,existing,2026-10-23,2026-12-28
-570794,Anan Khalaili,Crystal Palace,EPL,570794,444136,1477878,new_linked_full,2026-10-23,2026-12-28
-220362,Axel Disasi,Crystal Palace,EPL,220362,300426,696646,existing,2026-10-23,2026-12-28
-172850,Ben Chilwell,Crystal Palace,EPL,172850,299272,672469,existing,2026-10-23,2026-12-28
-515621,Chadi Riad,Crystal Palace,EPL,515621,454342,1187506,existing,2026-10-23,2026-12-28
-438464,Cheick Doucouré,Crystal Palace,EPL,438464,,951954,new_linked_partial,2026-10-23,2026-12-28
-427623,Chris Richards,Crystal Palace,EPL,427623,395401,950829,existing,2026-10-23,2026-12-28
-209400,Daichi Kamada,Crystal Palace,EPL,209400,344166,621515,existing,2026-10-23,2026-12-28
-533646,Darío Osorio,Crystal Palace,EPL,533646,445248,1329007,new_linked_full,2026-10-23,2026-12-28
-643426,Dean Benamar,Crystal Palace,EPL,643426,,1690903,existing,2026-12-28,2026-12-28
-172649,Dean Henderson,Crystal Palace,EPL,172649,304008,719330,existing,2026-10-23,2026-12-28
-433154,Dwight McNeil,Crystal Palace,EPL,433154,357427,939542,existing,2026-10-23,2026-12-28
-205533,Eddie Nketiah,Crystal Palace,EPL,205533,345845,,existing,2026-10-23,2026-12-28
-fm_860920,Edward Nketiah,Crystal Palace,EPL,,,860920,new_unverified,2026-10-23,2026-12-28
-485337,Evann Guessand,Crystal Palace,EPL,485337,382587,1087966,existing,2026-10-23,2026-12-28
-605972,Honest Ahanor,Crystal Palace,EPL,605972,535735,1669629,existing,2026-10-23,2026-12-28
-232185,Ismaïla Sarr,Crystal Palace,EPL,232185,322670,771294,existing,2026-10-23,2026-12-28
-651426,Jaydee Canvot,Crystal Palace,EPL,651426,531676,1664722,existing,2026-10-23,2026-12-28
-231747,Jean-Philippe Mateta,Crystal Palace,EPL,231747,328096,706297,existing,2026-10-23,2026-12-28
-152551,Jefferson Lerma,Crystal Palace,EPL,152551,133464,466672,existing,2026-10-23,2026-12-28
-247412,Jørgen Strand Larsen,Crystal Palace,EPL,247412,333048,821100,existing,2026-10-23,2026-12-28
-fm_2251524,Lucca Benetton,Crystal Palace,EPL,,,2251524,new_unverified,2026-12-28,2026-12-28
-450063,Quinten Timber,Crystal Palace,EPL,450063,411078,970563,existing,2026-10-23,2026-12-28
-fm_562726,Remi Matthews,Crystal Palace,EPL,,,562726,new_unverified,2026-10-23,2026-12-28
-223723,Takehiro Tomiyasu,Crystal Palace,EPL,223723,377283,664444,new_linked_full,2026-10-23,2026-12-28
-244723,Tyrick Mitchell,Crystal Palace,EPL,244723,389579,1120224,existing,2026-10-23,2026-12-28
-121709,Walter Benítez,Crystal Palace,EPL,121709,130304,448897,existing,2026-10-23,2026-12-28
-108413,Will Hughes,Crystal Palace,EPL,108413,108638,295067,existing,2026-10-23,2026-12-28
-488024,Yéremy Pino,Crystal Palace,EPL,488024,403865,1047676,existing,2026-10-23,2026-12-28
-559152,Zavier Gozo,Crystal Palace,EPL,559152,505602,1455818,new_linked_full,2026-10-23,2026-12-28
-242313,Óscar Mingueza,Crystal Palace,EPL,242313,397469,952095,existing,2026-10-23,2026-12-28
-154043,Ainsley Maitland-Niles,Everton,EPL,154043,255169,604089,existing,2026-10-23,2026-12-28
-629068,Braiden Graham,Everton,EPL,629068,,1589726,existing,2026-10-23,2026-12-28
-242898,Brennan Johnson,Everton,EPL,242898,379688,1076756,existing,2026-10-23,2026-12-28
-502697,Charly Alcaraz,Everton,EPL,502697,391348,1128965,existing,2026-10-23,2026-12-28
-128295,Christian Nørgaard,Everton,EPL,128295,101856,266520,existing,2026-10-23,2026-12-28
-fm_1797386,George Pickford,Everton,EPL,,,1797386,new_unverified,2026-12-04,2026-12-28
-609873,Harrison Armstrong,Everton,EPL,609873,535879,1559637,existing,2026-10-23,2026-12-28
-244860,Hayden Hackney,Everton,EPL,244860,388651,982394,new_linked_full,2026-10-23,2026-12-28
-114283,Jack Grealish,Everton,EPL,114283,113069,312765,existing,2026-10-23,2026-12-28
-512462,Jake O'Brien,Everton,EPL,512462,424495,1098607,existing,2026-10-23,2026-12-28
-232928,James Garner,Everton,EPL,232928,367781,950474,existing,2026-10-23,2026-12-28
-17761,James Tarkowski,Everton,EPL,17761,131464,243138,existing,2026-10-23,2026-12-28
-480455,Jarrad Branthwaite,Everton,EPL,480455,381045,1030829,existing,2026-10-23,2026-12-28
-111234,Jordan Pickford,Everton,EPL,111234,110189,303919,existing,2026-10-23,2026-12-28
-215413,Kiernan Dewsbury-Hall,Everton,EPL,215413,391256,886016,existing,2026-10-23,2026-12-28
-fm_731855,Mark Travers,Everton,EPL,,,731855,new_unverified,2026-10-23,2026-12-28
-513466,Merlin Röhl,Everton,EPL,513466,419945,1210384,existing,2026-10-23,2026-12-28
-106611,Michael Keane,Everton,EPL,106611,107941,290410,existing,2026-10-23,2026-12-28
-586309,Thierno Barry,Everton,EPL,586309,537713,1398392,existing,2026-10-23,2026-12-28
-fm_581530,Tom King,Everton,EPL,,,581530,new_unverified,2026-10-23,2026-12-28
-496661,Tyler Dibling,Everton,EPL,496661,438067,1292833,existing,2026-10-23,2026-12-28
-550615,Tyrique George,Everton,EPL,550615,523597,1424875,existing,2026-10-23,2026-12-28
-224967,Vitalii Mykolenko,Everton,EPL,224967,345516,874025,existing,2026-10-23,2026-12-28
-153133,Alex Iwobi,Fulham,EPL,153133,136824,604785,existing,2026-10-23,2026-12-28
-169528,Antonee Robinson,Fulham,EPL,169528,306581,662428,existing,2026-10-23,2026-12-28
-fm_210114,Benjamin Lecomte,Fulham,EPL,,,210114,new_unverified,2026-10-23,2026-12-28
-80201,Bernd Leno,Fulham,EPL,80201,92173,215168,existing,2026-10-23,2026-12-28
-232892,Calvin Bassey,Fulham,EPL,232892,396976,877401,existing,2026-10-23,2026-12-28
-571779,César Palacios,Fulham,EPL,571779,534901,1403691,existing,2026-10-23,2026-12-28
-628799,Dan Casey,Fulham,EPL,628799,,1603944,new_linked_partial,2026-12-18,2026-12-28
-fm_1692749,Dino Kaiser,Fulham,EPL,,,1692749,new_unverified,2026-11-27,2026-12-28
-209289,Emile Smith Rowe,Fulham,EPL,209289,363686,889534,existing,2026-10-23,2026-12-28
-551466,Gonzalo García,Fulham,EPL,551466,498798,1413847,existing,2026-10-23,2026-12-28
-153366,Harrison Reed,Fulham,EPL,153366,135724,502420,existing,2026-10-23,2026-12-28
-551050,Hugo Larsson,Fulham,EPL,551050,443796,1339269,existing,2026-10-23,2026-12-28
-174874,Joachim Andersen,Fulham,EPL,174874,231135,503659,existing,2026-10-23,2026-12-28
-246301,Jorge Cuenca,Fulham,EPL,246301,333182,821728,existing,2026-10-23,2026-12-28
-577725,Josh King,Fulham,EPL,577725,515865,1422593,existing,2026-10-23,2026-12-28
-167074,Kenny Tete,Fulham,EPL,167074,145996,469804,existing,2026-10-23,2026-12-28
-560552,Kevin,Fulham,EPL,560552,429174,1318400,existing,2026-10-23,2026-12-28
-547686,Luc De Fougerolles,Fulham,EPL,547686,,1399943,new_linked_partial,2026-10-23,2026-12-28
-616069,Macaulay Zepa,Fulham,EPL,616069,642232,1631628,new_linked_full,2026-10-23,2026-12-28
-500033,Manuel Ángel,Fulham,EPL,500033,606004,1508427,existing,2026-10-23,2026-12-28
-477555,Oscar Bobb,Fulham,EPL,477555,430709,1113790,existing,2026-10-23,2026-12-28
-244042,Rodrigo Muniz,Fulham,EPL,244042,403649,1128945,existing,2026-10-23,2026-12-28
-184349,Ryan Sessegnon,Fulham,EPL,184349,322611,773991,existing,2026-10-23,2026-12-28
-207189,Sander Berge,Fulham,EPL,207189,321020,540963,existing,2026-10-23,2026-12-28
-463210,Shea Charles,Fulham,EPL,463210,428060,1281452,new_linked_full,2026-10-23,2026-12-28
-166477,Timothy Castagne,Fulham,EPL,166477,141169,465750,existing,2026-10-23,2026-12-28
-76357,Tom Cairney,Fulham,EPL,76357,79583,182962,existing,2026-10-23,2026-12-28
-501902,Charlie Hughes,Hull City,EPL,501902,,1331703,new_linked_partial,2026-12-12,2026-12-28
-647839,Christos Mouzakitis,Hull City,EPL,647839,533922,1574198,new_linked_full,2026-10-23,2026-12-28
-fm_518500,Dillon Phillips,Hull City,EPL,,,518500,new_unverified,2026-10-23,2026-12-28
-608227,Elliot Stroud,Hull City,EPL,608227,614510,1272349,new_linked_full,2026-10-23,2026-12-28
-445028,Hidemasa Morita,Hull City,EPL,445028,409279,915102,new_linked_full,2026-10-23,2026-12-28
-626751,Ilyas Ansah,Hull City,EPL,626751,494147,1515977,existing,2026-12-02,2026-12-28
-fm_288880,Jack Butland,Hull City,EPL,,,288880,new_unverified,2026-11-11,2026-12-28
-552946,Jens Hjertø-Dahl,Hull City,EPL,552946,462243,1377949,new_linked_full,2026-10-23,2026-12-28
-462635,Joe Gelhardt,Hull City,EPL,462635,362192,956161,new_linked_full,2026-10-23,2026-12-28
-108416,John Egan,Hull City,EPL,108416,108632,295062,new_linked_full,2026-10-23,2026-12-28
-171270,Kieran Dowell,Hull City,EPL,171270,,605262,new_linked_partial,2026-10-23,2026-12-28
-ws_397331,Konstantinos Tzolakis,Hull City,EPL,,397331,1072068,new_linked_partial,2026-10-23,2026-12-28
-193278,Lewie Coyle,Hull City,EPL,193278,301415,709148,new_linked_full,2026-10-23,2026-12-28
-232905,Liam Millar,Hull City,EPL,232905,391821,932308,new_linked_full,2026-10-23,2026-12-28
-469266,Lucas Gourna-Douath,Hull City,EPL,469266,393137,1137106,existing,2026-10-23,2026-12-28
-597462,Lucas Herrington,Hull City,EPL,597462,606532,1686118,new_linked_full,2026-10-23,2026-12-28
-101282,Matt Crooks,Hull City,EPL,101282,105742,280507,new_linked_full,2026-10-23,2026-12-28
-169359,Matt Targett,Hull City,EPL,169359,136776,538112,new_linked_full,2026-10-23,2026-12-28
-540324,Mohamed Belloumi,Hull City,EPL,540324,457802,1231090,new_linked_full,2026-10-23,2026-12-28
-490884,Mohamed-Ali Cho,Hull City,EPL,490884,399014,1180718,existing,2026-10-23,2026-12-28
-606930,Nobel Mendy,Hull City,EPL,606930,469508,1428427,existing,2026-10-23,2026-12-28
-169432,Oliver McBurnie,Hull City,EPL,169432,138695,509151,new_linked_full,2026-10-23,2026-12-28
-160817,Paddy McNair,Hull City,EPL,160817,244565,575780,new_linked_full,2026-10-23,2026-12-28
-243413,Regan Slater,Hull City,EPL,243413,349981,807930,new_linked_full,2026-10-23,2026-12-28
-232351,Ryan Giles,Hull City,EPL,232351,362831,933635,new_linked_full,2026-10-23,2026-12-28
-146426,Semi Ajayi,Hull City,EPL,146426,247815,410836,new_linked_full,2026-10-23,2026-12-28
-243951,Sorba Thomas,Hull City,EPL,243951,366114,812982,new_linked_full,2026-10-23,2026-12-28
-490094,Tim Iroegbunam,Hull City,EPL,490094,416208,1203512,existing,2026-10-23,2026-12-28
-572584,Abdoul Ouattara,Ipswich Town,EPL,572584,433937,1343053,existing,2026-10-23,2026-12-28
-531442,Abdul Fatawu,Ipswich Town,EPL,531442,430985,1265626,new_linked_full,2026-10-23,2026-12-28
-232457,Anis Mehmeti,Ipswich Town,EPL,232457,403757,1198007,new_linked_full,2026-12-28,2026-12-28
-241117,Azor Matusiwa,Ipswich Town,EPL,241117,355960,797594,new_linked_full,2026-10-23,2026-12-28
-524180,Cameron Humphreys,Ipswich Town,EPL,524180,,1287056,new_linked_partial,2026-10-23,2026-12-28
-ws_140906,Christian Walton,Ipswich Town,EPL,,140906,512013,new_linked_partial,2026-10-23,2026-12-28
-147675,Chuba Akpom,Ipswich Town,EPL,147675,122294,413158,new_linked_full,2026-10-23,2026-12-28
-183015,Cédric Kipré,Ipswich Town,EPL,183015,361329,760398,new_linked_full,2026-10-23,2026-12-28
-442967,Daizen Maeda,Ipswich Town,EPL,442967,377287,728765,new_linked_full,2026-10-23,2026-12-28
-216616,Dara O'Shea,Ipswich Town,EPL,216616,362826,789578,new_linked_full,2026-10-23,2026-12-28
-176420,Darnell Furlong,Ipswich Town,EPL,176420,262401,609733,new_linked_full,2026-10-23,2026-12-28
-543968,Emersonn,Ipswich Town,EPL,543968,429556,1320949,existing,2026-10-23,2026-12-28
-218543,Exequiel Palacios,Ipswich Town,EPL,218543,299684,693599,existing,2026-10-23,2026-12-28
-216055,Florentino,Ipswich Town,EPL,216055,369712,793255,existing,2026-10-23,2026-12-28
-219924,Issa Diop,Ipswich Town,EPL,219924,300359,696443,existing,2026-10-23,2026-12-28
-443261,Jack Clarke,Ipswich Town,EPL,443261,363516,914402,new_linked_full,2026-10-23,2026-12-28
-449429,Jacob Greaves,Ipswich Town,EPL,449429,381161,1079103,new_linked_full,2026-10-23,2026-12-28
-481624,Jaden Philogene,Ipswich Town,EPL,481624,411335,1089645,new_linked_full,2026-10-23,2026-12-28
-474120,Julio Enciso,Ipswich Town,EPL,474120,417747,1073742,existing,2026-10-23,2026-12-28
-461587,Kasey McAteer,Ipswich Town,EPL,461587,429531,1113915,new_linked_full,2026-10-23,2026-12-28
-ws_361867,Kjell Scherpen,Ipswich Town,EPL,,361867,796398,new_linked_partial,2026-10-23,2026-12-28
-455084,Leif Davis,Ipswich Town,EPL,455084,366211,980381,new_linked_full,2026-10-23,2026-12-28
-501390,Marcelino Núñez,Ipswich Town,EPL,501390,417745,1129081,new_linked_full,2026-10-23,2026-12-28
-212314,Sasa Lukic,Ipswich Town,EPL,212314,297395,556972,existing,2026-10-23,2026-12-28
-557012,Sindre Egeli,Ipswich Town,EPL,557012,426913,,new_linked_partial,2026-10-23,2026-12-28
-fm_1307961,Sindre Walle Egeli,Ipswich Town,EPL,,,1307961,new_unverified,2026-10-23,2026-12-28
-431639,Zian Flemming,Ipswich Town,EPL,431639,361694,873559,existing,2026-10-23,2026-12-28
-592740,Alfie Cresswell,Leeds,EPL,592740,,1559625,existing,2026-10-23,2026-12-28
-466525,Anton Stach,Leeds,EPL,466525,401073,881735,existing,2026-10-23,2026-12-28
-248056,Ao Tanaka,Leeds,EPL,248056,423347,935728,existing,2026-10-23,2026-12-28
-427637,Brenden Aaronson,Leeds,EPL,427637,371012,952322,existing,2026-10-23,2026-12-28
-632460,Callum Mills,Leeds,EPL,632460,,1720274,new_linked_partial,2026-12-28,2026-12-28
-200617,Daniel James,Leeds,EPL,200617,302313,717176,existing,2026-10-23,2026-12-28
-177815,Dominic Calvert-Lewin,Leeds,EPL,177815,141469,612150,existing,2026-10-23,2026-12-28
-199598,Ethan Ampadu,Leeds,EPL,199598,322418,780432,existing,2026-10-23,2026-12-28
-243526,Gabriel Gudmundsson,Leeds,EPL,243526,330549,744494,existing,2026-10-23,2026-12-28
-153682,Harry Wilson,Leeds,EPL,153682,333044,494417,existing,2026-10-23,2026-12-28
-486520,Ilia Gruev,Leeds,EPL,486520,382590,1080983,existing,2026-10-23,2026-12-28
-434752,Jaka Bijol,Leeds,EPL,434752,360941,861805,existing,2026-10-23,2026-12-28
-220627,James Justin,Leeds,EPL,220627,301441,710158,existing,2026-10-23,2026-12-28
-432720,James Trafford,Leeds,EPL,432720,404852,1187213,existing,2026-10-23,2026-12-28
-226182,Jayden Bogle,Leeds,EPL,226182,354291,789646,existing,2026-10-23,2026-12-28
-643970,Jayden Lienou,Leeds,EPL,643970,,1797582,existing,2026-10-23,2026-12-28
-214225,Joe Rodon,Leeds,EPL,214225,302312,717174,existing,2026-10-23,2026-12-28
-174594,Lukas Nmecha,Leeds,EPL,174594,347340,861197,existing,2026-10-23,2026-12-28
-437497,Melvin Bard,Leeds,EPL,437497,389064,1092403,existing,2026-10-23,2026-12-28
-173774,Nico Elvedi,Leeds,EPL,173774,243534,517346,existing,2026-10-23,2026-12-28
-435997,Noah Okafor,Leeds,EPL,435997,376090,915797,existing,2026-10-23,2026-12-28
-180135,Sean Longstaff,Leeds,EPL,180135,342811,820024,existing,2026-10-23,2026-12-28
-522047,Tarik Muharemovic,Leeds,EPL,522047,439533,1250485,existing,2026-10-23,2026-12-28
-fm_279481,Alex Cairns,Leeds United,EPL,,,279481,new_unverified,2026-10-23,2026-12-28
-155465,Michael Zetterer,Leeds United,EPL,,,432435,existing,2026-10-23,2026-12-28
-219168,Alexander Isak,Liverpool,EPL,219168,299254,690107,existing,2026-10-23,2026-12-28
-243016,Alexis Mac Allister,Liverpool,EPL,243016,345319,831489,existing,2026-10-23,2026-12-28
-116535,Alisson Becker,Liverpool,EPL,116535,114147,319784,existing,2026-10-23,2026-12-28
-482616,Bradley Barcola,Liverpool,EPL,482616,425366,1297165,existing,2026-10-23,2026-12-28
-243298,Cody Gakpo,Liverpool,EPL,243298,352825,806552,existing,2026-10-23,2026-12-28
-424876,Dominik Szoboszlai,Liverpool,EPL,424876,369875,846005,existing,2026-10-23,2026-12-28
-223541,Federico Chiesa,Liverpool,EPL,223541,322971,784510,existing,2026-10-23,2026-12-28
-494595,Florian Wirtz,Liverpool,EPL,494595,394786,1152455,existing,2026-10-23,2026-12-28
-449027,Giorgi Mamardashvili,Liverpool,EPL,,,948800,existing,2026-10-23,2026-12-28
-647681,Giovanni Leoni,Liverpool,EPL,647681,,1609209,existing,2026-12-28,2026-12-28
-491501,James McConnell,Liverpool,EPL,491501,492375,1231075,existing,2026-10-23,2026-12-28
-216094,Jeremie Frimpong,Liverpool,EPL,216094,392644,966018,existing,2026-10-23,2026-12-28
-171287,Joe Gomez,Liverpool,EPL,171287,136451,568571,existing,2026-10-23,2026-12-28
-606702,Jérémy Jacquet,Liverpool,EPL,606702,468827,1473534,existing,2026-10-23,2026-12-28
-214285,Kostas Tsimikas,Liverpool,EPL,214285,301455,671529,existing,2026-10-23,2026-12-28
-514514,Lewis Koumas,Liverpool,EPL,514514,492374,1364042,new_linked_full,2026-10-23,2026-12-28
-462491,Luke Chambers,Liverpool,EPL,462491,,1249634,new_linked_partial,2026-12-12,2026-12-28
-544877,Milos Kerkez,Liverpool,EPL,544877,424273,1195281,existing,2026-10-23,2026-12-28
-611922,Rio Ngumoha,Liverpool,EPL,611922,548566,1597668,existing,2026-10-23,2026-12-28
-445087,Ronald Araujo,Liverpool,EPL,445087,384711,921253,existing,2026-10-23,2026-12-28
-441266,Ryan Gravenberch,Liverpool,EPL,441266,363884,956683,existing,2026-10-23,2026-12-28
-718875,Talla Ndiaye,Liverpool,EPL,718875,,1933860,existing,2026-12-18,2026-12-28
-591386,Trey Nyoni,Liverpool,EPL,591386,509423,1436258,existing,2026-10-23,2026-12-28
-97032,Virgil van Dijk,Liverpool,EPL,97032,95408,209405,existing,2026-10-23,2026-12-28
-551499,Víctor Muñoz,Liverpool,EPL,551499,548106,1553105,existing,2026-10-23,2026-12-28
-158983,Wataru Endo,Liverpool,EPL,158983,,202643,existing,2026-10-23,2026-12-28
-677945,Will Wright,Liverpool,EPL,677945,,1692224,existing,2026-12-28,2026-12-28
-578153,Abdukodir Khusanov,Manchester City,EPL,578153,493206,1362998,existing,2026-10-23,2026-12-28
-624777,Allan,Manchester City,EPL,624777,521094,1721789,new_linked_full,2026-10-23,2026-12-28
-437730,Antoine Semenyo,Manchester City,EPL,437730,357073,933576,existing,2026-10-23,2026-12-28
-637238,Ayyoub Bouaddi,Manchester City,EPL,637238,504830,1561552,existing,2026-10-23,2026-12-28
-575204,Claudio Echeverri,Manchester City,EPL,575204,,1486264,existing,2026-10-23,2026-12-28
-215379,Elliot Anderson,Manchester City,EPL,215379,402596,1089691,existing,2026-10-23,2026-12-28
-448047,Enzo Fernández,Manchester City,EPL,448047,369430,1137705,existing,2026-10-23,2026-12-28
-223094,Erling Haaland,Manchester City,EPL,223094,315227,737066,existing,2026-10-23,2026-12-28
-595480,Floyd Samba,Manchester City,EPL,595480,,1726962,new_linked_partial,2026-10-23,2026-12-28
-106921,Gerónimo Rulli,Manchester City,EPL,,,245555,existing,2026-10-23,2026-12-28
-204936,Gianluigi Donnarumma,Manchester City,EPL,204936,262515,618878,existing,2026-10-23,2026-12-28
-440993,Iliman Ndiaye,Manchester City,EPL,440993,366116,965764,existing,2026-10-23,2026-12-28
-477424,Josko Gvardiol,Manchester City,EPL,477424,402664,1070712,existing,2026-10-23,2026-12-28
-248875,Jérémy Doku,Manchester City,EPL,248875,388098,942368,existing,2026-10-23,2026-12-28
-554054,Kaden Braithwaite,Manchester City,EPL,554054,540462,1682403,new_linked_full,2026-10-23,2026-12-28
-209036,Marc Guéhi,Manchester City,EPL,209036,374631,844425,existing,2026-10-23,2026-12-28
-91651,Mateo Kovacic,Manchester City,EPL,91651,93894,239219,existing,2026-10-23,2026-12-28
-465351,Matheus Nunes,Manchester City,EPL,465351,394933,955529,existing,2026-10-23,2026-12-28
-472769,Nico O'Reilly,Manchester City,EPL,472769,468847,1300526,existing,2026-10-23,2026-12-28
-209244,Phil Foden,Manchester City,EPL,209244,331254,815006,existing,2026-10-23,2026-12-28
-448514,Rayan Aït-Nouri,Manchester City,EPL,448514,,933845,existing,2026-10-23,2026-12-28
-466052,Rayan Cherki,Manchester City,EPL,466052,386153,1104053,existing,2026-10-23,2026-12-28
-477064,Rico Lewis,Manchester City,EPL,477064,444791,1288450,existing,2026-10-23,2026-12-28
-616288,Ryan McAidoo,Manchester City,EPL,616288,584927,1680328,existing,2026-10-23,2026-12-28
-171314,Rúben Dias,Manchester City,EPL,171314,313171,614006,existing,2026-10-23,2026-12-28
-616222,Vitor Reis,Manchester City,EPL,616222,478314,1580952,existing,2026-10-23,2026-12-28
-493250,Amad Diallo,Manchester United,EPL,493250,386634,1070052,existing,2026-10-23,2026-12-28
-532605,Andrey Santos,Manchester United,EPL,532605,451236,1372921,existing,2026-10-23,2026-12-28
-606745,Ayden Heaven,Manchester United,EPL,606745,517341,1559639,existing,2026-10-23,2026-12-28
-485711,Benjamin Sesko,Manchester United,EPL,485711,424191,1073977,existing,2026-10-23,2026-12-28
-141746,Bruno Fernandes,Manchester United,EPL,141746,123761,422685,existing,2026-10-23,2026-12-28
-446008,Bryan Mbeumo,Manchester United,EPL,446008,353377,923312,existing,2026-10-23,2026-12-28
-535301,Carlos Baleba,Manchester United,EPL,535301,436048,1352713,existing,2026-10-23,2026-12-28
-576622,Daniel Armer,Manchester United,EPL,576622,,1726964,new_linked_partial,2026-12-18,2026-12-28
-216051,Diogo Dalot,Manchester United,EPL,216051,353418,751550,existing,2026-10-23,2026-12-28
-577974,Harry Amass,Manchester United,EPL,577974,,1430832,new_linked_partial,2026-10-23,2026-12-28
-95658,Harry Maguire,Manchester United,EPL,95658,99487,255610,existing,2026-10-23,2026-12-28
-547037,Jack Fletcher,Manchester United,EPL,547037,,1575707,existing,2026-11-11,2026-12-28
-458249,Joshua Zirkzee,Manchester United,EPL,458249,383956,950830,existing,2026-10-23,2026-12-28
-59735,Karl Darlow,Manchester United,EPL,,,163604,existing,2026-10-23,2026-12-28
-516895,Kobbie Mainoo,Manchester United,EPL,516895,460260,1292810,existing,2026-10-23,2026-12-28
-550864,Leny Yoro,Manchester United,EPL,550864,437299,1358581,existing,2026-10-23,2026-12-28
-221820,Lisandro Martínez,Manchester United,EPL,221820,340105,847983,existing,2026-10-23,2026-12-28
-106760,Luke Shaw,Manchester United,EPL,106760,118244,362694,existing,2026-10-23,2026-12-28
-176297,Marcus Rashford,Manchester United,EPL,176297,300299,696365,existing,2026-10-23,2026-12-28
-184341,Mason Mount,Manchester United,EPL,184341,343346,750032,existing,2026-10-23,2026-12-28
-430871,Matheus Cunha,Manchester United,EPL,430871,362758,863098,existing,2026-10-23,2026-12-28
-209365,Matthijs de Ligt,Manchester United,EPL,209365,320374,769895,existing,2026-10-23,2026-12-28
-230001,Noussair Mazraoui,Manchester United,EPL,230001,349932,775539,existing,2026-10-23,2026-12-28
-596777,Patrick Dorgu,Manchester United,EPL,596777,495260,1526560,existing,2026-10-23,2026-12-28
-606713,Reece Munro,Manchester United,EPL,606713,,1526695,new_linked_partial,2026-12-28,2026-12-28
-465247,Senne Lammens,Manchester United,EPL,465247,402184,1178602,existing,2026-10-23,2026-12-28
-576628,Shea Lacey,Manchester United,EPL,576628,563779,1436260,existing,2026-10-23,2026-12-28
-fm_24155,Tom Heaton,Manchester United,EPL,,,24155,new_unverified,2026-11-27,2026-12-28
-519913,Tyler Fletcher,Manchester United,EPL,519913,,1676985,existing,2026-10-29,2026-12-28
-166989,Youri Tielemans,Manchester United,EPL,166989,136345,465960,existing,2026-10-23,2026-12-28
-749271,Afner Cá,Newcastle,EPL,749271,,2146876,new_linked_partial,2026-12-18,2026-12-28
-632794,Aladji Bamba,Newcastle,EPL,632794,546589,1695681,existing,2026-10-23,2026-12-28
-463726,Amar Dedic,Newcastle,EPL,463726,418203,958010,new_linked_full,2026-10-23,2026-12-28
-449434,Anthony Elanga,Newcastle,EPL,449434,413211,1050166,existing,2026-10-23,2026-12-28
-611665,Bazoumana Touré,Newcastle,EPL,611665,551965,1624586,existing,2026-10-23,2026-12-28
-78916,Dan Burn,Newcastle,EPL,78916,82277,188058,existing,2026-10-23,2026-12-28
-119471,Fabian Schär,Newcastle,EPL,119471,82726,189982,existing,2026-10-23,2026-12-28
-201666,Harvey Barnes,Newcastle,EPL,201666,331382,760359,existing,2026-10-23,2026-12-28
-114243,Jacob Murphy,Newcastle,EPL,114243,141486,521148,existing,2026-10-23,2026-12-28
-232653,Jacob Ramsey,Newcastle,EPL,232653,369813,1021929,existing,2026-10-23,2026-12-28
-200089,Joe Willock,Newcastle,EPL,200089,342563,860975,existing,2026-10-23,2026-12-28
-180974,Joelinton,Newcastle,EPL,180974,201755,535936,existing,2026-10-23,2026-12-28
-671875,Kyran Thompson,Newcastle,EPL,671875,,1816289,new_linked_partial,2026-10-23,2026-12-28
-553746,Leo Shahar,Newcastle,EPL,553746,,1414761,existing,2026-10-23,2026-12-28
-487838,Lewis Hall,Newcastle,EPL,487838,430294,1197655,existing,2026-10-23,2026-12-28
-547719,Lewis Miley,Newcastle,EPL,547719,474264,1296763,existing,2026-10-23,2026-12-28
-470551,Lukás Hornícek,Newcastle,EPL,470551,415682,1186978,new_linked_full,2026-10-23,2026-12-28
-465642,Malick Thiaw,Newcastle,EPL,465642,393355,1137407,existing,2026-10-23,2026-12-28
-665243,Mason Miley,Newcastle,EPL,665243,,1867092,new_linked_partial,2026-10-23,2026-12-28
-613221,Matias Fernandez-Pardo,Newcastle,EPL,613221,475462,1444231,existing,2026-10-23,2026-12-28
-655585,Michael Mills,Newcastle,EPL,655585,,1693396,new_linked_partial,2026-10-23,2026-12-28
-578512,Miodrag Pivas,Newcastle,EPL,578512,,1655958,new_linked_partial,2026-10-23,2026-12-28
-465694,Nico González,Newcastle,EPL,465694,422939,1280132,existing,2026-10-23,2026-12-28
-636852,Sean Steur,Newcastle,EPL,636852,552573,1643770,new_linked_full,2026-10-23,2026-12-28
-220237,Sven Botman,Newcastle,EPL,220237,379732,956682,existing,2026-10-23,2026-12-28
-441191,Tino Livramento,Newcastle,EPL,441191,415174,1107910,existing,2026-10-23,2026-12-28
-601767,Vakhtang Salia,Newcastle,EPL,601767,,1622265,new_linked_partial,2026-10-23,2026-12-28
-538207,William Osula,Newcastle,EPL,538207,416209,1258092,existing,2026-10-23,2026-12-28
-216646,Yoane Wissa,Newcastle,EPL,216646,296240,666857,existing,2026-10-23,2026-12-28
-fm_1438570,Ewen Jaouen,Newcastle United,EPL,,,1438570,new_unverified,2026-10-23,2026-12-28
-98747,Nick Pope,Newcastle United,EPL,,,280484,existing,2026-10-23,2026-12-28
-465680,Arnaud Kalimuendo,Nottingham Forest,EPL,465680,384005,1095445,existing,2026-10-23,2026-12-28
-209046,Callum Hudson-Odoi,Nottingham Forest,EPL,209046,350088,846383,existing,2026-10-23,2026-12-28
-60689,Chris Wood,Nottingham Forest,EPL,60689,73380,169719,existing,2026-10-23,2026-12-28
-456512,Dan Ndoye,Nottingham Forest,EPL,456512,398414,1022649,existing,2026-10-23,2026-12-28
-247348,Daniel Muñoz,Nottingham Forest,EPL,247348,400496,859282,existing,2026-10-23,2026-12-28
-595085,Grady McDonnell,Nottingham Forest,EPL,595085,,1844097,new_linked_partial,2026-12-12,2026-12-28
-210462,Ibrahim Sangaré,Nottingham Forest,EPL,210462,328075,795371,existing,2026-10-23,2026-12-28
-482973,Igor Jesus,Nottingham Forest,EPL,482973,397497,1082102,existing,2026-10-23,2026-12-28
-575458,Jair Cunha,Nottingham Forest,EPL,575458,443545,1391209,existing,2026-10-23,2026-12-28
-432714,James McAtee,Nottingham Forest,EPL,432714,425576,1107648,existing,2026-10-23,2026-12-28
-221389,John Victor,Nottingham Forest,EPL,,,749834,existing,2026-10-23,2026-12-28
-463034,Liam Delap,Nottingham Forest,EPL,463034,401254,1113903,existing,2026-10-23,2026-12-28
-470315,Luca Netz,Nottingham Forest,EPL,470315,394888,1155130,existing,2026-10-23,2026-12-28
-85633,Matz Sels,Nottingham Forest,EPL,85633,78386,181069,existing,2026-10-23,2026-12-28
-222531,Morgan Gibbs-White,Nottingham Forest,EPL,222531,332867,789502,existing,2026-10-23,2026-12-28
-575476,Murillo,Nottingham Forest,EPL,575476,445424,1458711,existing,2026-10-23,2026-12-28
-215136,Neco Williams,Nottingham Forest,EPL,215136,386969,1078788,existing,2026-10-23,2026-12-28
-250199,Nicolás Domínguez,Nottingham Forest,EPL,250199,334653,827315,existing,2026-10-23,2026-12-28
-227444,Nikola Milenkovic,Nottingham Forest,EPL,227444,319785,766611,existing,2026-10-23,2026-12-28
-159506,Ola Aina,Nottingham Forest,EPL,159506,315543,682548,existing,2026-10-23,2026-12-28
-568420,Ousmane Diomande,Nottingham Forest,EPL,568420,443663,1425182,new_linked_full,2026-10-23,2026-12-28
-204968,Ryan Yates,Nottingham Forest,EPL,204968,342830,775614,existing,2026-10-23,2026-12-28
-fm_887969,Steven Benda,Nottingham Forest,EPL,,,887969,new_unverified,2026-12-04,2026-12-28
-204561,Xaver Schlager,Nottingham Forest,EPL,204561,262856,620027,existing,2026-10-23,2026-12-28
-549067,Zach Abbott,Nottingham Forest,EPL,549067,,1296769,existing,2026-10-23,2026-12-28
-171422,Alan Browne,Sunderland,EPL,171422,,434498,new_linked_partial,2026-11-27,2026-12-28
-441264,Brian Brobbey,Sunderland,EPL,441264,404568,940446,existing,2026-10-23,2026-12-28
-549912,Chemsdine Talbi,Sunderland,EPL,549912,476110,1368654,existing,2026-10-23,2026-12-28
-554197,Chris Rigg,Sunderland,EPL,554197,469645,1327319,existing,2026-10-23,2026-12-28
-223827,Dan Ballard,Sunderland,EPL,223827,371761,974268,existing,2026-10-23,2026-12-28
-638411,Dayann Méthalie,Sunderland,EPL,638411,534461,1664716,existing,2026-10-23,2026-12-28
-484420,Enzo Le Fée,Sunderland,EPL,484420,398393,1049999,existing,2026-10-23,2026-12-28
-84450,Granit Xhaka,Sunderland,EPL,84450,89401,207236,existing,2026-10-23,2026-12-28
-547027,Habib Diarra,Sunderland,EPL,547027,422818,1285866,existing,2026-10-23,2026-12-28
-570929,Jack Whittaker,Sunderland,EPL,570929,,1630719,existing,2026-12-28,2026-12-28
-232356,Jenson Jones,Sunderland,EPL,232356,,1341017,existing,2026-12-04,2026-12-28
-699989,Jocelin Ta Bi,Sunderland,EPL,699989,606073,1690655,existing,2026-10-23,2026-12-28
-661313,Juan Angulo,Sunderland,EPL,661313,533382,,new_linked_partial,2026-10-23,2026-12-28
-fm_1829355,Juan Riquelme Angulo,Sunderland,EPL,,,1829355,new_unverified,2026-10-23,2026-12-28
-696104,Jules Ahoka,Sunderland,EPL,696104,583276,1811265,new_linked_full,2026-10-23,2026-12-28
-135720,Kevin Danso,Sunderland,EPL,135720,330816,754126,existing,2026-10-23,2026-12-28
-167512,Luke O'Nien,Sunderland,EPL,167512,134373,480253,existing,2026-10-23,2026-12-28
-549940,Malick Fofana,Sunderland,EPL,549940,438102,1364069,existing,2026-10-23,2026-12-28
-515046,Melker Ellborg,Sunderland,EPL,,,1186615,existing,2026-10-23,2026-12-28
-536661,Nilson Angulo,Sunderland,EPL,536661,443064,1287010,existing,2026-10-23,2026-12-28
-577669,Noah Sadiki,Sunderland,EPL,577669,437449,1359649,existing,2026-10-23,2026-12-28
-200834,Nordi Mukiele,Sunderland,EPL,200834,299077,602304,existing,2026-10-23,2026-12-28
-201895,Omar Alderete,Sunderland,EPL,201895,344639,751998,existing,2026-10-23,2026-12-28
-434399,Reinildo Mandava,Sunderland,EPL,434399,361812,600524,existing,2026-10-23,2026-12-28
-498016,Robin Roefs,Sunderland,EPL,498016,422814,1125720,existing,2026-10-23,2026-12-28
-461199,Romaine Mundle,Sunderland,EPL,461199,450254,1123947,existing,2026-10-23,2026-12-28
-93605,Thomas Meunier,Sunderland,EPL,93605,104376,277771,existing,2026-10-23,2026-12-28
-629583,Tom Proctor,Sunderland,EPL,629583,,1720859,new_linked_partial,2026-12-02,2026-12-28
-487676,Trai Hume,Sunderland,EPL,487676,424514,1067763,existing,2026-10-23,2026-12-28
-604211,Tymur Tutierov,Sunderland,EPL,604211,538450,1421003,existing,2026-10-23,2026-12-28
-437505,Wilson Isidor,Sunderland,EPL,437505,363535,887703,existing,2026-10-23,2026-12-28
-122798,Andy Robertson,Tottenham,EPL,122798,115726,357880,existing,2026-10-23,2026-12-28
-485055,Antonín Kinsky,Tottenham,EPL,485055,457006,1341475,existing,2026-10-23,2026-12-28
-547701,Archie Gray,Tottenham,EPL,547701,429922,1323305,existing,2026-10-23,2026-12-28
-115556,Ben Davies,Tottenham,EPL,115556,103837,276121,existing,2026-10-23,2026-12-28
-499726,Callum Olusesi,Tottenham,EPL,499726,,1431275,existing,2026-10-23,2026-12-28
-232787,Conor Gallagher,Tottenham,EPL,232787,375621,966027,existing,2026-10-23,2026-12-28
-445044,Dejan Kulusevski,Tottenham,EPL,445044,355855,935379,new_linked_full,2026-10-23,2026-12-28
-487053,Destiny Udogie,Tottenham,EPL,487053,401044,1052898,existing,2026-10-23,2026-12-28
-154566,Dominic Solanke,Tottenham,EPL,154566,136459,591734,existing,2026-10-23,2026-12-28
-172780,James Maddison,Tottenham,EPL,172780,137015,493165,existing,2026-10-23,2026-12-28
-469142,Jan Paul van Hecke,Tottenham,EPL,469142,365402,974618,existing,2026-10-23,2026-12-28
-611917,Luca Williams-Barnett,Tottenham,EPL,611917,545662,1636112,existing,2026-10-23,2026-12-28
-570526,Lucas Bergvall,Tottenham,EPL,570526,505295,1386775,existing,2026-10-23,2026-12-28
-221466,Marcos Senesi,Tottenham,EPL,221466,328330,785411,existing,2026-10-23,2026-12-28
-551226,Mateus Fernandes,Tottenham,EPL,551226,447231,1356312,existing,2026-10-23,2026-12-28
-511499,Mathys Tel,Tottenham,EPL,511499,422885,1288111,existing,2026-10-23,2026-12-28
-491279,Micky van de Ven,Tottenham,EPL,491279,425229,1097466,existing,2026-10-23,2026-12-28
-460842,Mohammed Kudus,Tottenham,EPL,460842,400166,891743,existing,2026-10-23,2026-12-28
-465920,Mykhailo Mudryk,Tottenham,EPL,465920,409376,976506,new_linked_full,2026-10-23,2026-12-28
-438234,Omar Marmoush,Tottenham,EPL,438234,394749,839204,existing,2026-10-23,2026-12-28
-441164,Pedro Porro,Tottenham,EPL,441164,362352,941573,existing,2026-10-23,2026-12-28
-212319,Richarlison,Tottenham,EPL,212319,317804,654908,existing,2026-10-23,2026-12-28
-202993,Rodrigo Bentancur,Tottenham,EPL,202993,303657,620618,existing,2026-10-23,2026-12-28
-432422,Sandro Tonali,Tottenham,EPL,432422,343501,867414,existing,2026-10-23,2026-12-28
-510281,Sávio,Tottenham,EPL,510281,397821,1174337,existing,2026-10-23,2026-12-28
-109646,Tosin Adarabioyo,Tottenham,EPL,109646,136464,683402,existing,2026-10-23,2026-12-28
-fm_1513790,Jacob Knightbridge,Tottenham Hotspur,EPL,,,1513790,new_unverified,2026-12-28,2026-12-28
-fm_1524184,Luca Gunter,Tottenham Hotspur,EPL,,,1524184,new_unverified,2026-11-11,2026-12-28
-67089,Martin Dúbravka,Tottenham Hotspur,EPL,,,72241,existing,2026-10-23,2026-12-28
-472739,Carl Rushworth,,EPL,472739,,,new_unverified,2026-10-23,2026-12-28
-108813,Christian Walton,,EPL,108813,,,new_unverified,2026-10-23,2026-12-28
-240514,Kjell Scherpen,,EPL,240514,,,new_unverified,2026-10-23,2026-12-28
-473284,Konstantinos Tzolakis,,EPL,473284,,,new_unverified,2026-10-23,2026-12-28
+198869,Ben White,Arsenal,EPL,198869,322036,776151,existing,2026-10-23,2027-01-01
+208706,Bruno Guimarães,Arsenal,EPL,208706,338780,850354,existing,2026-10-23,2027-01-01
+223340,Bukayo Saka,Arsenal,EPL,223340,367185,961995,existing,2026-10-23,2027-01-01
+439509,Christos Tzolis,Arsenal,EPL,439509,399296,1157237,new_linked_full,2026-10-23,2027-01-01
+500040,Cristhian Mosquera,Arsenal,EPL,500040,425591,1298907,existing,2026-10-23,2027-01-01
+154561,David Raya,Arsenal,EPL,154561,276366,562727,existing,2026-10-23,2027-01-01
+204480,Declan Rice,Arsenal,EPL,204480,332325,654096,existing,2026-10-23,2027-01-01
+232413,Eberechi Eze,Arsenal,EPL,232413,332403,818975,existing,2026-10-23,2027-01-01
+499175,Ethan Nwaneri,Arsenal,EPL,499175,456771,1254234,existing,2026-10-23,2027-01-01
+199798,Ezri Konsa,Arsenal,EPL,199798,301440,710159,existing,2026-10-23,2027-01-01
+226597,Gabriel Magalhães,Arsenal,EPL,226597,334087,795179,existing,2026-10-23,2027-01-01
+fm_952029,Illan Meslier,Arsenal,EPL,,,952029,new_unverified,2026-10-23,2027-01-01
+445122,Jurriën Timber,Arsenal,EPL,445122,388650,942381,existing,2026-10-23,2027-01-01
+219847,Kai Havertz,Arsenal,EPL,219847,326413,749736,existing,2026-10-23,2027-01-01
+109745,Kepa Arrizabalaga,Arsenal,EPL,,113880,317564,existing,2026-10-23,2027-01-01
+184029,Martin Ødegaard,Arsenal,EPL,184029,247454,534670,existing,2026-10-23,2027-01-01
+481655,Martín Zubimendi,Arsenal,EPL,481655,372424,1031325,existing,2026-10-23,2027-01-01
+616077,Max Dowman,Arsenal,EPL,616077,571994,1635773,existing,2026-10-23,2027-01-01
+195384,Mikel Merino,Arsenal,EPL,195384,238916,574645,existing,2026-10-23,2027-01-01
+499169,Myles Lewis-Skelly,Arsenal,EPL,499169,467918,1406436,existing,2026-10-23,2027-01-01
+248857,Noni Madueke,Arsenal,EPL,248857,389935,1084981,existing,2026-10-23,2027-01-01
+448104,Piero Hincapié,Arsenal,EPL,448104,404832,1137667,existing,2026-10-23,2027-01-01
+466075,Riccardo Calafiori,Arsenal,EPL,466075,386519,1105912,existing,2026-10-23,2027-01-01
+224117,Viktor Gyökeres,Arsenal,EPL,224117,362815,664500,existing,2026-10-23,2027-01-01
+462424,William Saliba,Arsenal,EPL,462424,361822,955406,existing,2026-11-27,2027-01-01
+214590,Aaron Wan-Bissaka,Aston Villa,EPL,214590,331924,760320,existing,2026-10-23,2027-01-01
+493105,Alejandro Garnacho,Aston Villa,EPL,493105,437022,1203665,existing,2026-10-23,2027-01-01
+653481,Alysson,Aston Villa,EPL,653481,520919,1656860,existing,2026-10-23,2027-01-01
+226944,Boubacar Kamara,Aston Villa,EPL,226944,331790,816325,existing,2026-10-23,2027-01-01
+645618,Bradley Burrowes,Aston Villa,EPL,645618,,1639163,existing,2026-10-23,2027-01-01
+690838,Brian Madjo,Aston Villa,EPL,690838,555332,1729841,existing,2026-10-23,2027-01-01
+195546,Emiliano Buendía,Aston Villa,EPL,195546,260592,610184,existing,2026-10-23,2027-01-01
+577285,George Hemmings,Aston Villa,EPL,577285,576066,1607333,existing,2026-10-23,2027-01-01
+441302,Ian Maatsen,Aston Villa,EPL,441302,384134,966026,existing,2026-10-23,2027-01-01
+638987,Ibrahim Mbaye,Aston Villa,EPL,638987,535536,1593857,existing,2026-10-23,2027-01-01
+fm_1340673,James Wright,Aston Villa,EPL,,,1340673,new_unverified,2026-10-23,2027-01-01
+614071,Johan Manzambi,Aston Villa,EPL,614071,532577,1520063,existing,2026-10-23,2027-01-01
+122806,John McGinn,Aston Villa,EPL,122806,318449,356406,existing,2026-10-23,2027-01-01
+448089,João Gomes,Aston Villa,EPL,448089,403693,1174672,existing,2026-10-23,2027-01-01
+515597,Lamare Bogarde,Aston Villa,EPL,515597,408946,1190033,existing,2026-10-23,2027-01-01
+119090,Leon Goretzka,Aston Villa,EPL,119090,115519,343748,existing,2026-10-23,2027-01-01
+571380,Luka Lynch,Aston Villa,EPL,571380,,1553189,new_linked_partial,2026-10-23,2027-01-01
+72147,Marco Bizot,Aston Villa,EPL,72147,83824,195782,existing,2026-10-23,2027-01-01
+487992,Matteo Ruggeri,Aston Villa,EPL,487992,402046,1051097,existing,2026-10-23,2027-01-01
+199796,Matty Cash,Aston Villa,EPL,199796,322043,729731,existing,2026-10-23,2027-01-01
+671103,Modou Kéba Cissé,Aston Villa,EPL,671103,,1714552,new_linked_partial,2026-11-11,2027-01-01
+517052,Nicolas Jackson,Aston Villa,EPL,517052,426050,1197347,existing,2026-10-23,2027-01-01
+244954,Pau Torres,Aston Villa,EPL,244954,344259,792645,existing,2026-10-23,2027-01-01
+88894,Ross Barkley,Aston Villa,EPL,88894,92547,215384,existing,2026-10-23,2027-01-01
+173879,Tammy Abraham,Aston Villa,EPL,173879,317506,749661,existing,2026-10-23,2027-01-01
+245719,Taylor Harwood-Bellis,Aston Villa,EPL,245719,384061,966021,new_linked_full,2026-10-23,2027-01-01
+569577,Triston Rowe,Aston Villa,EPL,569577,,1442496,existing,2026-10-23,2027-01-01
+149484,Tyrone Mings,Aston Villa,EPL,149484,123167,419664,existing,2026-10-23,2027-01-01
+184667,Victor Lindelöf,Aston Villa,EPL,184667,100008,258269,existing,2026-10-23,2027-01-01
+433969,Zion Suzuki,Aston Villa,EPL,433969,447570,1053679,existing,2026-10-23,2027-01-01
+54469,Adam Smith,Bournemouth,EPL,54469,69877,160447,existing,2026-10-23,2027-01-01
+494521,Adrien Truffert,Bournemouth,EPL,494521,398301,1177358,existing,2026-10-23,2027-01-01
+503139,Alex Scott,Bournemouth,EPL,503139,410998,1233655,existing,2026-10-23,2027-01-01
+614574,Alex Tóth,Bournemouth,EPL,614574,476166,1449690,existing,2026-10-23,2027-01-01
+489888,Amine Adli,Bournemouth,EPL,489888,389409,1079557,existing,2026-10-23,2027-01-01
+483067,António Silva,Bournemouth,EPL,483067,443613,1292092,new_linked_full,2026-10-23,2027-01-01
+242882,Bafodé Diakité,Bournemouth,EPL,242882,366875,979752,existing,2026-10-23,2027-01-01
+496208,Ben Gannon-Doak,Bournemouth,EPL,496208,430350,1324871,existing,2026-10-23,2027-01-01
+523700,Daniel Jebbison,Bournemouth,EPL,523700,415163,1253827,new_linked_full,2026-10-23,2027-01-01
+111317,David Brooks,Bournemouth,EPL,111317,295084,674014,existing,2026-10-23,2027-01-01
+457569,Djordje Petrovic,Bournemouth,EPL,457569,406564,1067256,existing,2026-10-23,2027-01-01
+444102,Evanilson,Bournemouth,EPL,444102,384430,1098096,existing,2026-10-23,2027-01-01
+463981,James Hill,Bournemouth,EPL,463981,362837,959407,existing,2026-10-23,2027-01-01
+494928,Juanlu Sánchez,Bournemouth,EPL,494928,395187,1158512,existing,2026-10-23,2027-01-01
+575901,Julio Soler,Bournemouth,EPL,575901,437310,1358655,existing,2026-10-23,2027-01-01
+560262,Junior Kroupi,Bournemouth,EPL,560262,479170,1460534,existing,2026-10-29,2027-01-01
+222683,Justin Kluivert,Bournemouth,EPL,222683,331579,794253,existing,2026-10-23,2027-01-01
+155408,Lewis Cook,Bournemouth,EPL,155408,136456,562724,existing,2026-10-23,2027-01-01
+201658,Marcus Tavernier,Bournemouth,EPL,201658,344314,789630,existing,2026-10-23,2027-01-01
+230650,Michele Di Gregorio,Bournemouth,EPL,,,766062,existing,2026-10-23,2027-01-01
+499604,Rayan,Bournemouth,EPL,499604,472122,1478295,existing,2026-10-23,2027-01-01
+158499,Ryan Christie,Bournemouth,EPL,158499,128882,439369,existing,2026-10-23,2027-01-01
+200785,Tyler Adams,Bournemouth,EPL,200785,315275,729769,existing,2026-10-23,2027-01-01
+620487,Veljko Milosavljevic,Bournemouth,EPL,620487,,1666977,existing,2027-01-01,2027-01-01
+fm_1096635,Will Dennis,Bournemouth,EPL,,,1096635,new_unverified,2026-10-23,2027-01-01
+561245,Álvaro Rodríguez,Bournemouth,EPL,561245,460772,1327406,existing,2026-10-23,2027-01-01
+472713,Aaron Hickey,Brentford,EPL,472713,402367,1002039,existing,2026-10-23,2027-01-01
+543295,Antoni Milambo,Brentford,EPL,543295,,1276312,existing,2026-12-18,2027-01-01
+612534,Benjamin Fredrick,Brentford,EPL,612534,,1478706,new_linked_partial,2026-10-23,2027-01-01
+75115,Callum Wilson,Brentford,EPL,75115,134115,184321,existing,2026-10-23,2027-01-01
+200720,Caoimhín Kelleher,Brentford,EPL,200720,322176,776689,existing,2026-10-23,2027-01-01
+533463,Dango Ouattara,Brentford,EPL,533463,422183,1250253,existing,2026-10-23,2027-01-01
+613804,El Hadji Malick Diouf,Brentford,EPL,613804,479288,1451265,existing,2026-10-23,2027-01-01
+fm_806579,Ellery Balcombe,Brentford,EPL,235448,329831,806579,new_linked_full,2026-10-23,2027-01-01
+244858,Fábio Carvalho,Brentford,EPL,244858,401385,963965,existing,2026-10-23,2027-01-01
+626464,Gustavo Nunes,Brentford,EPL,626464,492869,1516030,existing,2026-10-23,2027-01-01
+507433,Hákon Rafn Valdimarsson,Brentford,EPL,507433,412313,850962,existing,2026-10-23,2027-01-01
+502500,Igor Thiago,Brentford,EPL,502500,443784,1302005,existing,2026-10-23,2027-01-01
+444180,Jaidon Anthony,Brentford,EPL,444180,400610,1171140,existing,2026-10-23,2027-01-01
+513086,Jannik Schuster,Brentford,EPL,513086,533784,1572340,new_linked_full,2026-10-23,2027-01-01
+fm_1341538,Ji-Soo Kim,Brentford,EPL,,,1341538,new_unverified,2026-12-18,2027-01-01
+183656,Josh Dasilva,Brentford,EPL,183656,,759566,existing,2026-12-02,2027-01-01
+593174,Kaye Furo,Brentford,EPL,593174,,1413853,existing,2027-01-01,2027-01-01
+249231,Keane Lewis-Potter,Brentford,EPL,249231,368512,1010426,existing,2026-10-23,2027-01-01
+513418,Kevin Schade,Brentford,EPL,513418,407260,1083796,existing,2026-10-23,2027-01-01
+570241,Kim Ji-Soo,Brentford,EPL,570241,,,new_unverified,2026-12-18,2027-01-01
+191866,Kristoffer Ajer,Brentford,EPL,191866,321085,552718,existing,2026-10-23,2027-01-01
+513545,Mamadou Sangaré,Brentford,EPL,513545,442971,1185211,existing,2026-10-23,2027-01-01
+207283,Mathias Jensen,Brentford,EPL,207283,339674,650616,existing,2026-10-23,2027-01-01
+607464,Michael Kayode,Brentford,EPL,607464,470031,1429912,existing,2026-10-23,2027-01-01
+440089,Mikkel Damsgaard,Brentford,EPL,440089,401168,888912,existing,2026-10-23,2027-01-01
+432830,Nathan Collins,Brentford,EPL,432830,372724,961306,existing,2026-10-23,2027-01-01
+194010,Rico Henry,Brentford,EPL,194010,229562,562892,existing,2026-10-23,2027-01-01
+444765,Sepp van den Berg,Brentford,EPL,444765,351705,919435,existing,2026-10-23,2027-01-01
+204580,Vitaly Janelt,Brentford,EPL,204580,298689,688273,existing,2026-10-23,2027-01-01
+508395,Yehor Yarmoliuk,Brentford,EPL,508395,444304,1157236,existing,2026-10-23,2027-01-01
+519324,Amario Cozier-Duberry,Brighton,EPL,519324,,1254170,new_linked_partial,2026-10-23,2027-01-01
+489639,Bart Verbruggen,Brighton,EPL,489639,400138,1131987,existing,2026-10-23,2027-01-01
+647850,Charalampos Kostoulas,Brighton,EPL,647850,533923,1561249,existing,2026-10-23,2027-01-01
+592984,Chema Andrés,Brighton,EPL,592984,539663,1586552,existing,2026-10-23,2027-01-01
+451490,Costinha,Brighton,EPL,451490,395954,1079456,new_linked_full,2026-10-23,2027-01-01
+514254,Diego Gómez,Brighton,EPL,514254,446133,1354561,existing,2026-10-23,2027-01-01
+471551,Femi Azeez,Brighton,EPL,471551,402779,1083185,new_linked_full,2026-12-02,2027-01-01
+231416,Ferdi Kadioglu,Brighton,EPL,231416,321958,774448,existing,2026-10-23,2027-01-01
+463067,Georginio Rutter,Brighton,EPL,463067,362433,956925,existing,2026-10-23,2027-01-01
+612855,Ibrahim Osman,Brighton,EPL,612855,519755,1215410,existing,2026-10-23,2027-01-01
+532529,Jack Hinshelwood,Brighton,EPL,532529,469629,1251334,existing,2026-10-23,2027-01-01
+512123,Jaouen Hadjam,Brighton,EPL,512123,438657,1178324,new_linked_full,2026-10-23,2027-01-01
+83299,Lewis Dunk,Brighton,EPL,83299,86441,201690,existing,2026-10-23,2027-01-01
+610799,Luka Vuskovic,Brighton,EPL,610799,533010,1413996,existing,2026-10-23,2027-01-01
+611695,Malick Yalcouyé,Brighton,EPL,611695,533015,,new_linked_partial,2026-10-23,2027-01-01
+467779,Mats Wieffer,Brighton,EPL,467779,445059,970243,existing,2026-10-23,2027-01-01
+219249,Matt O'Riley,Brighton,EPL,219249,342889,866686,existing,2026-10-23,2027-01-01
+465730,Maxim De Cuyper,Brighton,EPL,465730,392647,1134871,existing,2026-10-23,2027-01-01
+454490,Michael Svoboda,Brighton,EPL,454490,423518,951921,new_linked_full,2026-10-23,2027-01-01
+556637,Nehemiah Oriola,Brighton,EPL,556637,,1526697,existing,2026-10-23,2027-01-01
+204120,Olivier Boscagli,Brighton,EPL,204120,260809,613715,existing,2026-10-23,2027-01-01
+60307,Pascal Groß,Brighton,EPL,60307,71824,167008,existing,2026-10-23,2027-01-01
+222694,Pascal Struijk,Brighton,EPL,222694,355609,796974,existing,2026-10-23,2027-01-01
+538007,Promise David,Brighton,EPL,538007,532188,1252132,new_linked_full,2026-10-23,2027-01-01
+592031,Yankuba Minteh,Brighton,EPL,592031,484175,1400227,existing,2026-11-05,2027-01-01
+509416,Yasin Ayari,Brighton,EPL,509416,470690,1168311,existing,2026-10-23,2027-01-01
+661016,Younes Ibrahim,Brighton,EPL,661016,,1720273,new_linked_partial,2026-10-23,2027-01-01
+700308,Zadok Yohanna,Brighton,EPL,700308,623567,1782648,new_linked_full,2026-10-23,2027-01-01
+fm_107917,Jason Steele,Brighton and Hove Albion,EPL,,,107917,new_unverified,2026-10-23,2027-01-01
+fm_1602352,Malick Junior Yalcouyé,Brighton and Hove Albion,EPL,,,1602352,new_unverified,2026-10-23,2027-01-01
+622758,Aaron Anselmino,Chelsea,EPL,622758,,1494947,existing,2026-11-11,2027-01-01
+630811,Chizaram Ezenwata,Chelsea,EPL,630811,668912,1670570,new_linked_full,2027-01-01,2027-01-01
+244851,Cole Palmer,Chelsea,EPL,244851,395692,1096353,existing,2026-10-23,2027-01-01
+50175,Danny Welbeck,Chelsea,EPL,50175,39308,113836,existing,2026-10-23,2027-01-01
+98980,Emiliano Martínez,Chelsea,EPL,98980,102248,268375,existing,2026-10-23,2027-01-01
+503037,Emmanuel Emegha,Chelsea,EPL,503037,400163,1183148,existing,2026-11-05,2027-01-01
+624773,Estêvão,Chelsea,EPL,624773,510728,1580774,existing,2026-10-23,2027-01-01
+593117,Geovany Quenda,Chelsea,EPL,593117,509068,1530314,new_linked_full,2026-10-23,2027-01-01
+463936,Jamie Gittens,Chelsea,EPL,463936,436425,1113692,existing,2026-10-23,2027-01-01
+56979,Jordan Henderson,Chelsea,EPL,56979,68659,156008,existing,2026-10-23,2027-01-01
+551210,Jorrel Hato,Chelsea,EPL,551210,467715,1413846,existing,2026-10-23,2027-01-01
+577016,Josh Acheampong,Chelsea,EPL,577016,518604,1400216,existing,2026-10-23,2027-01-01
+475168,João Pedro,Chelsea,EPL,475168,373525,1021382,existing,2026-10-23,2027-01-01
+460028,Levi Colwill,Chelsea,EPL,460028,421351,1096400,existing,2026-10-23,2027-01-01
+636846,Mahdi Nicoll-Jazuli,Chelsea,EPL,636846,640690,1720243,new_linked_full,2026-10-23,2027-01-01
+482609,Malo Gusto,Chelsea,EPL,482609,403850,1197250,existing,2026-10-23,2027-01-01
+620109,Marco Palestra,Chelsea,EPL,620109,481154,1473806,existing,2026-10-23,2027-01-01
+437499,Maxence Lacroix,Chelsea,EPL,437499,401130,950485,existing,2026-10-23,2027-01-01
+549939,Mike Penders,Chelsea,EPL,549939,429427,1319972,existing,2026-10-23,2027-01-01
+486672,Moisés Caicedo,Chelsea,EPL,486672,410175,1137668,existing,2026-10-23,2027-01-01
+244850,Morgan Rogers,Chelsea,EPL,244850,362824,883080,existing,2026-10-23,2027-01-01
+616109,Olutayo Subuloye,Chelsea,EPL,616109,,1682325,new_linked_partial,2026-11-05,2027-01-01
+247632,Pedro Neto,Chelsea,EPL,247632,337916,843040,existing,2026-10-23,2027-01-01
+498444,Pep Chavarría,Chelsea,EPL,498444,448468,988805,existing,2026-10-23,2027-01-01
+225796,Reece James,Chelsea,EPL,225796,361330,807729,existing,2026-10-23,2027-01-01
+666276,Reggie Watson,Chelsea,EPL,666276,,1837929,new_linked_partial,2026-12-28,2027-01-01
+215059,Robert Sánchez,Chelsea,EPL,215059,362151,789571,existing,2026-10-23,2027-01-01
+514356,Roméo Lavia,Chelsea,EPL,514356,425319,1190867,existing,2026-10-23,2027-01-01
+fm_1117871,Teddy Sharman-Lowe,Chelsea,EPL,,,1117871,new_unverified,2026-10-29,2027-01-01
+543158,Valentín Barco,Chelsea,EPL,543158,419341,1272440,existing,2026-10-23,2027-01-01
+444463,Wesley Fofana,Chelsea,EPL,444463,373946,917802,existing,2026-10-23,2027-01-01
+539142,Aurèle Amenda,Coventry City,EPL,539142,450271,1257648,existing,2026-10-23,2027-01-01
+fm_302783,Ben Wilson,Coventry City,EPL,,,302783,new_unverified,2026-10-23,2027-01-01
+461102,Bobby Thomas,Coventry City,EPL,461102,395615,1161885,new_linked_full,2026-10-23,2027-01-01
+230730,Brandon Thomas-Asante,Coventry City,EPL,230730,331235,776184,new_linked_full,2026-10-23,2027-01-01
+661888,Caleb Yirenkyi,Coventry City,EPL,661888,561984,1615927,new_linked_full,2026-10-23,2027-01-01
+ws_421944,Carl Rushworth,Coventry City,EPL,,421944,1187236,new_linked_partial,2026-10-23,2027-01-01
+fm_189103,Daniel Bentley,Coventry City,EPL,,,189103,new_unverified,2026-10-23,2027-01-01
+218997,Ellis Simms,Coventry City,EPL,218997,396483,982284,new_linked_full,2026-10-23,2027-01-01
+241293,Ephron Mason-Clark,Coventry City,EPL,241293,342899,798654,new_linked_full,2026-10-23,2027-01-01
+231065,Ethan Pinnock,Coventry City,EPL,231065,342499,711357,existing,2026-10-23,2027-01-01
+428580,Frank Onyeka,Coventry City,EPL,428580,404109,856685,existing,2026-10-23,2027-01-01
+196100,Gustavo Hamer,Coventry City,EPL,196100,332143,775355,new_linked_full,2026-10-23,2027-01-01
+480457,Jack Rudoni,Coventry City,EPL,480457,381107,1030830,new_linked_full,2026-10-23,2027-01-01
+173878,Jay Dasilva,Coventry City,EPL,173878,318767,759814,new_linked_full,2026-10-23,2027-01-01
+204813,Joel Latibeaudiere,Coventry City,EPL,204813,383605,863822,new_linked_full,2026-10-23,2027-01-01
+439668,Josh Eccles,Coventry City,EPL,439668,,962000,new_linked_partial,2026-10-23,2027-01-01
+465390,Kaine Kesler-Hayden,Coventry City,EPL,465390,411201,1089686,new_linked_full,2026-10-23,2027-01-01
+436761,Liam Kitching,Coventry City,EPL,436761,,914399,new_linked_partial,2026-10-23,2027-01-01
+469272,Loum Tchaouna,Coventry City,EPL,469272,425118,1283034,existing,2026-10-23,2027-01-01
+168144,Matt Grimes,Coventry City,EPL,168144,138584,478357,new_linked_full,2026-10-23,2027-01-01
+451284,Milan van Ewijk,Coventry City,EPL,451284,379760,1074750,new_linked_full,2026-10-23,2027-01-01
+627221,Sidiki Cherif,Coventry City,EPL,627221,511378,1524069,existing,2026-10-23,2027-01-01
+566213,Stephen Mfuni,Coventry City,EPL,566213,534073,1613300,existing,2026-10-23,2027-01-01
+210156,Taiwo Awoniyi,Coventry City,EPL,210156,281049,643717,existing,2026-10-23,2027-01-01
+501459,Tatsuhiro Sakamoto,Coventry City,EPL,501459,431539,1025603,new_linked_full,2026-10-23,2027-01-01
+226965,Victor Torp,Coventry City,EPL,226965,409424,845985,new_linked_full,2026-10-23,2027-01-01
+242893,Yann Gboho,Coventry City,EPL,242893,361815,955411,existing,2026-10-23,2027-01-01
+496221,Adam Wharton,Crystal Palace,EPL,496221,430774,1296650,existing,2026-10-23,2027-01-01
+570794,Anan Khalaili,Crystal Palace,EPL,570794,444136,1477878,new_linked_full,2026-10-23,2027-01-01
+220362,Axel Disasi,Crystal Palace,EPL,220362,300426,696646,existing,2026-10-23,2027-01-01
+172850,Ben Chilwell,Crystal Palace,EPL,172850,299272,672469,existing,2026-10-23,2027-01-01
+218364,Borna Sosa,Crystal Palace,EPL,218364,270829,622091,existing,2026-10-23,2027-01-01
+515621,Chadi Riad,Crystal Palace,EPL,515621,454342,1187506,existing,2026-10-23,2027-01-01
+438464,Cheick Doucouré,Crystal Palace,EPL,438464,,951954,new_linked_partial,2026-10-23,2027-01-01
+427623,Chris Richards,Crystal Palace,EPL,427623,395401,950829,existing,2026-10-23,2027-01-01
+209400,Daichi Kamada,Crystal Palace,EPL,209400,344166,621515,existing,2026-10-23,2027-01-01
+533646,Darío Osorio,Crystal Palace,EPL,533646,445248,1329007,new_linked_full,2026-10-23,2027-01-01
+643426,Dean Benamar,Crystal Palace,EPL,643426,,1690903,existing,2026-12-28,2027-01-01
+172649,Dean Henderson,Crystal Palace,EPL,172649,304008,719330,existing,2026-10-23,2027-01-01
+433154,Dwight McNeil,Crystal Palace,EPL,433154,357427,939542,existing,2026-10-23,2027-01-01
+205533,Eddie Nketiah,Crystal Palace,EPL,205533,345845,,existing,2026-10-23,2027-01-01
+fm_860920,Edward Nketiah,Crystal Palace,EPL,,,860920,new_unverified,2026-10-23,2027-01-01
+485337,Evann Guessand,Crystal Palace,EPL,485337,382587,1087966,existing,2026-10-23,2027-01-01
+605972,Honest Ahanor,Crystal Palace,EPL,605972,535735,1669629,existing,2026-10-23,2027-01-01
+232185,Ismaïla Sarr,Crystal Palace,EPL,232185,322670,771294,existing,2026-10-23,2027-01-01
+651426,Jaydee Canvot,Crystal Palace,EPL,651426,531676,1664722,existing,2026-10-23,2027-01-01
+231747,Jean-Philippe Mateta,Crystal Palace,EPL,231747,328096,706297,existing,2026-10-23,2027-01-01
+152551,Jefferson Lerma,Crystal Palace,EPL,152551,133464,466672,existing,2026-10-23,2027-01-01
+247412,Jørgen Strand Larsen,Crystal Palace,EPL,247412,333048,821100,existing,2026-10-23,2027-01-01
+fm_2251524,Lucca Benetton,Crystal Palace,EPL,,,2251524,new_unverified,2026-12-28,2027-01-01
+450063,Quinten Timber,Crystal Palace,EPL,450063,411078,970563,existing,2026-10-23,2027-01-01
+fm_562726,Remi Matthews,Crystal Palace,EPL,,,562726,new_unverified,2026-10-23,2027-01-01
+223723,Takehiro Tomiyasu,Crystal Palace,EPL,223723,377283,664444,new_linked_full,2026-10-23,2027-01-01
+244723,Tyrick Mitchell,Crystal Palace,EPL,244723,389579,1120224,existing,2026-10-23,2027-01-01
+121709,Walter Benítez,Crystal Palace,EPL,121709,130304,448897,existing,2026-10-23,2027-01-01
+108413,Will Hughes,Crystal Palace,EPL,108413,108638,295067,existing,2026-10-23,2027-01-01
+488024,Yéremy Pino,Crystal Palace,EPL,488024,403865,1047676,existing,2026-10-23,2027-01-01
+559152,Zavier Gozo,Crystal Palace,EPL,559152,505602,1455818,new_linked_full,2026-10-23,2027-01-01
+242313,Óscar Mingueza,Crystal Palace,EPL,242313,397469,952095,existing,2026-10-23,2027-01-01
+154043,Ainsley Maitland-Niles,Everton,EPL,154043,255169,604089,existing,2026-10-23,2027-01-01
+486385,Beto,Everton,EPL,486385,380546,1079485,existing,2026-10-23,2027-01-01
+629068,Braiden Graham,Everton,EPL,629068,,1589726,existing,2026-10-23,2027-01-01
+242898,Brennan Johnson,Everton,EPL,242898,379688,1076756,existing,2026-10-23,2027-01-01
+502697,Charly Alcaraz,Everton,EPL,502697,391348,1128965,existing,2026-10-23,2027-01-01
+128295,Christian Nørgaard,Everton,EPL,128295,101856,266520,existing,2026-10-23,2027-01-01
+fm_1797386,George Pickford,Everton,EPL,,,1797386,new_unverified,2026-12-04,2027-01-01
+609873,Harrison Armstrong,Everton,EPL,609873,535879,1559637,existing,2026-10-23,2027-01-01
+244860,Hayden Hackney,Everton,EPL,244860,388651,982394,new_linked_full,2026-10-23,2027-01-01
+114283,Jack Grealish,Everton,EPL,114283,113069,312765,existing,2026-10-23,2027-01-01
+512462,Jake O'Brien,Everton,EPL,512462,424495,1098607,existing,2026-10-23,2027-01-01
+232928,James Garner,Everton,EPL,232928,367781,950474,existing,2026-10-23,2027-01-01
+17761,James Tarkowski,Everton,EPL,17761,131464,243138,existing,2026-10-23,2027-01-01
+480455,Jarrad Branthwaite,Everton,EPL,480455,381045,1030829,existing,2026-10-23,2027-01-01
+111234,Jordan Pickford,Everton,EPL,111234,110189,303919,existing,2026-10-23,2027-01-01
+215413,Kiernan Dewsbury-Hall,Everton,EPL,215413,391256,886016,existing,2026-10-23,2027-01-01
+fm_731855,Mark Travers,Everton,EPL,,,731855,new_unverified,2026-10-23,2027-01-01
+513466,Merlin Röhl,Everton,EPL,513466,419945,1210384,existing,2026-10-23,2027-01-01
+106611,Michael Keane,Everton,EPL,106611,107941,290410,existing,2026-10-23,2027-01-01
+243571,Nathan Patterson,Everton,EPL,243571,396975,1112684,existing,2026-10-23,2027-01-01
+586309,Thierno Barry,Everton,EPL,586309,537713,1398392,existing,2026-10-23,2027-01-01
+fm_581530,Tom King,Everton,EPL,,,581530,new_unverified,2026-10-23,2027-01-01
+496661,Tyler Dibling,Everton,EPL,496661,438067,1292833,existing,2026-10-23,2027-01-01
+550615,Tyrique George,Everton,EPL,550615,523597,1424875,existing,2026-10-23,2027-01-01
+224967,Vitalii Mykolenko,Everton,EPL,224967,345516,874025,existing,2026-10-23,2027-01-01
+153133,Alex Iwobi,Fulham,EPL,153133,136824,604785,existing,2026-10-23,2027-01-01
+169528,Antonee Robinson,Fulham,EPL,169528,306581,662428,existing,2026-10-23,2027-01-01
+fm_210114,Benjamin Lecomte,Fulham,EPL,,,210114,new_unverified,2026-10-23,2027-01-01
+80201,Bernd Leno,Fulham,EPL,80201,92173,215168,existing,2026-10-23,2027-01-01
+232892,Calvin Bassey,Fulham,EPL,232892,396976,877401,existing,2026-10-23,2027-01-01
+571779,César Palacios,Fulham,EPL,571779,534901,1403691,existing,2026-10-23,2027-01-01
+628799,Dan Casey,Fulham,EPL,628799,,1603944,new_linked_partial,2026-12-18,2027-01-01
+442299,David Affengruber,Fulham,EPL,442299,423282,1073980,existing,2026-10-23,2027-01-01
+fm_1692749,Dino Kaiser,Fulham,EPL,,,1692749,new_unverified,2026-11-27,2027-01-01
+209289,Emile Smith Rowe,Fulham,EPL,209289,363686,889534,existing,2026-10-23,2027-01-01
+551466,Gonzalo García,Fulham,EPL,551466,498798,1413847,existing,2026-10-23,2027-01-01
+153366,Harrison Reed,Fulham,EPL,153366,135724,502420,existing,2026-10-23,2027-01-01
+551050,Hugo Larsson,Fulham,EPL,551050,443796,1339269,existing,2026-10-23,2027-01-01
+174874,Joachim Andersen,Fulham,EPL,174874,231135,503659,existing,2026-10-23,2027-01-01
+246301,Jorge Cuenca,Fulham,EPL,246301,333182,821728,existing,2026-10-23,2027-01-01
+577725,Josh King,Fulham,EPL,577725,515865,1422593,existing,2026-10-23,2027-01-01
+167074,Kenny Tete,Fulham,EPL,167074,145996,469804,existing,2026-10-23,2027-01-01
+560552,Kevin,Fulham,EPL,560552,429174,1318400,existing,2026-10-23,2027-01-01
+547686,Luc De Fougerolles,Fulham,EPL,547686,,1399943,new_linked_partial,2026-10-23,2027-01-01
+616069,Macaulay Zepa,Fulham,EPL,616069,642232,1631628,new_linked_full,2026-10-23,2027-01-01
+500033,Manuel Ángel,Fulham,EPL,500033,606004,1508427,existing,2026-10-23,2027-01-01
+477555,Oscar Bobb,Fulham,EPL,477555,430709,1113790,existing,2026-10-23,2027-01-01
+244042,Rodrigo Muniz,Fulham,EPL,244042,403649,1128945,existing,2026-10-23,2027-01-01
+184349,Ryan Sessegnon,Fulham,EPL,184349,322611,773991,existing,2026-10-23,2027-01-01
+207189,Sander Berge,Fulham,EPL,207189,321020,540963,existing,2026-10-23,2027-01-01
+463210,Shea Charles,Fulham,EPL,463210,428060,1281452,new_linked_full,2026-10-23,2027-01-01
+166477,Timothy Castagne,Fulham,EPL,166477,141169,465750,existing,2026-10-23,2027-01-01
+76357,Tom Cairney,Fulham,EPL,76357,79583,182962,existing,2026-10-23,2027-01-01
+208481,Abdülkadir Ömür,Hull City,EPL,208481,,704138,new_linked_partial,2027-01-01,2027-01-01
+669042,Ben Robinson,Hull City,EPL,669042,,2524108,new_linked_partial,2027-01-01,2027-01-01
+496181,Brooke Norton-Cuffy,Hull City,EPL,496181,431573,1214915,existing,2026-10-23,2027-01-01
+501902,Charlie Hughes,Hull City,EPL,501902,444541,1331703,new_linked_full,2026-12-12,2027-01-01
+647839,Christos Mouzakitis,Hull City,EPL,647839,533922,1574198,new_linked_full,2026-10-23,2027-01-01
+433590,Cody Drameh,Hull City,EPL,433590,414473,962046,new_linked_full,2026-10-23,2027-01-01
+fm_518500,Dillon Phillips,Hull City,EPL,,,518500,new_unverified,2026-10-23,2027-01-01
+608227,Elliot Stroud,Hull City,EPL,608227,614510,1272349,new_linked_full,2026-10-23,2027-01-01
+445028,Hidemasa Morita,Hull City,EPL,445028,409279,915102,new_linked_full,2026-10-23,2027-01-01
+626751,Ilyas Ansah,Hull City,EPL,626751,494147,1515977,existing,2026-12-02,2027-01-01
+fm_288880,Jack Butland,Hull City,EPL,,,288880,new_unverified,2026-11-11,2027-01-01
+552946,Jens Hjertø-Dahl,Hull City,EPL,552946,462243,1377949,new_linked_full,2026-10-23,2027-01-01
+462635,Joe Gelhardt,Hull City,EPL,462635,362192,956161,new_linked_full,2026-10-23,2027-01-01
+108416,John Egan,Hull City,EPL,108416,108632,295062,new_linked_full,2026-10-23,2027-01-01
+171270,Kieran Dowell,Hull City,EPL,171270,,605262,new_linked_partial,2026-10-23,2027-01-01
+ws_397331,Konstantinos Tzolakis,Hull City,EPL,,397331,1072068,new_linked_partial,2026-10-23,2027-01-01
+193278,Lewie Coyle,Hull City,EPL,193278,301415,709148,new_linked_full,2026-10-23,2027-01-01
+232905,Liam Millar,Hull City,EPL,232905,391821,932308,new_linked_full,2026-10-23,2027-01-01
+469266,Lucas Gourna-Douath,Hull City,EPL,469266,393137,1137106,existing,2026-10-23,2027-01-01
+597462,Lucas Herrington,Hull City,EPL,597462,606532,1686118,new_linked_full,2026-10-23,2027-01-01
+101282,Matt Crooks,Hull City,EPL,101282,105742,280507,new_linked_full,2026-10-23,2027-01-01
+169359,Matt Targett,Hull City,EPL,169359,136776,538112,new_linked_full,2026-10-23,2027-01-01
+540324,Mohamed Belloumi,Hull City,EPL,540324,457802,1231090,new_linked_full,2026-10-23,2027-01-01
+490884,Mohamed-Ali Cho,Hull City,EPL,490884,399014,1180718,existing,2026-10-23,2027-01-01
+606930,Nobel Mendy,Hull City,EPL,606930,469508,1428427,existing,2026-10-23,2027-01-01
+169432,Oliver McBurnie,Hull City,EPL,169432,138695,509151,new_linked_full,2026-10-23,2027-01-01
+160817,Paddy McNair,Hull City,EPL,160817,244565,575780,new_linked_full,2026-10-23,2027-01-01
+243413,Regan Slater,Hull City,EPL,243413,349981,807930,new_linked_full,2026-10-23,2027-01-01
+631000,Robinio Vaz,Hull City,EPL,631000,511691,1705134,existing,2026-10-23,2027-01-01
+232351,Ryan Giles,Hull City,EPL,232351,362831,933635,new_linked_full,2026-10-23,2027-01-01
+146426,Semi Ajayi,Hull City,EPL,146426,247815,410836,new_linked_full,2026-10-23,2027-01-01
+243951,Sorba Thomas,Hull City,EPL,243951,366114,812982,new_linked_full,2026-10-23,2027-01-01
+490094,Tim Iroegbunam,Hull City,EPL,490094,416208,1203512,existing,2026-10-23,2027-01-01
+572584,Abdoul Ouattara,Ipswich Town,EPL,572584,433937,1343053,existing,2026-10-23,2027-01-01
+531442,Abdul Fatawu,Ipswich Town,EPL,531442,430985,1265626,new_linked_full,2026-10-23,2027-01-01
+232457,Anis Mehmeti,Ipswich Town,EPL,232457,403757,1198007,new_linked_full,2026-12-28,2027-01-01
+241117,Azor Matusiwa,Ipswich Town,EPL,241117,355960,797594,new_linked_full,2026-10-23,2027-01-01
+524180,Cameron Humphreys,Ipswich Town,EPL,524180,,1287056,new_linked_partial,2026-10-23,2027-01-01
+ws_140906,Christian Walton,Ipswich Town,EPL,,140906,512013,new_linked_partial,2026-10-23,2027-01-01
+147675,Chuba Akpom,Ipswich Town,EPL,147675,122294,413158,new_linked_full,2026-10-23,2027-01-01
+183015,Cédric Kipré,Ipswich Town,EPL,183015,361329,760398,new_linked_full,2026-10-23,2027-01-01
+442967,Daizen Maeda,Ipswich Town,EPL,442967,377287,728765,new_linked_full,2026-10-23,2027-01-01
+216616,Dara O'Shea,Ipswich Town,EPL,216616,362826,789578,new_linked_full,2026-10-23,2027-01-01
+176420,Darnell Furlong,Ipswich Town,EPL,176420,262401,609733,new_linked_full,2026-10-23,2027-01-01
+543968,Emersonn,Ipswich Town,EPL,543968,429556,1320949,existing,2026-10-23,2027-01-01
+218543,Exequiel Palacios,Ipswich Town,EPL,218543,299684,693599,existing,2026-10-23,2027-01-01
+216055,Florentino,Ipswich Town,EPL,216055,369712,793255,existing,2026-10-23,2027-01-01
+219924,Issa Diop,Ipswich Town,EPL,219924,300359,696443,existing,2026-10-23,2027-01-01
+443261,Jack Clarke,Ipswich Town,EPL,443261,363516,914402,new_linked_full,2026-10-23,2027-01-01
+449429,Jacob Greaves,Ipswich Town,EPL,449429,381161,1079103,new_linked_full,2026-10-23,2027-01-01
+481624,Jaden Philogene,Ipswich Town,EPL,481624,411335,1089645,new_linked_full,2026-10-23,2027-01-01
+474120,Julio Enciso,Ipswich Town,EPL,474120,417747,1073742,existing,2026-10-23,2027-01-01
+461587,Kasey McAteer,Ipswich Town,EPL,461587,429531,1113915,new_linked_full,2026-10-23,2027-01-01
+ws_361867,Kjell Scherpen,Ipswich Town,EPL,,361867,796398,new_linked_partial,2026-10-23,2027-01-01
+455084,Leif Davis,Ipswich Town,EPL,455084,366211,980381,new_linked_full,2026-10-23,2027-01-01
+501390,Marcelino Núñez,Ipswich Town,EPL,501390,417745,1129081,new_linked_full,2026-10-23,2027-01-01
+212314,Sasa Lukic,Ipswich Town,EPL,212314,297395,556972,existing,2026-10-23,2027-01-01
+557012,Sindre Egeli,Ipswich Town,EPL,557012,426913,,new_linked_partial,2026-10-23,2027-01-01
+fm_1307961,Sindre Walle Egeli,Ipswich Town,EPL,,,1307961,new_unverified,2026-10-23,2027-01-01
+431639,Zian Flemming,Ipswich Town,EPL,431639,361694,873559,existing,2026-10-23,2027-01-01
+592740,Alfie Cresswell,Leeds,EPL,592740,,1559625,existing,2026-10-23,2027-01-01
+466525,Anton Stach,Leeds,EPL,466525,401073,881735,existing,2026-10-23,2027-01-01
+248056,Ao Tanaka,Leeds,EPL,248056,423347,935728,existing,2026-10-23,2027-01-01
+427637,Brenden Aaronson,Leeds,EPL,427637,371012,952322,existing,2026-10-23,2027-01-01
+632460,Callum Mills,Leeds,EPL,632460,,1720274,new_linked_partial,2026-12-28,2027-01-01
+200617,Daniel James,Leeds,EPL,200617,302313,717176,existing,2026-10-23,2027-01-01
+177815,Dominic Calvert-Lewin,Leeds,EPL,177815,141469,612150,existing,2026-10-23,2027-01-01
+199598,Ethan Ampadu,Leeds,EPL,199598,322418,780432,existing,2026-10-23,2027-01-01
+243526,Gabriel Gudmundsson,Leeds,EPL,243526,330549,744494,existing,2026-10-23,2027-01-01
+153682,Harry Wilson,Leeds,EPL,153682,333044,494417,existing,2026-10-23,2027-01-01
+486520,Ilia Gruev,Leeds,EPL,486520,382590,1080983,existing,2026-10-23,2027-01-01
+434752,Jaka Bijol,Leeds,EPL,434752,360941,861805,existing,2026-10-23,2027-01-01
+220627,James Justin,Leeds,EPL,220627,301441,710158,existing,2026-10-23,2027-01-01
+432720,James Trafford,Leeds,EPL,432720,404852,1187213,existing,2026-10-23,2027-01-01
+226182,Jayden Bogle,Leeds,EPL,226182,354291,789646,existing,2026-10-23,2027-01-01
+643970,Jayden Lienou,Leeds,EPL,643970,,1797582,existing,2026-10-23,2027-01-01
+587982,Jean-Mattéo Bahoya,Leeds,EPL,587982,444748,1393672,existing,2026-10-23,2027-01-01
+214225,Joe Rodon,Leeds,EPL,214225,302312,717174,existing,2026-10-23,2027-01-01
+174594,Lukas Nmecha,Leeds,EPL,174594,347340,861197,existing,2026-10-23,2027-01-01
+437497,Melvin Bard,Leeds,EPL,437497,389064,1092403,existing,2026-10-23,2027-01-01
+173774,Nico Elvedi,Leeds,EPL,173774,243534,517346,existing,2026-10-23,2027-01-01
+435997,Noah Okafor,Leeds,EPL,435997,376090,915797,existing,2026-10-23,2027-01-01
+180135,Sean Longstaff,Leeds,EPL,180135,342811,820024,existing,2026-10-23,2027-01-01
+522047,Tarik Muharemovic,Leeds,EPL,522047,439533,1250485,existing,2026-10-23,2027-01-01
+492859,Wilfried Gnonto,Leeds,EPL,492859,439636,1107286,existing,2026-10-23,2027-01-01
+fm_279481,Alex Cairns,Leeds United,EPL,,,279481,new_unverified,2026-10-23,2027-01-01
+201595,Lucas Perri,Leeds United,EPL,201595,307564,637656,existing,2026-10-23,2027-01-01
+155465,Michael Zetterer,Leeds United,EPL,,,432435,existing,2026-10-23,2027-01-01
+219168,Alexander Isak,Liverpool,EPL,219168,299254,690107,existing,2026-10-23,2027-01-01
+243016,Alexis Mac Allister,Liverpool,EPL,243016,345319,831489,existing,2026-10-23,2027-01-01
+116535,Alisson Becker,Liverpool,EPL,116535,114147,319784,existing,2026-10-23,2027-01-01
+482616,Bradley Barcola,Liverpool,EPL,482616,425366,1297165,existing,2026-10-23,2027-01-01
+243298,Cody Gakpo,Liverpool,EPL,243298,352825,806552,existing,2026-10-23,2027-01-01
+424876,Dominik Szoboszlai,Liverpool,EPL,424876,369875,846005,existing,2026-10-23,2027-01-01
+223541,Federico Chiesa,Liverpool,EPL,223541,322971,784510,existing,2026-10-23,2027-01-01
+494595,Florian Wirtz,Liverpool,EPL,494595,394786,1152455,existing,2026-10-23,2027-01-01
+449027,Giorgi Mamardashvili,Liverpool,EPL,,,948800,existing,2026-10-23,2027-01-01
+647681,Giovanni Leoni,Liverpool,EPL,647681,516040,1609209,existing,2026-12-28,2027-01-01
+491501,James McConnell,Liverpool,EPL,491501,492375,1231075,existing,2026-10-23,2027-01-01
+216094,Jeremie Frimpong,Liverpool,EPL,216094,392644,966018,existing,2026-10-23,2027-01-01
+171287,Joe Gomez,Liverpool,EPL,171287,136451,568571,existing,2026-10-23,2027-01-01
+606702,Jérémy Jacquet,Liverpool,EPL,606702,468827,1473534,existing,2026-10-23,2027-01-01
+214285,Kostas Tsimikas,Liverpool,EPL,214285,301455,671529,existing,2026-10-23,2027-01-01
+514514,Lewis Koumas,Liverpool,EPL,514514,492374,1364042,new_linked_full,2026-10-23,2027-01-01
+462491,Luke Chambers,Liverpool,EPL,462491,,1249634,new_linked_partial,2026-12-12,2027-01-01
+544877,Milos Kerkez,Liverpool,EPL,544877,424273,1195281,existing,2026-10-23,2027-01-01
+611922,Rio Ngumoha,Liverpool,EPL,611922,548566,1597668,existing,2026-10-23,2027-01-01
+445087,Ronald Araujo,Liverpool,EPL,445087,384711,921253,existing,2026-10-23,2027-01-01
+441266,Ryan Gravenberch,Liverpool,EPL,441266,363884,956683,existing,2026-10-23,2027-01-01
+718875,Talla Ndiaye,Liverpool,EPL,718875,,1933860,existing,2026-12-18,2027-01-01
+591386,Trey Nyoni,Liverpool,EPL,591386,509423,1436258,existing,2026-10-23,2027-01-01
+97032,Virgil van Dijk,Liverpool,EPL,97032,95408,209405,existing,2026-10-23,2027-01-01
+551499,Víctor Muñoz,Liverpool,EPL,551499,548106,1553105,existing,2026-10-23,2027-01-01
+158983,Wataru Endo,Liverpool,EPL,158983,,202643,existing,2026-10-23,2027-01-01
+677945,Will Wright,Liverpool,EPL,677945,,1692224,existing,2026-12-28,2027-01-01
+578153,Abdukodir Khusanov,Manchester City,EPL,578153,493206,1362998,existing,2026-10-23,2027-01-01
+624777,Allan,Manchester City,EPL,624777,521094,1721789,new_linked_full,2026-10-23,2027-01-01
+437730,Antoine Semenyo,Manchester City,EPL,437730,357073,933576,existing,2026-10-23,2027-01-01
+637238,Ayyoub Bouaddi,Manchester City,EPL,637238,504830,1561552,existing,2026-10-23,2027-01-01
+575204,Claudio Echeverri,Manchester City,EPL,575204,,1486264,existing,2026-10-23,2027-01-01
+215379,Elliot Anderson,Manchester City,EPL,215379,402596,1089691,existing,2026-10-23,2027-01-01
+448047,Enzo Fernández,Manchester City,EPL,448047,369430,1137705,existing,2026-10-23,2027-01-01
+223094,Erling Haaland,Manchester City,EPL,223094,315227,737066,existing,2026-10-23,2027-01-01
+595480,Floyd Samba,Manchester City,EPL,595480,,1726962,new_linked_partial,2026-10-23,2027-01-01
+106921,Gerónimo Rulli,Manchester City,EPL,106921,125375,245555,existing,2026-10-23,2027-01-01
+204936,Gianluigi Donnarumma,Manchester City,EPL,204936,262515,618878,existing,2026-10-23,2027-01-01
+440993,Iliman Ndiaye,Manchester City,EPL,440993,366116,965764,existing,2026-10-23,2027-01-01
+477424,Josko Gvardiol,Manchester City,EPL,477424,402664,1070712,existing,2026-10-23,2027-01-01
+248875,Jérémy Doku,Manchester City,EPL,248875,388098,942368,existing,2026-10-23,2027-01-01
+554054,Kaden Braithwaite,Manchester City,EPL,554054,540462,1682403,new_linked_full,2026-10-23,2027-01-01
+209036,Marc Guéhi,Manchester City,EPL,209036,374631,844425,existing,2026-10-23,2027-01-01
+91651,Mateo Kovacic,Manchester City,EPL,91651,93894,239219,existing,2026-10-23,2027-01-01
+465351,Matheus Nunes,Manchester City,EPL,465351,394933,955529,existing,2026-10-23,2027-01-01
+472769,Nico O'Reilly,Manchester City,EPL,472769,468847,1300526,existing,2026-10-23,2027-01-01
+209244,Phil Foden,Manchester City,EPL,209244,331254,815006,existing,2026-10-23,2027-01-01
+448514,Rayan Aït-Nouri,Manchester City,EPL,448514,,933845,existing,2026-10-23,2027-01-01
+466052,Rayan Cherki,Manchester City,EPL,466052,386153,1104053,existing,2026-10-23,2027-01-01
+477064,Rico Lewis,Manchester City,EPL,477064,444791,1288450,existing,2026-10-23,2027-01-01
+616288,Ryan McAidoo,Manchester City,EPL,616288,584927,1680328,existing,2026-10-23,2027-01-01
+171314,Rúben Dias,Manchester City,EPL,171314,313171,614006,existing,2026-10-23,2027-01-01
+616222,Vitor Reis,Manchester City,EPL,616222,478314,1580952,existing,2026-10-23,2027-01-01
+493250,Amad Diallo,Manchester United,EPL,493250,386634,1070052,existing,2026-10-23,2027-01-01
+532605,Andrey Santos,Manchester United,EPL,532605,451236,1372921,existing,2026-10-23,2027-01-01
+606745,Ayden Heaven,Manchester United,EPL,606745,517341,1559639,existing,2026-10-23,2027-01-01
+485711,Benjamin Sesko,Manchester United,EPL,485711,424191,1073977,existing,2026-10-23,2027-01-01
+141746,Bruno Fernandes,Manchester United,EPL,141746,123761,422685,existing,2026-10-23,2027-01-01
+446008,Bryan Mbeumo,Manchester United,EPL,446008,353377,923312,existing,2026-10-23,2027-01-01
+535301,Carlos Baleba,Manchester United,EPL,535301,436048,1352713,existing,2026-10-23,2027-01-01
+576622,Daniel Armer,Manchester United,EPL,576622,,1726964,new_linked_partial,2026-12-18,2027-01-01
+216051,Diogo Dalot,Manchester United,EPL,216051,353418,751550,existing,2026-10-23,2027-01-01
+577974,Harry Amass,Manchester United,EPL,577974,,1430832,new_linked_partial,2026-10-23,2027-01-01
+95658,Harry Maguire,Manchester United,EPL,95658,99487,255610,existing,2026-10-23,2027-01-01
+547037,Jack Fletcher,Manchester United,EPL,547037,,1575707,existing,2026-11-11,2027-01-01
+458249,Joshua Zirkzee,Manchester United,EPL,458249,383956,950830,existing,2026-10-23,2027-01-01
+59735,Karl Darlow,Manchester United,EPL,,,163604,existing,2026-10-23,2027-01-01
+516895,Kobbie Mainoo,Manchester United,EPL,516895,460260,1292810,existing,2026-10-23,2027-01-01
+550864,Leny Yoro,Manchester United,EPL,550864,437299,1358581,existing,2026-10-23,2027-01-01
+221820,Lisandro Martínez,Manchester United,EPL,221820,340105,847983,existing,2026-10-23,2027-01-01
+106760,Luke Shaw,Manchester United,EPL,106760,118244,362694,existing,2026-10-23,2027-01-01
+176297,Marcus Rashford,Manchester United,EPL,176297,300299,696365,existing,2026-10-23,2027-01-01
+184341,Mason Mount,Manchester United,EPL,184341,343346,750032,existing,2026-10-23,2027-01-01
+430871,Matheus Cunha,Manchester United,EPL,430871,362758,863098,existing,2026-10-23,2027-01-01
+209365,Matthijs de Ligt,Manchester United,EPL,209365,320374,769895,existing,2026-10-23,2027-01-01
+230001,Noussair Mazraoui,Manchester United,EPL,230001,349932,775539,existing,2026-10-23,2027-01-01
+596777,Patrick Dorgu,Manchester United,EPL,596777,495260,1526560,existing,2026-10-23,2027-01-01
+606713,Reece Munro,Manchester United,EPL,606713,,1526695,new_linked_partial,2026-12-28,2027-01-01
+465247,Senne Lammens,Manchester United,EPL,465247,402184,1178602,existing,2026-10-23,2027-01-01
+576628,Shea Lacey,Manchester United,EPL,576628,563779,1436260,existing,2026-10-23,2027-01-01
+fm_24155,Tom Heaton,Manchester United,EPL,,,24155,new_unverified,2026-11-27,2027-01-01
+519913,Tyler Fletcher,Manchester United,EPL,519913,563778,1676985,existing,2026-10-29,2027-01-01
+166989,Youri Tielemans,Manchester United,EPL,166989,136345,465960,existing,2026-10-23,2027-01-01
+749271,Afner Cá,Newcastle,EPL,749271,,2146876,new_linked_partial,2026-12-18,2027-01-01
+632794,Aladji Bamba,Newcastle,EPL,632794,546589,1695681,existing,2026-10-23,2027-01-01
+463726,Amar Dedic,Newcastle,EPL,463726,418203,958010,new_linked_full,2026-10-23,2027-01-01
+449434,Anthony Elanga,Newcastle,EPL,449434,413211,1050166,existing,2026-10-23,2027-01-01
+611665,Bazoumana Touré,Newcastle,EPL,611665,551965,1624586,existing,2026-10-23,2027-01-01
+78916,Dan Burn,Newcastle,EPL,78916,82277,188058,existing,2026-10-23,2027-01-01
+119471,Fabian Schär,Newcastle,EPL,119471,82726,189982,existing,2026-10-23,2027-01-01
+201666,Harvey Barnes,Newcastle,EPL,201666,331382,760359,existing,2026-10-23,2027-01-01
+114243,Jacob Murphy,Newcastle,EPL,114243,141486,521148,existing,2026-10-23,2027-01-01
+232653,Jacob Ramsey,Newcastle,EPL,232653,369813,1021929,existing,2026-10-23,2027-01-01
+200089,Joe Willock,Newcastle,EPL,200089,342563,860975,existing,2026-10-23,2027-01-01
+180974,Joelinton,Newcastle,EPL,180974,201755,535936,existing,2026-10-23,2027-01-01
+671875,Kyran Thompson,Newcastle,EPL,671875,,1816289,new_linked_partial,2026-10-23,2027-01-01
+553746,Leo Shahar,Newcastle,EPL,553746,,1414761,existing,2026-10-23,2027-01-01
+487838,Lewis Hall,Newcastle,EPL,487838,430294,1197655,existing,2026-10-23,2027-01-01
+547719,Lewis Miley,Newcastle,EPL,547719,474264,1296763,existing,2026-10-23,2027-01-01
+470551,Lukás Hornícek,Newcastle,EPL,470551,415682,1186978,new_linked_full,2026-10-23,2027-01-01
+465642,Malick Thiaw,Newcastle,EPL,465642,393355,1137407,existing,2026-10-23,2027-01-01
+665243,Mason Miley,Newcastle,EPL,665243,,1867092,new_linked_partial,2026-10-23,2027-01-01
+613221,Matias Fernandez-Pardo,Newcastle,EPL,613221,475462,1444231,existing,2026-10-23,2027-01-01
+655585,Michael Mills,Newcastle,EPL,655585,,1693396,new_linked_partial,2026-10-23,2027-01-01
+578512,Miodrag Pivas,Newcastle,EPL,578512,,1655958,new_linked_partial,2026-10-23,2027-01-01
+470313,Nick Woltemade,Newcastle,EPL,470313,386606,1106563,existing,2026-10-23,2027-01-01
+465694,Nico González,Newcastle,EPL,465694,422939,1280132,existing,2026-10-23,2027-01-01
+636852,Sean Steur,Newcastle,EPL,636852,552573,1643770,new_linked_full,2026-10-23,2027-01-01
+220237,Sven Botman,Newcastle,EPL,220237,379732,956682,existing,2026-10-23,2027-01-01
+441191,Tino Livramento,Newcastle,EPL,441191,415174,1107910,existing,2026-10-23,2027-01-01
+601767,Vakhtang Salia,Newcastle,EPL,601767,,1622265,new_linked_partial,2026-10-23,2027-01-01
+538207,William Osula,Newcastle,EPL,538207,416209,1258092,existing,2026-10-23,2027-01-01
+216646,Yoane Wissa,Newcastle,EPL,216646,296240,666857,existing,2026-10-23,2027-01-01
+fm_1438570,Ewen Jaouen,Newcastle United,EPL,,,1438570,new_unverified,2026-10-23,2027-01-01
+98747,Nick Pope,Newcastle United,EPL,,,280484,existing,2026-10-23,2027-01-01
+465680,Arnaud Kalimuendo,Nottingham Forest,EPL,465680,384005,1095445,existing,2026-10-23,2027-01-01
+209046,Callum Hudson-Odoi,Nottingham Forest,EPL,209046,350088,846383,existing,2026-10-23,2027-01-01
+60689,Chris Wood,Nottingham Forest,EPL,60689,73380,169719,existing,2026-10-23,2027-01-01
+456512,Dan Ndoye,Nottingham Forest,EPL,456512,398414,1022649,existing,2026-10-23,2027-01-01
+247348,Daniel Muñoz,Nottingham Forest,EPL,247348,400496,859282,existing,2026-10-23,2027-01-01
+595085,Grady McDonnell,Nottingham Forest,EPL,595085,,1844097,new_linked_partial,2026-12-12,2027-01-01
+210462,Ibrahim Sangaré,Nottingham Forest,EPL,210462,328075,795371,existing,2026-10-23,2027-01-01
+482973,Igor Jesus,Nottingham Forest,EPL,482973,397497,1082102,existing,2026-10-23,2027-01-01
+575458,Jair Cunha,Nottingham Forest,EPL,575458,443545,1391209,existing,2026-10-23,2027-01-01
+432714,James McAtee,Nottingham Forest,EPL,432714,425576,1107648,existing,2026-10-23,2027-01-01
+221389,John Victor,Nottingham Forest,EPL,,,749834,existing,2026-10-23,2027-01-01
+463034,Liam Delap,Nottingham Forest,EPL,463034,401254,1113903,existing,2026-10-23,2027-01-01
+470315,Luca Netz,Nottingham Forest,EPL,470315,394888,1155130,existing,2026-10-23,2027-01-01
+85633,Matz Sels,Nottingham Forest,EPL,85633,78386,181069,existing,2026-10-23,2027-01-01
+222531,Morgan Gibbs-White,Nottingham Forest,EPL,222531,332867,789502,existing,2026-10-23,2027-01-01
+575476,Murillo,Nottingham Forest,EPL,575476,445424,1458711,existing,2026-10-23,2027-01-01
+215136,Neco Williams,Nottingham Forest,EPL,215136,386969,1078788,existing,2026-10-23,2027-01-01
+250199,Nicolás Domínguez,Nottingham Forest,EPL,250199,334653,827315,existing,2026-10-23,2027-01-01
+227444,Nikola Milenkovic,Nottingham Forest,EPL,227444,319785,766611,existing,2026-10-23,2027-01-01
+159506,Ola Aina,Nottingham Forest,EPL,159506,315543,682548,existing,2026-10-23,2027-01-01
+568420,Ousmane Diomande,Nottingham Forest,EPL,568420,443663,1425182,new_linked_full,2026-10-23,2027-01-01
+204968,Ryan Yates,Nottingham Forest,EPL,204968,342830,775614,existing,2026-10-23,2027-01-01
+fm_887969,Steven Benda,Nottingham Forest,EPL,,,887969,new_unverified,2026-12-04,2027-01-01
+204561,Xaver Schlager,Nottingham Forest,EPL,204561,262856,620027,existing,2026-10-23,2027-01-01
+549067,Zach Abbott,Nottingham Forest,EPL,549067,,1296769,existing,2026-10-23,2027-01-01
+171422,Alan Browne,Sunderland,EPL,171422,,434498,new_linked_partial,2026-11-27,2027-01-01
+578589,Ben Kindon,Sunderland,EPL,578589,,1683623,new_linked_partial,2027-01-01,2027-01-01
+441264,Brian Brobbey,Sunderland,EPL,441264,404568,940446,existing,2026-10-23,2027-01-01
+549912,Chemsdine Talbi,Sunderland,EPL,549912,476110,1368654,existing,2026-10-23,2027-01-01
+554197,Chris Rigg,Sunderland,EPL,554197,469645,1327319,existing,2026-10-23,2027-01-01
+223827,Dan Ballard,Sunderland,EPL,223827,371761,974268,existing,2026-10-23,2027-01-01
+638411,Dayann Méthalie,Sunderland,EPL,638411,534461,1664716,existing,2026-10-23,2027-01-01
+484420,Enzo Le Fée,Sunderland,EPL,484420,398393,1049999,existing,2026-10-23,2027-01-01
+610820,Felix Scott,Sunderland,EPL,610820,,1683918,new_linked_partial,2027-01-01,2027-01-01
+84450,Granit Xhaka,Sunderland,EPL,84450,89401,207236,existing,2026-10-23,2027-01-01
+547027,Habib Diarra,Sunderland,EPL,547027,422818,1285866,existing,2026-10-23,2027-01-01
+570929,Jack Whittaker,Sunderland,EPL,570929,,1630719,existing,2026-12-28,2027-01-01
+232356,Jenson Jones,Sunderland,EPL,232356,,1341017,existing,2026-12-04,2027-01-01
+699989,Jocelin Ta Bi,Sunderland,EPL,699989,606073,1690655,existing,2026-10-23,2027-01-01
+661313,Juan Angulo,Sunderland,EPL,661313,533382,,new_linked_partial,2026-10-23,2027-01-01
+fm_1829355,Juan Riquelme Angulo,Sunderland,EPL,,,1829355,new_unverified,2026-10-23,2027-01-01
+696104,Jules Ahoka,Sunderland,EPL,696104,583276,1811265,new_linked_full,2026-10-23,2027-01-01
+135720,Kevin Danso,Sunderland,EPL,135720,330816,754126,existing,2026-10-23,2027-01-01
+167512,Luke O'Nien,Sunderland,EPL,167512,134373,480253,existing,2026-10-23,2027-01-01
+549940,Malick Fofana,Sunderland,EPL,549940,438102,1364069,existing,2026-10-23,2027-01-01
+515046,Melker Ellborg,Sunderland,EPL,,,1186615,existing,2026-10-23,2027-01-01
+536661,Nilson Angulo,Sunderland,EPL,536661,443064,1287010,existing,2026-10-23,2027-01-01
+577669,Noah Sadiki,Sunderland,EPL,577669,437449,1359649,existing,2026-10-23,2027-01-01
+200834,Nordi Mukiele,Sunderland,EPL,200834,299077,602304,existing,2026-10-23,2027-01-01
+201895,Omar Alderete,Sunderland,EPL,201895,344639,751998,existing,2026-10-23,2027-01-01
+434399,Reinildo Mandava,Sunderland,EPL,434399,361812,600524,existing,2026-10-23,2027-01-01
+498016,Robin Roefs,Sunderland,EPL,498016,422814,1125720,existing,2026-10-23,2027-01-01
+461199,Romaine Mundle,Sunderland,EPL,461199,450254,1123947,existing,2026-10-23,2027-01-01
+93605,Thomas Meunier,Sunderland,EPL,93605,104376,277771,existing,2026-10-23,2027-01-01
+629583,Tom Proctor,Sunderland,EPL,629583,,1720859,new_linked_partial,2026-12-02,2027-01-01
+487676,Trai Hume,Sunderland,EPL,487676,424514,1067763,existing,2026-10-23,2027-01-01
+604211,Tymur Tutierov,Sunderland,EPL,604211,538450,1421003,existing,2026-10-23,2027-01-01
+437505,Wilson Isidor,Sunderland,EPL,437505,363535,887703,existing,2026-10-23,2027-01-01
+122798,Andy Robertson,Tottenham,EPL,122798,115726,357880,existing,2026-10-23,2027-01-01
+485055,Antonín Kinsky,Tottenham,EPL,485055,457006,1341475,existing,2026-10-23,2027-01-01
+547701,Archie Gray,Tottenham,EPL,547701,429922,1323305,existing,2026-10-23,2027-01-01
+115556,Ben Davies,Tottenham,EPL,115556,103837,276121,existing,2026-10-23,2027-01-01
+499726,Callum Olusesi,Tottenham,EPL,499726,,1431275,existing,2026-10-23,2027-01-01
+232787,Conor Gallagher,Tottenham,EPL,232787,375621,966027,existing,2026-10-23,2027-01-01
+445044,Dejan Kulusevski,Tottenham,EPL,445044,355855,935379,new_linked_full,2026-10-23,2027-01-01
+487053,Destiny Udogie,Tottenham,EPL,487053,401044,1052898,existing,2026-10-23,2027-01-01
+154566,Dominic Solanke,Tottenham,EPL,154566,136459,591734,existing,2026-10-23,2027-01-01
+172780,James Maddison,Tottenham,EPL,172780,137015,493165,existing,2026-10-23,2027-01-01
+469142,Jan Paul van Hecke,Tottenham,EPL,469142,365402,974618,existing,2026-10-23,2027-01-01
+611917,Luca Williams-Barnett,Tottenham,EPL,611917,545662,1636112,existing,2026-10-23,2027-01-01
+570526,Lucas Bergvall,Tottenham,EPL,570526,505295,1386775,existing,2026-10-23,2027-01-01
+221466,Marcos Senesi,Tottenham,EPL,221466,328330,785411,existing,2026-10-23,2027-01-01
+551226,Mateus Fernandes,Tottenham,EPL,551226,447231,1356312,existing,2026-10-23,2027-01-01
+511499,Mathys Tel,Tottenham,EPL,511499,422885,1288111,existing,2026-10-23,2027-01-01
+491279,Micky van de Ven,Tottenham,EPL,491279,425229,1097466,existing,2026-10-23,2027-01-01
+499721,Mikey Moore,Tottenham,EPL,499721,526481,1407250,new_linked_full,2026-10-23,2027-01-01
+460842,Mohammed Kudus,Tottenham,EPL,460842,400166,891743,existing,2026-10-23,2027-01-01
+465920,Mykhailo Mudryk,Tottenham,EPL,465920,409376,976506,new_linked_full,2026-10-23,2027-01-01
+438234,Omar Marmoush,Tottenham,EPL,438234,394749,839204,existing,2026-10-23,2027-01-01
+441164,Pedro Porro,Tottenham,EPL,441164,362352,941573,existing,2026-10-23,2027-01-01
+212319,Richarlison,Tottenham,EPL,212319,317804,654908,existing,2026-10-23,2027-01-01
+202993,Rodrigo Bentancur,Tottenham,EPL,202993,303657,620618,existing,2026-10-23,2027-01-01
+432422,Sandro Tonali,Tottenham,EPL,432422,343501,867414,existing,2026-10-23,2027-01-01
+510281,Sávio,Tottenham,EPL,510281,397821,1174337,existing,2026-10-23,2027-01-01
+109646,Tosin Adarabioyo,Tottenham,EPL,109646,136464,683402,existing,2026-10-23,2027-01-01
+fm_1513790,Jacob Knightbridge,Tottenham Hotspur,EPL,,,1513790,new_unverified,2026-12-28,2027-01-01
+fm_1524184,Luca Gunter,Tottenham Hotspur,EPL,,,1524184,new_unverified,2026-11-11,2027-01-01
+67089,Martin Dúbravka,Tottenham Hotspur,EPL,,,72241,existing,2026-10-23,2027-01-01
+472739,Carl Rushworth,,EPL,472739,,,new_unverified,2026-10-23,2027-01-01
+108813,Christian Walton,,EPL,108813,,,new_unverified,2026-10-23,2027-01-01
+240514,Kjell Scherpen,,EPL,240514,,,new_unverified,2026-10-23,2027-01-01
+473284,Konstantinos Tzolakis,,EPL,473284,,,new_unverified,2026-10-23,2027-01-01
 586866,Abde Rebbach,Alaves,LaLiga,586866,447835,,existing,2026-10-23,2026-12-28
 551482,Aitor Mañas,Alaves,LaLiga,551482,514695,1553663,existing,2026-10-23,2026-12-28
 431644,Ander Guevara,Alaves,LaLiga,431644,344120,873827,existing,2026-10-23,2026-12-28
@@ -1266,7 +1283,6 @@ fm_1311126,Alejandro Iturbe,Elche,LaLiga,,,1311126,new_unverified,2026-10-23,202
 631382,Ali Houary,Elche,LaLiga,631382,508339,1670281,existing,2026-10-23,2026-12-28
 246800,Bambo Diaby,Elche,LaLiga,246800,,884383,existing,2026-11-11,2026-12-28
 633425,Buba Sangaré,Elche,LaLiga,633425,510360,1583872,existing,2026-10-23,2026-12-28
-442299,David Affengruber,Elche,LaLiga,442299,423282,1073980,existing,2026-10-23,2026-12-28
 172845,Ezequiel Ponce,Elche,LaLiga,172845,137031,493216,new_linked_full,2026-10-23,2026-12-28
 536916,Facundo Buonanotte,Elche,LaLiga,536916,432384,1336566,existing,2026-10-23,2026-12-28
 536884,Federico Redondo,Elche,LaLiga,536884,419616,1277343,existing,2026-10-23,2026-12-28
@@ -2389,7 +2405,6 @@ fm_111741,Mauro Vigorito,Como,SerieA,,,111741,new_unverified,2026-10-23,2026-12-
 482769,Máximo Perrone,Como,SerieA,482769,433972,1336582,existing,2026-10-23,2026-12-28
 551493,Nico Paz,Como,SerieA,551493,448659,1347574,existing,2026-10-23,2026-12-28
 679547,Riccardo Cassano,Como,SerieA,679547,,1988949,existing,2026-10-23,2026-12-28
-215059,Robert Sánchez,Como,SerieA,215059,362151,789571,existing,2026-10-23,2026-12-28
 450023,Samuele Ricci,Como,SerieA,450023,372509,941656,existing,2026-10-23,2026-12-28
 433634,Tasos Douvikas,Como,SerieA,433634,422873,873270,existing,2026-10-23,2026-12-28
 180736,Trevoh Chalobah,Como,SerieA,180736,353292,793907,existing,2026-10-23,2026-12-28
@@ -2402,7 +2417,6 @@ fm_111741,Mauro Vigorito,Como,SerieA,,,111741,new_unverified,2026-10-23,2026-12-
 679442,Antonio Pirrò,Fiorentina,SerieA,679442,,1838526,existing,2026-10-23,2026-12-28
 638991,Arnis Ademi,Fiorentina,SerieA,638991,,1574399,new_linked_partial,2026-10-23,2026-12-28
 606931,Arthur Atta,Fiorentina,SerieA,606931,469507,1428426,existing,2026-10-23,2026-12-28
-486385,Beto,Fiorentina,SerieA,486385,380546,1079485,existing,2026-10-23,2026-12-28
 682910,Brando Mazzeo,Fiorentina,SerieA,682910,,1835436,new_linked_partial,2026-10-23,2026-12-28
 536474,Cher Ndour,Fiorentina,SerieA,536474,476109,1246009,existing,2026-10-23,2026-12-28
 660728,Christ Inao Oulaï,Fiorentina,SerieA,660728,547352,1666494,new_linked_full,2026-10-23,2026-12-28
@@ -2428,7 +2442,6 @@ fm_282059,Luca Lezzerini,Fiorentina,SerieA,,,282059,new_unverified,2026-10-23,20
 703923,Sulayman Jallow,Fiorentina,SerieA,703923,,1838587,new_linked_partial,2026-10-23,2026-12-28
 669473,Valde,Fiorentina,SerieA,669473,555515,1712399,existing,2026-10-23,2026-12-28
 624094,Viery,Fiorentina,SerieA,624094,485812,1501917,new_linked_full,2026-10-23,2026-12-28
-492859,Wilfried Gnonto,Fiorentina,SerieA,492859,439636,1107286,existing,2026-10-23,2026-12-28
 551483,Álex Jiménez,Fiorentina,SerieA,551483,497295,1526689,existing,2026-10-23,2026-12-28
 430847,Aleksa Terzic,Frosinone,SerieA,430847,377261,992025,new_linked_full,2026-10-23,2026-12-28
 247099,Alessio Zerbin,Frosinone,SerieA,247099,338762,850295,existing,2026-10-23,2026-12-28
@@ -2462,8 +2475,6 @@ fm_1280112,Sebastiano Desplanches,Frosinone,SerieA,,,1280112,new_unverified,2026
 662323,Adam Zulevic,Genoa,SerieA,662323,641371,1670284,new_linked_full,2026-10-23,2026-12-28
 624931,Alessandro Marcandalli,Genoa,SerieA,624931,494398,1436436,existing,2026-10-23,2026-12-28
 610163,Alex Amorim,Genoa,SerieA,610163,472895,1469120,existing,2026-10-23,2026-12-28
-496181,Brooke Norton-Cuffy,Genoa,SerieA,496181,431573,1214915,existing,2026-10-23,2026-12-28
-433590,Cody Drameh,Genoa,SerieA,433590,414473,962046,new_linked_full,2026-10-23,2026-12-28
 195561,Daniele Sommariva,Genoa,SerieA,,,577914,existing,2026-10-23,2026-12-28
 520217,David Puczka,Genoa,SerieA,520217,564821,1405996,new_linked_full,2026-10-23,2026-12-28
 185524,Djibril Sow,Genoa,SerieA,185524,317630,707970,existing,2026-10-23,2026-12-28
@@ -2555,7 +2566,6 @@ fm_196074,Carlo Pinsoglio,Juventus,SerieA,,,196074,new_unverified,2026-10-23,202
 171387,Manuel Locatelli,Juventus,SerieA,171387,273539,624166,existing,2026-10-23,2026-12-28
 87995,Mattia Perin,Juventus,SerieA,,78880,181910,existing,2026-10-23,2026-12-28
 fm_176186,Neto,Juventus,SerieA,,,176186,new_unverified,2026-10-23,2026-12-28
-470313,Nick Woltemade,Juventus,SerieA,470313,386606,1106563,existing,2026-10-23,2026-12-28
 231004,Nico González,Juventus,SerieA,231004,345322,841672,existing,2026-10-23,2026-12-28
 482442,Pape Matar Sarr,Juventus,SerieA,482442,403859,1107280,existing,2026-10-23,2026-12-28
 466041,Pierre Kalulu,Juventus,SerieA,466041,391836,1131217,existing,2026-10-23,2026-12-28
@@ -2761,7 +2771,6 @@ fm_2388785,Levente Kilvinger,Roma,SerieA,,,2388785,new_unverified,2026-11-11,202
 614866,Niccolò Pisilli,Roma,SerieA,614866,476440,1451196,existing,2026-10-23,2026-12-28
 120638,Paulo Dybala,Roma,SerieA,120638,114863,325916,existing,2026-10-23,2026-12-28
 156683,Pierluigi Gollini,Roma,SerieA,156683,240990,553849,new_linked_full,2026-10-23,2026-12-28
-631000,Robinio Vaz,Roma,SerieA,631000,511691,1705134,existing,2026-10-23,2026-12-28
 593207,Rodrigo Mora,Roma,SerieA,593207,532725,1525065,new_linked_full,2026-10-23,2026-12-28
 536690,Santiago Castro,Roma,SerieA,536690,421081,1282008,existing,2026-10-23,2026-12-28
 695737,Valerio Maccaroni,Roma,SerieA,695737,,1847687,new_linked_partial,2026-11-11,2026-12-28
@@ -2819,11 +2828,9 @@ fm_1839106,Lorenzo Nyarko,Sassuolo,SerieA,,,1839106,new_unverified,2026-10-23,20
 561003,Gvidas Gineitis,Torino,SerieA,561003,435108,1421505,existing,2026-10-23,2026-12-28
 492771,Kian Fitz-Jim,Torino,SerieA,492771,415781,1218556,new_linked_full,2026-10-23,2026-12-28
 fm_1817264,Lapo Siviero,Torino,SerieA,,,1817264,new_unverified,2026-10-23,2026-12-28
-201595,Lucas Perri,Torino,SerieA,201595,307564,637656,existing,2026-10-23,2026-12-28
 684238,Manuel Carrascosa,Torino,SerieA,684238,,2182262,new_linked_partial,2026-10-23,2026-12-28
 450444,Marcus Pedersen,Torino,SerieA,450444,357133,935622,existing,2026-10-23,2026-12-28
 667790,Mattia Pellini,Torino,SerieA,667790,,1879686,existing,2026-10-23,2026-12-28
-243571,Nathan Patterson,Torino,SerieA,243571,396975,1112684,existing,2026-10-23,2026-12-28
 602122,Niccolò Fortini,Torino,SerieA,602122,526625,1642351,existing,2026-10-23,2026-12-28
 180151,Nikola Vlasic,Torino,SerieA,180151,343975,557677,existing,2026-10-23,2026-12-28
 628413,Pietro Comuzzo,Torino,SerieA,628413,495757,1529222,existing,2026-10-23,2026-12-28
